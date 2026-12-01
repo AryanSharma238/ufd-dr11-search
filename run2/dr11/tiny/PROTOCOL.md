@@ -19,3 +19,6 @@ Chance test on 40 local DR11 tiles: star-centred 15" circles holding >=7 PSF sta
 by chance (mean 21 incl. crowded tiles). So 5-7-star clumps at z~5 are expected thousands of times sky-wide.
 Leads now require z >= 7 (known-object recoveries at z>=7 in the test: Whiting 1 13.8, Fornax 1/2 8.3/9.0).
 Peaks with 5 <= z < 7 are listed as low priority only. Lead t1804 (194.7566, +44.3192) rejected as consistent with chance.
+## Dust cut 2026-12-01 23:40 (south main + tiny tile lists)
+Unsearched tiles with >=50% of their area flagged E(B-V)>0.2 in the DELVE census map (bit 32) are dropped, as in the
+census itself. Trigger: 7 low-latitude leads (Orion, Ophiuchus) all from patchy dust. Dropped lists saved alongside.
