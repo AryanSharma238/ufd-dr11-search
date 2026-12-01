@@ -8,7 +8,7 @@ for p in glob.glob(RES+"/tiles/*.json"):
     for f in r.get("fits",[]):
         if not f.get("pass"): continue
         ra,dec=f["pos_r"]; sep=tiles.sep_arcmin(ra,dec,K.ra.values,K.dec.values)
-        j=np.flatnonzero(sep<=np.maximum(10,4*K.rhalf_arcmin.fillna(0).values)); ng=ngc_match.match(ra,dec,10)
+        j=np.flatnonzero(sep<=np.maximum(10,4*K.rhalf_arcmin.fillna(0).values)); ng=[x for x in ngc_match.match(ra,dec,30) if x[2]<=max(10,(x[3] if x[3]==x[3] else 0))]
         dk=10**(f["dm_r"]/5-2); sm=[x for x in stream_match.match(ra,dec,1.0) if x[2]<=1.5 or 0.65<x[2]/dk<1.5]
         cls=("known: "+K.name.values[j[np.argmin(sep[j])]]) if len(j) else ("galaxy: "+ng[0][0]) if ng else ("stream: "+sm[0][1]) if sm else "UNEXPLAINED"
         rows.append(dict(tile=r["tile"],ra=round(ra,4),dec=round(dec,4),sig=round(f["seed"]["sig"],2),gr=round(f["gr"],2),
