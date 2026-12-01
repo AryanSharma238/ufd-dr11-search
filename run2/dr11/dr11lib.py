@@ -89,3 +89,13 @@ def i_fraction(d):
     return float((d.i<90).mean()) if len(d) else 0.0
 # PASS RULE v4 (fixed before any no-i star was examined): measure i_fraction among stars within 0.5 deg of the
 # candidate. If >= 0.5: same rules as before. If < 0.5: looser = g-r>=5 and count>5.5; stricter = g-r>=8 and count>6.5.
+
+# NERSC sweep source (env SWEEP=1): same stars as the TAP queries above, read from the published sweep files.
+_tap_fetch_region = fetch_region
+def fetch_region(transport, select, table, ra, dec, rad, extra, strips):
+    if not _os.environ.get("SWEEP"):
+        return _tap_fetch_region(transport, select, table, ra, dec, rad, extra, strips)
+    import sweep
+    t = int(tiles.tile_of(np.array([ra]), np.array([dec]))[0])
+    return sweep.tile_stars(t, noi=("snr_i IS NULL" in extra), gmax=24.5, tile_of=tiles.tile_of)
+fetch.fetch_region = fetch_region

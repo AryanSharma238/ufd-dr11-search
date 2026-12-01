@@ -11,7 +11,11 @@ for p in glob.glob(RES+"/tiles/*.json")+glob.glob("run2/dr11/v5/search/*.json"):
 for p in glob.glob("run2/dr11/v5/search/*.json"):          # retry server failures
     if json.load(open(p)).get("status","").startswith("error"): os.remove(p)
 todo=[t for t in json.load(open(TODO)) if t not in done]
-blocks=[todo[i:i+4] for i in range(0,len(todo),4)]; mine=[t for b in blocks[job::nj] for t in b]
+sys.path.insert(0,"run2/dr11"); sys.path.insert(0,"ufd2")
+import sweep, collections
+g=collections.OrderedDict()
+for t in todo: g.setdefault(sweep.cells(t)[0],[]).append(t)
+blocks=list(g.values()); mine=[t for b in blocks[job::nj] for t in b]
 json.dump(mine,open("run2/dr11/order.json","w")); print("job",job,"remaining overall",len(todo),"mine",len(mine),flush=True)
 ps=[subprocess.Popen([sys.executable,"-W","ignore","run2/dr11/v5/search.py",str(i),str(npr)],env=dict(os.environ,LIVE="1",UFD_CACHE=f"/tmp/cache{i}")) for i in range(npr)]
 import signal,time

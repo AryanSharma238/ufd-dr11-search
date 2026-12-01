@@ -12,10 +12,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {set: south, job: 0, n: 4}
-          - {set: south, job: 1, n: 4}
-          - {set: south, job: 2, n: 4}
-          - {set: south, job: 3, n: 4}
+          - {set: south, job: 0, n: 3}
+          - {set: south, job: 1, n: 3}
+          - {set: south, job: 2, n: 3}
           - {set: north, job: 0, n: 2}
           - {set: north, job: 1, n: 2}
     steps:
@@ -43,6 +42,9 @@ jobs:
           UGALIDIR: /home/claude/untrusted/parsec_data
           LIVE: "1"
           UFD_CACHE: /tmp/cache
+          SWEEP: "1"
+          SWEEP_DIR: /tmp/sweeps
+          SWEEP_KEEP: "4"
           DATASET: ${{ matrix.set }}
           DONE: results_tiny/${{ matrix.set }}
           SHARD: ${{ matrix.job }}/${{ matrix.n }}

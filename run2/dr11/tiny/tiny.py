@@ -40,7 +40,11 @@ if __name__=="__main__":
     for p in glob.glob(out+"/*.json"):
         if json.load(open(p)).get("status","").startswith("error"): os.remove(p)
     iso=ugali.isochrone.factory(name="Bressan2012",survey="des",band_1="g",band_2="r"); iso.age=12.0; iso.metallicity=1e-4
-    for t in T[sh::nsh]:
+    sys.path.insert(0,"/home/claude/run2/dr11"); import sweep, collections
+    g=collections.OrderedDict()
+    for x in T: g.setdefault(sweep.cells(int(x))[0],[]).append(x)
+    mine=[x for b in list(g.values())[sh::nsh] for x in b]
+    for t in mine:
         p=f"{out}/{t}.json"
         if os.path.exists(p): continue
         try: r=run_tile(int(t),st,ns,iso)

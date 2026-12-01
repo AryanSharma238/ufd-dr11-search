@@ -10,7 +10,7 @@ jobs:
     timeout-minutes: 300
     strategy:
       fail-fast: false
-      matrix: {job: [0,1,2,3,4,5,6,7]}
+      matrix: {job: [0,1,2,3,4]}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -35,13 +35,13 @@ jobs:
           ln -s $GITHUB_WORKSPACE/ufd2 /home/claude/ufd2; ln -s $GITHUB_WORKSPACE/run2 /home/claude/run2
           ln -s /tmp/simple /home/claude/darkenergysurvey/simple; ln -s /tmp/parsec /home/claude/untrusted/parsec_data
       - name: Search (saves to its own branch every 25 min)
-        env: {OMP_NUM_THREADS: "1", UGALIDIR: /home/claude/untrusted/parsec_data, DATASET: north, RESULTS: results_north, TODO: run2/dr11/todo_north.json}
+        env: {OMP_NUM_THREADS: "1", UGALIDIR: /home/claude/untrusted/parsec_data, DATASET: north, SWEEP: "1", SWEEP_DIR: /tmp/sweeps, SWEEP_KEEP: "4", RESULTS: results_north, TODO: run2/dr11/todo_north.json}
         run: |
           git config user.name "dr11-search-bot"; git config user.email "actions@users.noreply.github.com"
           B=wn/${{ github.run_id }}-${{ matrix.job }}; git checkout -q -b $B
           end=$((SECONDS+15600))
           while [ $SECONDS -lt $end ]; do
-            timeout -k 30 1500 /tmp/venv/bin/python run2/dr11/v5/cloud_job.py ${{ matrix.job }} 8 2 || true
+            timeout -k 30 1500 /tmp/venv/bin/python run2/dr11/v5/cloud_job.py ${{ matrix.job }} 5 3 || true
             git add -f run2/dr11/v5/search; git commit -qm partial || true; git push -qf origin $B || echo "PUSH FAILED"
             [ "$(python3 -c "import json;print(len(json.load(open('run2/dr11/order.json'))))")" = 0 ] && break
           done
