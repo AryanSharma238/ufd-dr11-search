@@ -1,4 +1,4 @@
-""RES+"/tiles/*.json -> results/hits.csv + results/SUMMARY.md (known objects + OpenNGC galaxies)"""
+"""results/tiles/*.json -> results/hits.csv + results/SUMMARY.md (known objects, OpenNGC galaxies, galstreams streams)"""
 import json,glob,os,sys; RES=os.environ.get("RESULTS","results"); TODO=os.environ.get("TODO","run2/dr11/todo.json"); sys.path.insert(0,"ufd2"); sys.path.insert(0,"run2")
 import numpy as np,pandas as pd; from ufd import tiles
 os.chdir("run2"); import ngc_match, stream_match; os.chdir("..")
@@ -16,6 +16,7 @@ for p in glob.glob(RES+"/tiles/*.json"):
 t=pd.DataFrame(rows,columns=["tile","ra","dec","sig","gr","gi","i_frac","dm","dist_kpc","ext_am","cls"]).sort_values("gr",ascending=False)
 V=pd.read_csv(RES+"/vetted.csv") if os.path.exists(RES+"/vetted.csv") else pd.DataFrame(columns=["tile","verdict"])
 vt=dict(zip(V.tile,V.verdict)); t["cls"]=[("vetted: "+vt[r.tile]) if r.cls=="UNEXPLAINED" and r.tile in vt else r.cls for r in t.itertuples()]
+t["cls"]=t["cls"].astype(str)
 t.to_csv(RES+"/hits.csv",index=False)
 todo=json.load(open(TODO)); ok=sum(v for k,v in st.items() if k in ("ok","no data"))
 u=t[t.cls=="UNEXPLAINED"]
