@@ -9,6 +9,7 @@ import numpy as np, pandas as pd, healpy as hp, fitsio
 import sweep
 from ufd import tiles, coverage, simple_adapter, config
 L = pd.read_csv("vet/leads.csv"); out = []
+if "EBV" not in sweep.COLS: sweep.COLS.append("EBV")
 def sweep_all(ra, dec, rad):
     cs = set()
     for t in tiles.cone_tiles(ra, dec, rad): cs |= set(sweep.cells(int(t)))
@@ -50,6 +51,9 @@ for r in L.itertuples():
     for lab, m in (("stars", star), ("galaxies", gal)):
         n = int((m & (s < ap)).sum()); e = (m & (s > r1) & (s < r2)).sum()*area(0, ap)/area(r1, r2)
         rec[lab+"_in"] = n; rec[lab+"_expected"] = round(float(e), 2); rec[lab+"_excess_sigma"] = round(float((n-e)/np.sqrt(max(e, 0.1))), 1)
+    if "EBV" in d.dtype.names:
+        e = d["EBV"].astype(float); rec["ebv_in"] = round(float(np.median(e[s < max(ap, 1.0)])), 3); rec["ebv_ring"] = round(float(np.median(e[(s > r1) & (s < r2)])), 3)
+        rec["ebv_p10_p90"] = round(float(np.percentile(e, 90) - np.percentile(e, 10)), 3)
     iso.distance_modulus = r.dm; eg = 1.0857/snr("G"); er = 1.0857/snr("R")
     on = np.zeros(len(d), bool); on[star] = ns["cut_isochrone_path"](g[star], rr[star], eg[star], er[star], iso, radius=0.1)
     try: lim = coverage.depth10(g[star], eg[star])
@@ -73,6 +77,7 @@ for r in L.itertuples():
         rec.update(gaia=src, gaia_stars_in=int((sg < rad).sum()), gaia_clump=b0, gaia_random_frac_ge=round(float(np.mean(np.array(base) >= b0)), 3))
     v = []
     if rec["galaxies_excess_sigma"] >= 3: v.append("galaxy excess")
+    if rec.get("ebv_p10_p90", 0) > 0.05 or rec.get("ebv_in", 0) > 0.2: v.append("patchy/high dust")
     if tiny and rec["members_bright"] < 2: v.append("fails brightness rule")
     if rec["stars_excess_sigma"] < 3: v.append("weak star excess")
     if isinstance(rec.get("gaia_random_frac_ge"), float) and rec["gaia_random_frac_ge"] > 0.05: v.append("no Gaia motion signal")
