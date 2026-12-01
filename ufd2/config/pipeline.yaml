@@ -1,0 +1,131 @@
+# The ONE config file. UNTESTED. Any edit after locking requires a new version + log entry.
+version: "0.1.2"
+status: "DRAFT - UNTESTED - NOT VALIDATED"
+paths:
+  work_dir: "runs"                 # cache, state, logs, results
+  ugali_dir: "/home/claude/untrusted/parsec_data"                  # UGALIDIR (PARSEC isochrones)                       [REQUIRED]
+  simple_utils: "/home/claude/darkenergysurvey/simple/simple/simple_utils.py"               # path to simple/simple_utils.py at pinned commit    [REQUIRED]
+  census_data: "/home/claude/run2/untrusted_census/x/delve-survey-delve_mw_census-5fe721a/data"                # .../data folder of the Zenodo census zip           [REQUIRED]
+  official_mask: "delve_census_official_map_v0.fits.gz"
+  footprint_map: null              # DES-only footprint HEALPix map: file NOT YET IDENTIFIED [BLOCKER]
+  footprint_column: null
+  known_objects: null              # frozen CSV: name,ra,dec,rhalf_arcmin,type          [BLOCKER: not built]
+  extra_dev_positions: null        # CSV ra,dec of the 8 earlier alerts (not in package) [BLOCKER]
+network:
+  allow_download: false            # also needs --allow-download on the command line
+  tap_url: "https://datalab.noirlab.edu/tap/sync"
+  timeout_s: 280
+  retries: 3
+  retry_wait_s: 15
+  strips: 8
+run:
+  max_seconds: 1500                # soft budget; must be <= 1700
+  hard_seconds: 1750               # alarm; no run may exceed 30 minutes
+  max_rss_gb: 5.0
+  color_chunk: 15000
+surveys:
+  DES_Y6:
+    table: "des_dr2.y6_gold"
+    ext_column: "ext_xgb"
+    ugali_ext: [0, 2]
+    simple_ext: [0, 2]
+    simple_mag_max: 24.5
+    thresholds: {gr: 5.0, gi: 5.0, sig: 5.5}
+  DELVE_DR3:
+    table: "delve_dr3.coadd_objects"
+    ext_column: "ext_fitvd"
+    ugali_ext: [0, 2]
+    simple_ext: [0, 1]
+    simple_mag_max: 24.0          # rebuild author's choice, not published
+    thresholds: {gr: 8.0, gi: 7.5, sig: 6.5}
+    thresholds_alt: {gr: 8.0, gi: 7.5, sig: 6.0}  # paper Sec 3.3 vs 5.2 conflict
+search_survey: DES_Y6             # only survey that may enter calibration/search in v0.1
+tiles:
+  nside: 32
+  block_nside: 8
+query:
+  gmax: 26.0
+  columns_bands: [g, r, i]
+simple:
+  dm_min: 16.0
+  dm_max: 23.5
+  dm_step: 0.5
+  loose_sig: 4.0                  # work-list cut, NOT a detection
+  seed_merge_arcmin: 6.0
+ugali:
+  dm: {start: 16.0, stop: 22.5, step: 0.5}
+  ext_arcmin: [1.2, 4.2, 9.0]
+  ages_gyr: [10.0, 12.0]
+  metallicities: [0.0001, 0.0002]
+  roi_radius_deg: 2.0
+  annulus_deg: [0.5, 2.0]
+  nside_catalog: 32
+  nside_mask: 32
+  nside_likelihood: 256
+  nside_pixel: 4096
+  coarse_nside: 2048
+  coarse_ext_arcmin: 4.2
+  window_arcmin: 6.0
+  fine_radius_arcmin: 1.8
+  n_fine_seeds: 3
+  fine_seed_sep_arcmin: 2.5
+coverage:
+  nside: 1024
+vetoes:
+  mask_bad_bits: 248              # 0b11111000, as in the earlier locked code
+  depth_cell_nside: 256
+  depth_radius_deg: 0.3
+  depth_spread_mag: 0.5           # p90 - p10
+  min_cover_fraction: 0.7
+  cover_radius_arcmin: 6.0
+  known_radius_min_deg: 0.1
+  known_radius_rhalf_factor: 3.0
+gaia:
+  table: "gaia_dr3.gaia_source"   # table/column names on Data Lab NOT VERIFIED
+  gmax: 21.0
+  match_arcsec: 1.0
+  ruwe_max: 1.4
+  parallax_nsigma: 3.0
+  select_radius_min_arcmin: 3.0
+  select_radius_ext_factor: 2.0
+  iso_radius_mag: 0.1
+  annulus_deg: [0.5, 2.0]
+  min_members: 3
+  max_members: 60                 # nearest by sky position; cost cap
+  min_pool: 200
+  kde_bandwidth: 0.3              # mas/yr
+  intrinsic_sigma: 0.05           # mas/yr
+  n_control: 10000
+  seed: 20261129
+decision:
+  s0_floor: 0.7272727272727273    # = loose_sig / DES sig threshold
+  e_min: 2.0                      # -log10 p ; a priori floor for the Gaia branch
+  max_events_cal_baseline: 1
+  max_events_cal_high: 0
+  max_events_cal_low: 1
+  candidate_merge_arcmin: 6.0
+sets:
+  salt: "ufd2-v0.1-2026-11-29"
+  search_blocks_per_stratum: 1    # 3 |b| strata
+  cal_area_ratio: 5.0             # unmasked area of C >= 5 x search
+  ver_area_ratio: 5.0
+  host_min_tiles: 96
+  min_tile_good_fraction: 0.5
+  dev_exclusion_deg: 3.5
+gates:
+  B: {n_per_survey: 200, seed: 20261129, wilson_low_min: 0.90, ratio_range: [0.85, 1.15], zero_frac_max: 0.05}
+  C: {max_expected_false_95: 1.0}
+  D: {n_injections: 600, tsgr_range: [3.0, 15.0], min_gain: 0.05, n_boot: 20000, seed: 20261130}
+inject:
+  eff_peak: 0.95
+  eff_width: 0.3
+  eff_r50: {DES_Y6: 24.55, DELVE_DR3_offset: 0.35}
+  halo_sigma_kms: 100.0
+  halo_sigma_sensitivity_kms: [70.0, 150.0]
+hostile:
+  keep_fraction: 0.7              # downgrade if any variation has s0 < 0.7 * nominal s0
+  annulus_deg: [0.4, 1.5]
+  star_ext_max: 1
+  maglim_offset: -0.5
+  single_isochrones: [[10.0, 0.0001], [12.0, 0.0002], [12.0, 0.0004]]
+  drop_brightest: 3

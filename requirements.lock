@@ -1,0 +1,14 @@
+# UNVERIFIED COMBINATION. These are the newest versions listed by the package index on 2026-11-29.
+# The earlier rebuild did not record its versions. Python 3.13.18 seen in the build workspace.
+numpy==2.5.5
+scipy==1.18.1
+astropy==8.0.3
+pandas==3.1.1
+healpy==1.20.1
+fitsio==1.4.2
+emcee==3.1.6
+corner==2.3.0
+pyyaml==6.0.4
+six==1.17.0
+pytest==9.2.0
+# ugali==1.9.0  (PyPI sdist, 204425 bytes, sha256 9d75604862e6637c70a0be0749d1b4f7ab6caff2705e8a7908b1bc7939bb9f74)
