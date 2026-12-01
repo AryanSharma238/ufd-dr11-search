@@ -2,3 +2,6 @@ tile,ra,dec,verdict,evidence
 2054,198.7904,41.9104,galaxy M63 (NGC 5055),"10.3 arcmin from centre, inside its 11.8 arcmin disk; star-forming outskirts"
 2684,169.6399,33.8687,rejected,"no star excess (0.8 sigma)"
 2557,172.2766,36.2615,rejected,"galaxy excess 3.1 sigma; edge-on galaxy in image"
+1353,186.1106,51.1589,rejected,"weak star excess"
+1254,196.0514,52.6813,rejected,"weak star excess"
+1693,215.2603,45.6853,rejected,"galaxy excess; weak star excess"

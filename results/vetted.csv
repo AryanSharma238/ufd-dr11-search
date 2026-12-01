@@ -1,3 +1,10 @@
 tile,ra,dec,verdict,evidence
 4533,328.2275,16.0726,artifact,"image seam between differently observed areas at the position; faint-galaxy excess 3.4 sigma; excess only at g>23; Gaia: no motion clump (38% of random spots match)"
 3528,23.73,23.60,not a dwarf,"no star excess within 3-12'; Gaia clump (2% of random spots) dominated by 2 stars with parallax ~2.6 sigma = foreground; image shows nothing"
+7262,84.9353,-10.5792,rejected,"galaxy excess; patchy/high dust; no Gaia motion signal"
+7262,84.2102,-9.7644,rejected,"galaxy excess; patchy/high dust; no Gaia motion signal"
+6682,254.1357,-3.9104,rejected,"patchy/high dust; weak star excess; no Gaia motion signal"
+7320,247.7637,-11.9198,rejected,"patchy/high dust; weak star excess; no Gaia motion signal"
+7390,86.3745,-11.4437,rejected,"galaxy excess; patchy/high dust; no Gaia motion signal"
+7133,83.7268,-9.6319,rejected,"patchy/high dust; weak star excess; no Gaia motion signal"
+7134,84.6387,-9.3955,rejected,"patchy/high dust"
