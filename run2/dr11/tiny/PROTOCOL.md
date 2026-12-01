@@ -10,3 +10,7 @@ Test: recovery of known compact Milky Way objects (rhalf<1.5', m-M<23) with cach
 detections not near known objects, counted per tile on the same tiles.
 - fix (before any result): maskbits as numpy array (pandas Series >> failed)
 - memory fix (same counts): return_length=True; one process
+## Vetting rule added 2026-12-01 19:58 (after the first tiny lead, applied to all leads equally)
+Luminosity-function check: a lead must have >=2 members within 15" at least 1 mag brighter than the local g limit
+(g < depth10_g - 1). Leads made only of faint-limit sources are rejected as background galaxy groups or noise.
+First rejected this way: tile 3339 (212.729, +26.661).
