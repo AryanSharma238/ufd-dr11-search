@@ -7,7 +7,7 @@ jobs:
     timeout-minutes: 355
     strategy:
       fail-fast: false
-      matrix: {job: [0,1,2,3,4,5,6,7,8,9]}
+      matrix: {job: [0,1,2,3]}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -30,10 +30,10 @@ jobs:
         env: {OMP_NUM_THREADS: "1", UGALIDIR: /home/claude/untrusted/parsec_data}
         run: |
           git config user.name "dr11-search-bot"; git config user.email "actions@users.noreply.github.com"
-          git checkout -b results2-job-${{ matrix.job }}
+          git checkout -b results3-job-${{ matrix.job }}
           end=$((SECONDS+19500))
           while [ $SECONDS -lt $end ]; do
-            timeout 1800 /tmp/venv/bin/python run2/dr11/v5/cloud_job.py ${{ matrix.job }} 10 3 || true
-            git add -f run2/dr11/v5/search; git commit -qm "partial results" || true; git push -qf origin results2-job-${{ matrix.job }} || true
+            timeout 1800 /tmp/venv/bin/python run2/dr11/v5/cloud_job.py ${{ matrix.job }} 4 2 || true
+            git add -f run2/dr11/v5/search; git commit -qm "partial results" || true; git push -qf origin results3-job-${{ matrix.job }} || true
             left=$(/tmp/venv/bin/python -c "import json,os;print(sum(not os.path.exists(f'run2/dr11/v5/search/{t}.json') for t in json.load(open('run2/dr11/order.json'))))"); [ "$left" = 0 ] && break
           done
