@@ -34,4 +34,4 @@ jobs:
         run: |
           git config user.name "dr11-search-bot"; git config user.email "actions@users.noreply.github.com"
           git add -f vet/report.md vet/report.csv || true; git commit -qm "vet report" || true
-          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+          for i in 1 2 3; do git pull -q --rebase --autostash origin main && git push -q origin HEAD:main && break; sleep 5; done

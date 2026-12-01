@@ -79,6 +79,6 @@ jobs:
           for s in south north; do /tmp/v/bin/python run2/dr11/tiny/score.py results_tiny/$s > /dev/null || true; done
           git config user.name "dr11-search-bot"; git config user.email "actions@users.noreply.github.com"
           git add results_tiny; git commit -qm "tiny results" || true
-          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+          for i in 1 2 3; do git pull -q --rebase --autostash origin main && git push -q origin HEAD:main && break; sleep 5; done
           left=$(python3 -c "import json,os,glob;print(sum(not os.path.exists(f'results_tiny/{s}/{t}.json') for s in ('south','north') for t in json.load(open(f'run2/dr11/tiny/tiles_{s}.json'))))")
           echo "left $left"; if [ "$left" -gt 0 ]; then gh workflow run tiny.yml -R ${{ github.repository }} --ref main; fi
