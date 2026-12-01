@@ -1,0 +1,83 @@
+name: dr11-tiny-search
+on:
+  workflow_dispatch: {}
+  schedule: [{cron: "32 */3 * * *"}]
+permissions: {contents: write, actions: write}
+concurrency: {group: dr11-tiny, cancel-in-progress: false}
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {set: south, job: 0, n: 4}
+          - {set: south, job: 1, n: 4}
+          - {set: south, job: 2, n: 4}
+          - {set: south, job: 3, n: 4}
+          - {set: north, job: 0, n: 2}
+          - {set: north, job: 1, n: 2}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13", cache: pip, cache-dependency-path: requirements.lock}
+      - run: python -m venv /tmp/venv && /tmp/venv/bin/pip install -q -r requirements.lock ugali==1.9.0
+      - id: iso
+        uses: actions/cache@v4
+        with: {path: /tmp/parsec, key: parsec-bressan2012-8cb69e9d}
+      - if: steps.iso.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p /tmp/parsec && cd /tmp/parsec
+          curl -sSL -o iso.tgz https://github.com/DarkEnergySurvey/ugali/releases/download/v1.9.0/ugali-des-bressan2012.tar.gz
+          echo "8cb69e9d497fd82bee5112b40206aeb2ce00796ef8a3e79e31595da91f124325  iso.tgz" | sha256sum -c
+          tar -xzf iso.tgz && rm iso.tgz
+      - run: |
+          git clone -q https://github.com/DarkEnergySurvey/simple /tmp/simple && git -C /tmp/simple checkout -q 14dc9fa0d39c4cd95b2b32790fe7c25a18c3280c
+          sudo mkdir -p /home/claude/darkenergysurvey /home/claude/untrusted && sudo chown -R $USER /home/claude
+          ln -s $GITHUB_WORKSPACE/ufd2 /home/claude/ufd2; ln -s $GITHUB_WORKSPACE/run2 /home/claude/run2
+          ln -s /tmp/simple /home/claude/darkenergysurvey/simple; ln -s /tmp/parsec /home/claude/untrusted/parsec_data
+      - name: Tiny-object search (saves every 25 min)
+        env:
+          OMP_NUM_THREADS: "1"
+          UGALIDIR: /home/claude/untrusted/parsec_data
+          LIVE: "1"
+          UFD_CACHE: /tmp/cache
+          DATASET: ${{ matrix.set }}
+          DONE: results_tiny/${{ matrix.set }}
+          SHARD: ${{ matrix.job }}/${{ matrix.n }}
+        run: |
+          git config user.name "dr11-search-bot"; git config user.email "actions@users.noreply.github.com"
+          B=t/${{ github.run_id }}-${{ matrix.set }}-${{ matrix.job }}; git checkout -q -b $B
+          O=run2/dr11/tiny/out_${{ matrix.set }}; end=$((SECONDS+15600))
+          while [ $SECONDS -lt $end ]; do
+            timeout 1500 /tmp/venv/bin/python -W ignore run2/dr11/tiny/tiny.py run2/dr11/tiny/tiles_${{ matrix.set }}.json $O || true
+            git add -f $O; git commit -qm partial || true; git push -qf origin $B || true
+            left=$(python3 -c "import json,os,glob;d={os.path.basename(p)[:-5] for p in glob.glob('$O/*.json')+glob.glob('results_tiny/${{ matrix.set }}/*.json')};T=json.load(open('run2/dr11/tiny/tiles_${{ matrix.set }}.json'))[${{ matrix.job }}::${{ matrix.n }}];print(sum(str(t) not in d for t in T))")
+            [ "$left" = 0 ] && break
+          done
+  collect:
+    needs: search
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - name: Merge, score, commit, restart if needed
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          for b in $(git ls-remote --heads origin "t/*" | awk '{print $2}' | sed 's#refs/heads/##'); do
+            set=$(echo $b | cut -d- -f2); git fetch -q --depth=1 origin $b
+            git archive FETCH_HEAD run2/dr11/tiny/out_$set 2>/dev/null | tar -x -C /tmp || true
+            for f in /tmp/run2/dr11/tiny/out_$set/*.json; do [ -f "$f" ] || continue
+              python3 -c "import json,sys;s=json.load(open(sys.argv[1])).get('status','');sys.exit(0 if s in('ok','no data') else 1)" "$f" && cp "$f" results_tiny/$set/; done
+            rm -rf /tmp/run2; git push -q origin --delete $b || true
+          done
+          python -m venv /tmp/v && /tmp/v/bin/pip install -q numpy pandas healpy tabulate
+          for s in south north; do /tmp/v/bin/python run2/dr11/tiny/score.py results_tiny/$s > /dev/null || true; done
+          git config user.name "dr11-search-bot"; git config user.email "actions@users.noreply.github.com"
+          git add results_tiny; git commit -qm "tiny results" || true
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+          left=$(python3 -c "import json,os,glob;print(sum(not os.path.exists(f'results_tiny/{s}/{t}.json') for s in ('south','north') for t in json.load(open(f'run2/dr11/tiny/tiles_{s}.json'))))")
+          echo "left $left"; if [ "$left" -gt 0 ]; then gh workflow run tiny.yml -R ${{ github.repository }} --ref main; fi
