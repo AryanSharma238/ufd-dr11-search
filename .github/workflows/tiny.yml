@@ -12,9 +12,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {set: south, job: 0, n: 3}
-          - {set: south, job: 1, n: 3}
-          - {set: south, job: 2, n: 3}
+          - {set: south, job: 0, n: 2}
+          - {set: south, job: 1, n: 2}
           - {set: north, job: 0, n: 2}
           - {set: north, job: 1, n: 2}
     steps:

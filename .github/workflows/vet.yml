@@ -1,0 +1,37 @@
+name: vet-leads
+on:
+  workflow_dispatch: {}
+  push: {paths: ["vet/leads.csv"]}
+permissions: {contents: write}
+jobs:
+  vet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13", cache: pip, cache-dependency-path: requirements.lock}
+      - run: python -m venv /tmp/venv && /tmp/venv/bin/pip install -q -r requirements.lock ugali==1.9.0 tabulate
+      - id: iso
+        uses: actions/cache@v4
+        with: {path: /tmp/parsec, key: parsec-bressan2012-8cb69e9d}
+      - if: steps.iso.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p /tmp/parsec && cd /tmp/parsec
+          curl -sSL -o iso.tgz https://github.com/DarkEnergySurvey/ugali/releases/download/v1.9.0/ugali-des-bressan2012.tar.gz
+          echo "8cb69e9d497fd82bee5112b40206aeb2ce00796ef8a3e79e31595da91f124325  iso.tgz" | sha256sum -c
+          tar -xzf iso.tgz && rm iso.tgz
+      - run: |
+          git clone -q https://github.com/DarkEnergySurvey/simple /tmp/simple && git -C /tmp/simple checkout -q 14dc9fa0d39c4cd95b2b32790fe7c25a18c3280c
+          sudo mkdir -p /home/claude/darkenergysurvey /home/claude/untrusted && sudo chown -R $USER /home/claude
+          ln -s $GITHUB_WORKSPACE/ufd2 /home/claude/ufd2; ln -s $GITHUB_WORKSPACE/run2 /home/claude/run2
+          ln -s /tmp/simple /home/claude/darkenergysurvey/simple; ln -s /tmp/parsec /home/claude/untrusted/parsec_data
+      - name: Vet
+        env: {OMP_NUM_THREADS: "1", UGALIDIR: /home/claude/untrusted/parsec_data, SWEEP_DIR: /tmp/sweeps, SWEEP_KEEP: "6"}
+        run: /tmp/venv/bin/python -W ignore run2/vet.py
+      - name: Commit report
+        if: always()
+        run: |
+          git config user.name "dr11-search-bot"; git config user.email "actions@users.noreply.github.com"
+          git add -f vet/report.md vet/report.csv || true; git commit -qm "vet report" || true
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
