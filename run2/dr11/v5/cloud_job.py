@@ -14,4 +14,11 @@ todo=[t for t in json.load(open(TODO)) if t not in done]
 blocks=[todo[i:i+4] for i in range(0,len(todo),4)]; mine=[t for b in blocks[job::nj] for t in b]
 json.dump(mine,open("run2/dr11/order.json","w")); print("job",job,"remaining overall",len(todo),"mine",len(mine),flush=True)
 ps=[subprocess.Popen([sys.executable,"-W","ignore","run2/dr11/v5/search.py",str(i),str(npr)],env=dict(os.environ,LIVE="1",UFD_CACHE=f"/tmp/cache{i}")) for i in range(npr)]
+import signal,time
+def stop(*a):
+    for p in ps: p.terminate()
+    time.sleep(5)
+    for p in ps: p.kill()
+    sys.exit(0)
+signal.signal(signal.SIGTERM,stop)
 print("exit codes",[p.wait() for p in ps])
