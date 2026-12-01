@@ -1,27 +1,19 @@
 name: dr11-search
-on:
-  workflow_dispatch:
-    inputs:
-      njobs: {description: "parallel jobs", default: "16"}
-permissions:
-  contents: write
+on: {workflow_dispatch: {}}
+permissions: {contents: write}
 jobs:
   search:
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 355
     strategy:
       fail-fast: false
-      max-parallel: 20
-      matrix:
-        job: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]
+      matrix: {job: [0,1,2,3,4,5,6,7,8,9]}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.13"}
       - name: Install
-        run: |
-          python -m venv /tmp/venv
-          /tmp/venv/bin/pip install -q -r requirements.lock ugali==1.9.0
+        run: python -m venv /tmp/venv && /tmp/venv/bin/pip install -q -r requirements.lock ugali==1.9.0
       - name: Isochrones and simple (pinned, checksummed)
         run: |
           mkdir -p /tmp/parsec && cd /tmp/parsec
@@ -32,19 +24,16 @@ jobs:
       - name: Layout
         run: |
           sudo mkdir -p /home/claude/darkenergysurvey /home/claude/untrusted && sudo chown -R $USER /home/claude
-          ln -s $GITHUB_WORKSPACE/ufd2 /home/claude/ufd2
-          ln -s $GITHUB_WORKSPACE/run2 /home/claude/run2
-          ln -s /tmp/simple /home/claude/darkenergysurvey/simple
-          ln -s /tmp/parsec /home/claude/untrusted/parsec_data
-          ls /home/claude/untrusted/parsec_data
-      - name: Search
+          ln -s $GITHUB_WORKSPACE/ufd2 /home/claude/ufd2; ln -s $GITHUB_WORKSPACE/run2 /home/claude/run2
+          ln -s /tmp/simple /home/claude/darkenergysurvey/simple; ln -s /tmp/parsec /home/claude/untrusted/parsec_data
+      - name: Search, saving results every 30 minutes
         env: {OMP_NUM_THREADS: "1", UGALIDIR: /home/claude/untrusted/parsec_data}
-        run: timeout 20000 /tmp/venv/bin/python run2/dr11/v5/cloud_job.py ${{ matrix.job }} 16 4 || true
-      - name: Save results to branch
-        if: always()
         run: |
           git config user.name "dr11-search-bot"; git config user.email "actions@users.noreply.github.com"
-          git checkout -b results-job-${{ matrix.job }}
-          git add -f run2/dr11/v5/search || true
-          git commit -qm "results job ${{ matrix.job }}" || true
-          git push -f origin results-job-${{ matrix.job }}
+          git checkout -b results2-job-${{ matrix.job }}
+          end=$((SECONDS+19500))
+          while [ $SECONDS -lt $end ]; do
+            timeout 1800 /tmp/venv/bin/python run2/dr11/v5/cloud_job.py ${{ matrix.job }} 10 3 || true
+            git add -f run2/dr11/v5/search; git commit -qm "partial results" || true; git push -qf origin results2-job-${{ matrix.job }} || true
+            left=$(/tmp/venv/bin/python -c "import json,os;print(sum(not os.path.exists(f'run2/dr11/v5/search/{t}.json') for t in json.load(open('run2/dr11/order.json'))))"); [ "$left" = 0 ] && break
+          done
