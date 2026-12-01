@@ -1,3 +1,6 @@
 tile,ra,dec,verdict,evidence
 3339,212.729,26.661,background galaxy group,"all 6 members g=23.7-24.4 at the faint limit, none brighter (wrong for an old cluster at 20 kpc); 1.6 arcsec pair = split source; image shows a loose group of faint extended galaxies"
 4366,221.1913,17.5908,rejected,"fails brightness rule"
+1804,194.7566,44.3192,rejected,"consistent with chance: 5-7 star clumps occur several times per tile"
+3258,344.2692,28.6268,low priority,"z<7; 4.5 sigma aperture excess"
+3129,342.0172,30.1444,low priority,"z<7; 4.5 sigma aperture excess"

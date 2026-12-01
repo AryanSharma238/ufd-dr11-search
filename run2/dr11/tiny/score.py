@@ -18,5 +18,5 @@ d=t[t.z>=5].copy(); d["cls"]=pd.Series([cls(p) for p in d.itertuples()],index=d.
 print("tiles",len(glob.glob(f"{D}/*.json")),"| detections z>=5:",len(d),"| unexplained:",int((d.cls=="UNEXPLAINED").sum()))
 print(d.sort_values("z",ascending=False)[["tile","ra","dec","dm","z","n","exp","cls"]].round(3).head(30).to_string(index=False))
 d.to_csv(f"{D}_detections.csv",index=False)
-u=d[d.cls=="UNEXPLAINED"]
-open(D+"/../SUMMARY_"+D.rstrip("/").split("/")[-1]+".md","w").write(f"# Tiny-object mode: {D}\nTiles: {len(glob.glob(D+'/*.json'))}; detections z>=5: {len(d)}; unexplained: {len(u)}\n\n"+(u.round(4).to_markdown(index=False) if len(u) else "none")+"\n")
+u=d[(d.cls=="UNEXPLAINED")&(d.z>=7)]; low=d[(d.cls=="UNEXPLAINED")&(d.z<7)]
+open(D+"/../SUMMARY_"+D.rstrip("/").split("/")[-1]+".md","w").write(f"# Tiny-object mode: {D}\nTiles: {len(glob.glob(D+'/*.json'))}; detections z>=5: {len(d)}; unexplained leads (z>=7): {len(u)}; low-priority unexplained (5<=z<7): {len(low)}\n\n"+(u.round(4).to_markdown(index=False) if len(u) else "none")+"\n")

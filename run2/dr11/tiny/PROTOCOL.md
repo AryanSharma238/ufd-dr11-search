@@ -14,3 +14,8 @@ detections not near known objects, counted per tile on the same tiles.
 Luminosity-function check: a lead must have >=2 members within 15" at least 1 mag brighter than the local g limit
 (g < depth10_g - 1). Leads made only of faint-limit sources are rejected as background galaxy groups or noise.
 First rejected this way: tile 3339 (212.729, +26.661).
+## Threshold change 2026-12-01 22:35 (after a chance-rate test, applied to all tiles)
+Chance test on 40 local DR11 tiles: star-centred 15" circles holding >=7 PSF stars occur 0-6 times per typical tile
+by chance (mean 21 incl. crowded tiles). So 5-7-star clumps at z~5 are expected thousands of times sky-wide.
+Leads now require z >= 7 (known-object recoveries at z>=7 in the test: Whiting 1 13.8, Fornax 1/2 8.3/9.0).
+Peaks with 5 <= z < 7 are listed as low priority only. Lead t1804 (194.7566, +44.3192) rejected as consistent with chance.
