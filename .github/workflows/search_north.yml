@@ -1,0 +1,77 @@
+name: dr11-north-search
+on:
+  workflow_dispatch: {}
+  schedule: [{cron: "47 */3 * * *"}]      # safety net: restarts the chain if it ever stops
+permissions: {contents: write, actions: write}
+concurrency: {group: dr11-north-search, cancel-in-progress: false}
+jobs:
+  search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix: {job: [0,1,2,3,4,5,6,7]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13", cache: pip, cache-dependency-path: requirements.lock}
+      - name: Install
+        run: python -m venv /tmp/venv && /tmp/venv/bin/pip install -q -r requirements.lock ugali==1.9.0
+      - name: Isochrones (cached) and simple (pinned)
+        id: iso
+        uses: actions/cache@v4
+        with: {path: /tmp/parsec, key: parsec-bressan2012-8cb69e9d}
+      - name: Fetch isochrones if not cached
+        if: steps.iso.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p /tmp/parsec && cd /tmp/parsec
+          curl -sSL -o iso.tgz https://github.com/DarkEnergySurvey/ugali/releases/download/v1.9.0/ugali-des-bressan2012.tar.gz
+          echo "8cb69e9d497fd82bee5112b40206aeb2ce00796ef8a3e79e31595da91f124325  iso.tgz" | sha256sum -c
+          tar -xzf iso.tgz && rm iso.tgz
+      - name: Layout
+        run: |
+          git clone -q https://github.com/DarkEnergySurvey/simple /tmp/simple && git -C /tmp/simple checkout -q 14dc9fa0d39c4cd95b2b32790fe7c25a18c3280c
+          sudo mkdir -p /home/claude/darkenergysurvey /home/claude/untrusted && sudo chown -R $USER /home/claude
+          ln -s $GITHUB_WORKSPACE/ufd2 /home/claude/ufd2; ln -s $GITHUB_WORKSPACE/run2 /home/claude/run2
+          ln -s /tmp/simple /home/claude/darkenergysurvey/simple; ln -s /tmp/parsec /home/claude/untrusted/parsec_data
+      - name: Search (saves to its own branch every 25 min)
+        env: {OMP_NUM_THREADS: "1", UGALIDIR: /home/claude/untrusted/parsec_data, DATASET: north, RESULTS: results_north, TODO: run2/dr11/todo_north.json}
+        run: |
+          git config user.name "dr11-search-bot"; git config user.email "actions@users.noreply.github.com"
+          B=wn/${{ github.run_id }}-${{ matrix.job }}; git checkout -q -b $B
+          end=$((SECONDS+15600))
+          while [ $SECONDS -lt $end ]; do
+            timeout 1500 /tmp/venv/bin/python run2/dr11/v5/cloud_job.py ${{ matrix.job }} 8 2 || true
+            git add -f run2/dr11/v5/search; git commit -qm partial || true; git push -qf origin $B || true
+            [ "$(python3 -c "import json;print(len(json.load(open('run2/dr11/order.json'))))")" = 0 ] && break
+          done
+  collect:
+    needs: search
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {fetch-depth: 1}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - name: Merge worker branches into results/
+        run: |
+          mkdir -p results_north/tiles
+          for b in $(git ls-remote --heads origin "wn/*" | awk '{print $2}' | sed 's#refs/heads/##'); do
+            git fetch -q --depth=1 origin $b && git archive FETCH_HEAD run2/dr11/v5/search 2>/dev/null | tar -x -C /tmp || true
+            for f in /tmp/run2/dr11/v5/search/*.json; do [ -f "$f" ] || continue
+              python3 -c "import json,sys;s=json.load(open(sys.argv[1])).get('status','');sys.exit(0 if s in('ok','no data') else 1)" "$f" && cp "$f" results_north/tiles/; done
+            rm -rf /tmp/run2; git push -q origin --delete $b || true
+          done
+      - name: Classify and summarise
+        run: |
+          python -m venv /tmp/v && /tmp/v/bin/pip install -q numpy pandas healpy tabulate
+          RESULTS=results_north TODO=run2/dr11/todo_north.json /tmp/v/bin/python run2/classify.py | tee /tmp/sum.txt
+          echo "LEFT=$(grep REMAINING /tmp/sum.txt | awk '{print $2}')" >> $GITHUB_ENV
+      - name: Commit results and restart if tiles remain
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          git config user.name "dr11-search-bot"; git config user.email "actions@users.noreply.github.com"
+          git add results_north; git commit -qm "results: $LEFT tiles left" || true
+          for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
+          if [ "${LEFT:-1}" -gt 0 ]; then gh workflow run search_north.yml -R ${{ github.repository }} --ref main; fi

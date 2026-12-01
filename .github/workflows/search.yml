@@ -10,7 +10,7 @@ jobs:
     timeout-minutes: 300
     strategy:
       fail-fast: false
-      matrix: {job: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]}
+      matrix: {job: [0,1,2,3,4,5,6,7,8,9,10,11]}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -41,7 +41,7 @@ jobs:
           B=w/${{ github.run_id }}-${{ matrix.job }}; git checkout -q -b $B
           end=$((SECONDS+15600))
           while [ $SECONDS -lt $end ]; do
-            timeout 1500 /tmp/venv/bin/python run2/dr11/v5/cloud_job.py ${{ matrix.job }} 20 2 || true
+            timeout 1500 /tmp/venv/bin/python run2/dr11/v5/cloud_job.py ${{ matrix.job }} 12 2 || true
             git add -f run2/dr11/v5/search; git commit -qm partial || true; git push -qf origin $B || true
             [ "$(python3 -c "import json;print(len(json.load(open('run2/dr11/order.json'))))")" = 0 ] && break
           done

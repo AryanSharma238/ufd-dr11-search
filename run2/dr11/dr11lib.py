@@ -1,3 +1,4 @@
+import os as _os
 """Exploratory DR11 adapter. Separate from the locked v0.1.2 pipeline: the detector code is imported unchanged;
 only the star query (Legacy Surveys DR11 south) and a survey config entry are supplied here. NOT CALIBRATED."""
 import sys
@@ -15,7 +16,7 @@ def load_cfg():
     cfg=config.load("/home/claude/ufd2/config/pipeline.yaml")
     cfg["paths"]["ugali_dir"]="/home/claude/untrusted/parsec_data"
     cfg["paths"]["simple_utils"]="/home/claude/darkenergysurvey/simple/simple/simple_utils.py"
-    cfg["surveys"][SURVEY]=dict(table="ls_dr11.tractor_s",ext_column="type",ugali_ext=[0,0],simple_ext=[0,0],
+    cfg["surveys"][SURVEY]=dict(table=("ls_dr11.tractor_n" if _os.environ.get("DATASET")=="north" else "ls_dr11.tractor_s"),ext_column="type",ugali_ext=[0,0],simple_ext=[0,0],
         simple_mag_max=24.0,thresholds=dict(gr=8.0,gi=7.5,sig=6.5))   # DELVE DR3 cuts BORROWED, uncalibrated here
     cfg["query"]["gmax"]=24.5
     return cfg

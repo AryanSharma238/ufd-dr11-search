@@ -1,15 +1,16 @@
 """usage: cloud_job.py job njobs nproc. Remaining tiles = todo.json minus results/*.json with status ok/no data.
 Interleaved blocks of 4 neighbouring tiles per job (shares downloads, spreads sky)."""
 import sys,json,os,glob,subprocess
+RES=os.environ.get("RESULTS","results"); TODO=os.environ.get("TODO","run2/dr11/todo.json")
 job,nj,npr=map(int,sys.argv[1:4])
 done=set()
-for p in glob.glob("results/tiles/*.json")+glob.glob("run2/dr11/v5/search/*.json"):
+for p in glob.glob(RES+"/tiles/*.json")+glob.glob("run2/dr11/v5/search/*.json"):
     try:
         if json.load(open(p)).get("status") in ("ok","no data"): done.add(int(os.path.basename(p)[:-5]))
     except Exception: pass
 for p in glob.glob("run2/dr11/v5/search/*.json"):          # retry server failures
     if json.load(open(p)).get("status","").startswith("error"): os.remove(p)
-todo=[t for t in json.load(open("run2/dr11/todo.json")) if t not in done]
+todo=[t for t in json.load(open(TODO)) if t not in done]
 blocks=[todo[i:i+4] for i in range(0,len(todo),4)]; mine=[t for b in blocks[job::nj] for t in b]
 json.dump(mine,open("run2/dr11/order.json","w")); print("job",job,"remaining overall",len(todo),"mine",len(mine),flush=True)
 ps=[subprocess.Popen([sys.executable,"-W","ignore","run2/dr11/v5/search.py",str(i),str(npr)],env=dict(os.environ,LIVE="1",UFD_CACHE=f"/tmp/cache{i}")) for i in range(npr)]
