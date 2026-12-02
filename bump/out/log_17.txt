@@ -61,3 +61,12 @@ tile 5404: 157856 stars, 586 windows, max z 9.40, 417s
 tile 11657: 220928 stars, 369 windows, max z 10.01, 269s
 tile 11584: 388943 stars, 675 windows, max z 15.10, 381s
 tile 11507: 448687 stars, 702 windows, max z 14.80, 490s
+tile 11426: 486130 stars, 698 windows, max z 25.26, 553s
+tile 5664 ERROR window shape cannot be larger than input array shape
+tile 11729: 198594 stars, 629 windows, max z 10.73, 454s
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job.py:27: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 7463 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+tile 6956: 207782 stars, 572 windows, max z 4.70, 435s
