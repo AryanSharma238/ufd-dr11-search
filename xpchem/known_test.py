@@ -3,7 +3,8 @@ with vs without the metallicity cut (same z definition as search.py)."""
 import numpy as np, pandas as pd, sys
 from scipy.stats import poisson, norm
 from sklearn.neighbors import BallTree
-df = pd.read_parquet(sys.argv[1]); df = df[~((df.parallax - 3*df.parallax_error) > 0.1)]
+df = pd.read_parquet(sys.argv[1])
+if "parallax_error" in df: df = df[~((df.parallax - 3*df.parallax_error) > 0.1)]
 kn = pd.read_csv("run2/known_objects.csv", encoding="utf-8-sig"); kn = kn.rename(columns={kn.columns[0]: "Name"})
 T = {"chem": df[df.mh_xgboost < -2.0], "nochem": df}
 T = {k: BallTree(np.radians(np.c_[v.dec.values, v.ra.values]), metric="haversine") for k, v in T.items()}

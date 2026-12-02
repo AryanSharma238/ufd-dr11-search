@@ -8,7 +8,7 @@ from sklearn.neighbors import BallTree
 rng = np.random.default_rng(42)
 df = pd.read_parquet(sys.argv[1]); out = sys.argv[2]; nfake = int(sys.argv[3]) if len(sys.argv) > 3 else 1500
 mh = [c for c in df.columns if c.startswith("mh")][0]
-if "parallax" in df: df = df[~((df.parallax - 3*df.parallax_error) > 0.1)]
+if "parallax_error" in df: df = df[~((df.parallax - 3*df.parallax_error) > 0.1)]
 from astropy.coordinates import SkyCoord; import astropy.units as u
 # random positions uniform on sky, keep where catalogue has stars
 lon = rng.uniform(0, 360, nfake*3); sl = rng.uniform(-1, 1, nfake*3); lat = np.degrees(np.arcsin(sl))

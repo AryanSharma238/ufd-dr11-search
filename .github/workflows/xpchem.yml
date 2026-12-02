@@ -12,7 +12,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
       - run: pip install -q pandas pyarrow healpy scikit-learn scipy
-      - run: sudo apt-get -qq install -y aria2 && aria2c -q -x16 -s16 -k5M -d /tmp -o t2.csv.gz "https://zenodo.org/records/7945154/files/table_2_catwise.csv.gz?download=1"
+      - run: sudo apt-get -qq install -y aria2 && aria2c -q -x16 -s16 -k5M -d /tmp -o t2.csv.gz "https://zenodo.org/records/7945154/files/table_1_catwise.csv.gz?download=1"
       - run: python xpchem/prep.py /tmp/t2.csv.gz /tmp/all.parquet 99 | tee xpchem/prep.log
       - run: python xpchem/search.py /tmp/all.parquet xpchem/peaks_chem.csv -2.0 | tee xpchem/search_chem.log
       - run: set -o pipefail; pip install -q astropy && mkdir -p /tmp/sfd && for h in ngp sgp; do curl -sSL -o /tmp/sfd/SFD_dust_4096_$h.fits https://github.com/kbarbary/sfddata/raw/master/SFD_dust_4096_$h.fits; done && python xpchem/known_test.py /tmp/all.parquet | tee xpchem/known_test.log && python xpchem/inject.py /tmp/all.parquet xpchem/inject.csv 1500 | tee xpchem/inject.log

@@ -5,6 +5,9 @@ parts = []; n = 0
 for i, ch in enumerate(pd.read_csv(src, chunksize=2_000_000)):
     if i == 0: print("COLUMNS:", list(ch.columns), flush=True)
     mh = [c for c in ch.columns if c.startswith("mh")][0]
-    n += len(ch); parts.append(ch[ch[mh] < cut])
+    n += len(ch); m = ch[mh] < cut
+    if 'logg_xgboost' in ch: m &= ch.logg_xgboost < 3.5   # giants only
+    keep = [c for c in ('source_id','ra','dec','l','b','parallax','parallax_error','pmra','pmdec','phot_g_mean_mag',mh,'logg_xgboost') if c in ch]
+    parts.append(ch.loc[m, keep])
 df = pd.concat(parts); df.to_parquet(out)
 print(f"rows scanned {n}, kept {len(df)} with {mh}<{cut}")
