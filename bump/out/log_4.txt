@@ -32,3 +32,5 @@ tile 4894: 228252 stars, 561 windows, max z 8.47, 624s
 tile 11586: 248783 stars, 689 windows, max z 16.11, 630s
 tile 11509: 282383 stars, 661 windows, max z 6.66, 672s
 tile 11428: 317733 stars, 657 windows, max z 7.66, 711s
+tile 11658: 254618 stars, 684 windows, max z 20.23, 601s
+tile 11585: 302113 stars, 676 windows, max z 9.97, 596s
