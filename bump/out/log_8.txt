@@ -1,3 +1,6 @@
-job 8: 90 tiles
-tile 4419: 42641 stars, 577 windows, max z 11.27, 387s
-tile 4420: 40854 stars, 598 windows, max z 20.48, 437s
+job 8: 96 tiles
+tile 3917 ERROR window shape cannot be larger than input array shape
+tile 3918 ERROR window shape cannot be larger than input array shape
+tile 2924 ERROR window shape cannot be larger than input array shape
+tile 9335 ERROR window shape cannot be larger than input array shape
+tile 9463 ERROR window shape cannot be larger than input array shape
