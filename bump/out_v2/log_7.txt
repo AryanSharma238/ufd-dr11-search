@@ -8,3 +8,7 @@ tile 9184: 75941 stars, 572 windows, max z 4.79, 394s
 tile 9313: 80185 stars, 588 windows, max z 4.61, 385s
 tile 9441: 74395 stars, 594 windows, max z 8.70, 395s
 tile 9057: 82815 stars, 585 windows, max z 3.47, 384s
+tile 9185: 82881 stars, 580 windows, max z 5.09, 463s
+tile 9314 ERROR window shape cannot be larger than input array shape
+tile 9058: 71682 stars, 540 windows, max z 5.78, 360s
+tile 10339: 110170 stars, 623 windows, max z 3.66, 383s
