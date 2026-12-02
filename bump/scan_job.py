@@ -22,6 +22,7 @@ for t in mine:
         parts = [sweep.tile_stars(t, noi=n, gmax=24.5, tile_of=tiles.tile_of) for n in (False, True)]
         d = pd.concat([p for p in parts if p is not None], ignore_index=True)
         d = d[(d.g < 24.5) & (d.r < 24.5)]
+        d = d[(d.maskbits.astype(int) & (2 | 2048)) == 0]   # v2: drop BRIGHT (bit 1) and MEDIUM (bit 11) bright-star zones
         ii = np.where((d.i > 10) & (d.i < 30), d.i, np.nan)
         X = np.c_[d.g, d.g - d.r, d.r - ii]
         rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA

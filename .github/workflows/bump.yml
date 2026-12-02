@@ -21,10 +21,10 @@ jobs:
         run: |
           git config user.name "bump-bot"; git config user.email "actions@users.noreply.github.com"
           B=b/${{ github.run_id }}-${{ matrix.job }}; git checkout -q -b $B
-          python bump/scan_job.py ${{ matrix.job }} 20 run2/dr11/todo.json bump/out > /tmp/log.txt 2>&1 &
+          python bump/scan_job.py ${{ matrix.job }} 20 run2/dr11/todo.json bump/out_v2 > /tmp/log.txt 2>&1 &
           P=$!
           while kill -0 $P 2>/dev/null; do
-            sleep 1200; cp /tmp/log.txt bump/out/log_${{ matrix.job }}.txt
-            git add -f bump/out; git commit -qm partial || true; git push -qf origin $B || true
+            sleep 1200; cp /tmp/log.txt bump/out_v2/log_${{ matrix.job }}.txt
+            git add -f bump/out_v2; git commit -qm partial || true; git push -qf origin $B || true
           done
-          cp /tmp/log.txt bump/out/log_${{ matrix.job }}.txt; git add -f bump/out; git commit -qm final || true; git push -qf origin $B
+          cp /tmp/log.txt bump/out_v2/log_${{ matrix.job }}.txt; git add -f bump/out_v2; git commit -qm final || true; git push -qf origin $B
