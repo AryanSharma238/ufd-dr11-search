@@ -51,3 +51,31 @@ tile 12095 ERROR window shape cannot be larger than input array shape
 tile 3096 ERROR window shape cannot be larger than input array shape
 tile 4124: 135620 stars, 575 windows, max z 4.07, 428s
 tile 11062: 727192 stars, 708 windows, max z 20.42, 354s
+tile 10961: 804900 stars, 705 windows, max z 21.69, 500s
+tile 10856: 956945 stars, 703 windows, max z 15.70, 578s
+tile 4640: 51022 stars, 200 windows, max z 12.11, 113s
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job.py:27: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 4513 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job.py:27: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 4896 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job.py:27: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 4769 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job.py:27: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 4641 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job.py:27: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 4897 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
