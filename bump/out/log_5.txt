@@ -30,3 +30,8 @@ tile 10807: 131247 stars, 616 windows, max z 19.76, 355s
 tile 3559: 104641 stars, 575 windows, max z 19.71, 331s
 tile 3431: 101958 stars, 553 windows, max z 5.85, 327s
 tile 3815: 96018 stars, 576 windows, max z 7.57, 243s
+tile 3687: 95519 stars, 576 windows, max z 4.35, 230s
+tile 3558: 77223 stars, 552 windows, max z 9.33, 232s
+tile 3430: 81081 stars, 586 windows, max z 4.36, 230s
+tile 3814: 92147 stars, 576 windows, max z 6.04, 231s
+tile 3686: 88624 stars, 576 windows, max z 5.75, 219s
