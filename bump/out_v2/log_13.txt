@@ -13,3 +13,6 @@ tile 4559: 5571 stars, 258 windows, max z 5.42, 82s
 tile 8030: 68760 stars, 575 windows, max z 3.50, 401s
 tile 7645: 59669 stars, 564 windows, max z 3.90, 376s
 tile 7774: 58405 stars, 575 windows, max z 3.12, 414s
+tile 7902: 69246 stars, 575 windows, max z 3.31, 386s
+tile 7646: 62754 stars, 598 windows, max z 5.34, 467s
+tile 11015: 80413 stars, 676 windows, max z 9.23, 387s
