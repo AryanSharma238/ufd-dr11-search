@@ -20,3 +20,5 @@ tile 2982 ERROR No objects to concatenate
 tile 6316: 170719 stars, 462 windows, max z 9.72, 906s
 tile 6187 ERROR Shape of passed values is (0, 1), indices imply (0, 4)
 tile 4913: 140851 stars, 572 windows, max z 4.40, 721s
+tile 4530: 141526 stars, 586 windows, max z 6.93, 850s
+tile 4657: 150267 stars, 567 windows, max z 6.00, 886s
