@@ -1,2 +1,2 @@
-COLUMNS: ['source_id', 'l', 'b', 'ra', 'dec', 'parallax', 'parallax_error', 'pmra', 'pmra_error', 'pmdec', 'pmdec_error', 'ruwe', 'radial_velocity', 'radial_velocity_error', 'phot_g_mean_mag', 'phot_bp_mean_mag', 'phot_rp_mean_mag', 'catwise_w1', 'catwise_w2', 'mh_xgboost', 'teff_xgboost', 'logg_xgboost', 'in_training_sample']
-rows scanned 17558141, kept 17558141 with mh_xgboost<99.0
+COLUMNS: ['source_id', 'catwise_w1', 'catwise_w2', 'in_training_sample', 'mh_xgboost', 'teff_xgboost', 'logg_xgboost']
+rows scanned 174922161, kept 49498004 with mh_xgboost<99.0
