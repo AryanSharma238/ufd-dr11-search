@@ -51,3 +51,8 @@ tile 9073: 126260 stars, 579 windows, max z 9.28, 328s
 tile 9201: 124710 stars, 550 windows, max z 5.19, 372s
 tile 9330: 132109 stars, 572 windows, max z 5.26, 310s
 tile 9329: 150736 stars, 572 windows, max z 4.60, 303s
+tile 9077: 49596 stars, 391 windows, max z 5.60, 302s
+tile 9205: 45363 stars, 504 windows, max z 4.09, 267s
+tile 9204: 8938 stars, 207 windows, max z 4.49, 66s
+tile 9333: 83150 stars, 408 windows, max z 7.30, 230s
+tile 9461: 82994 stars, 600 windows, max z 3.74, 253s
