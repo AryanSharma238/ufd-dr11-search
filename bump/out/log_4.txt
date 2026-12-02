@@ -27,3 +27,4 @@ tile 10494 ERROR window shape cannot be larger than input array shape
 tile 10612 ERROR window shape cannot be larger than input array shape
 tile 10726 ERROR window shape cannot be larger than input array shape
 tile 2967 ERROR window shape cannot be larger than input array shape
+tile 4638: 237287 stars, 598 windows, max z 17.05, 797s
