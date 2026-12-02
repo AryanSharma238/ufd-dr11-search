@@ -25,3 +25,4 @@ tile 3049 ERROR window shape cannot be larger than input array shape
 tile 3305: 71390 stars, 603 windows, max z 23.18, 572s
 tile 11307: 269393 stars, 381 windows, max z 21.17, 425s
 tile 6511: 71737 stars, 583 windows, max z 14.57, 584s
+tile 8308: 82746 stars, 593 windows, max z 13.81, 741s
