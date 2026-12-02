@@ -36,3 +36,6 @@ tile 9984: 89532 stars, 552 windows, max z 5.98, 375s
 tile 10114: 130415 stars, 566 windows, max z 15.62, 470s
 tile 10113: 120294 stars, 574 windows, max z 5.32, 407s
 tile 10241: 116232 stars, 532 windows, max z 5.22, 342s
+tile 10240: 90448 stars, 672 windows, max z 5.14, 294s
+tile 10367: 61717 stars, 580 windows, max z 5.16, 211s
+tile 12091: 334241 stars, 572 windows, max z 13.55, 474s
