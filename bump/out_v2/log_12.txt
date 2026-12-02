@@ -12,3 +12,5 @@ tile 7518: 58805 stars, 598 windows, max z 4.63, 489s
 tile 7133: 59845 stars, 572 windows, max z 6.49, 464s
 tile 10694: 85678 stars, 663 windows, max z 4.66, 567s
 tile 10579: 81982 stars, 666 windows, max z 3.43, 479s
+tile 10460: 80020 stars, 665 windows, max z 12.10, 463s
+tile 10695: 94325 stars, 624 windows, max z 3.77, 473s
