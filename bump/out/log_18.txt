@@ -48,3 +48,6 @@ tile 9848: 47769 stars, 242 windows, max z 4.29, 107s
 tile 10831: 326860 stars, 670 windows, max z 17.10, 428s
 tile 10830: 313198 stars, 552 windows, max z 18.03, 290s
 tile 10937: 404855 stars, 673 windows, max z 15.08, 547s
+tile 12271: 167963 stars, 562 windows, max z 9.26, 385s
+tile 12006: 535439 stars, 590 windows, max z 23.55, 348s
+tile 11956: 608359 stars, 565 windows, max z 15.39, 349s
