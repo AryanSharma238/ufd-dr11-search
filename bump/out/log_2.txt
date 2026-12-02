@@ -23,3 +23,5 @@ tile 4199: 93524 stars, 575 windows, max z 8.24, 591s
 tile 4070: 97244 stars, 600 windows, max z 5.93, 623s
 tile 3942: 108928 stars, 571 windows, max z 30.78, 593s
 tile 4198: 118498 stars, 575 windows, max z 6.43, 599s
+tile 12081: 133888 stars, 564 windows, max z 5.09, 638s
+tile 12120: 137787 stars, 578 windows, max z 26.65, 626s
