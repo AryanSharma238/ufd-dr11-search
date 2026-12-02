@@ -34,3 +34,7 @@ tile 2924 ERROR window shape cannot be larger than input array shape
 tile 11630: 344682 stars, 571 windows, max z 20.59, 350s
 tile 3057: 51009 stars, 580 windows, max z 7.12, 397s
 tile 11996: 372036 stars, 605 windows, max z 15.11, 341s
+tile 11946: 456773 stars, 585 windows, max z 18.53, 361s
+tile 10486: 129170 stars, 473 windows, max z 12.85, 333s
+tile 10485: 162115 stars, 663 windows, max z 9.90, 349s
+tile 10604: 141287 stars, 315 windows, max z 14.45, 297s
