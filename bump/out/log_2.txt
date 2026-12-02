@@ -16,3 +16,4 @@ tile 10459: 87958 stars, 685 windows, max z 5.87, 689s
 tile 11301: 120725 stars, 616 windows, max z 6.99, 590s
 tile 11210: 120203 stars, 639 windows, max z 9.51, 640s
 tile 11115: 117542 stars, 636 windows, max z 7.78, 662s
+tile 4071: 94036 stars, 600 windows, max z 6.50, 709s
