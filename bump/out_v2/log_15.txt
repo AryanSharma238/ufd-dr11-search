@@ -38,3 +38,6 @@ tile 9715: 139189 stars, 563 windows, max z 13.14, 442s
 tile 9844: 149049 stars, 580 windows, max z 13.54, 260s
 tile 9714 ERROR <urlopen error [Errno 111] Connection refused>
 tile 9843: 108775 stars, 350 windows, max z 7.72, 177s
+tile 11997: 342140 stars, 617 windows, max z 12.85, 325s
+tile 10488: 161980 stars, 659 windows, max z 6.11, 468s
+tile 10487: 175961 stars, 716 windows, max z 13.31, 461s
