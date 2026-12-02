@@ -22,3 +22,5 @@ tile 6187 ERROR Shape of passed values is (0, 1), indices imply (0, 4)
 tile 4913: 140851 stars, 572 windows, max z 4.40, 721s
 tile 4530: 141526 stars, 586 windows, max z 6.93, 850s
 tile 4657: 150267 stars, 567 windows, max z 6.00, 886s
+tile 4785: 153763 stars, 572 windows, max z 7.73, 609s
+tile 4912: 159978 stars, 572 windows, max z 10.25, 475s
