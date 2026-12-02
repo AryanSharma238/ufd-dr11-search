@@ -16,3 +16,6 @@ tile 3278 ERROR window shape cannot be larger than input array shape
 tile 5083 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
 tile 4069: 100666 stars, 432 windows, max z 5.86, 369s
 tile 3941: 76782 stars, 338 windows, max z 9.15, 268s
+tile 11626: 130877 stars, 600 windows, max z 9.91, 382s
+tile 11552: 152732 stars, 588 windows, max z 11.91, 381s
+tile 5483: 95040 stars, 594 windows, max z 7.82, 615s
