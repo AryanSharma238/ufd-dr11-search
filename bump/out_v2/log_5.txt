@@ -40,3 +40,6 @@ tile 11886: 121765 stars, 600 windows, max z 9.92, 373s
 tile 11941 ERROR <urlopen error [Errno -2] Name or service not known>
 tile 11992 ERROR <urlopen error [Errno -2] Name or service not known>
 tile 6124 ERROR <urlopen error [Errno -2] Name or service not known>
+tile 6380: 83498 stars, 594 windows, max z 2.72, 430s
+tile 6252: 87010 stars, 572 windows, max z 11.24, 375s
+tile 6123: 90143 stars, 567 windows, max z 3.88, 327s
