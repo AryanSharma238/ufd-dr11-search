@@ -39,3 +39,6 @@ tile 11993: 171605 stars, 574 windows, max z 11.23, 408s
 tile 11888: 186069 stars, 579 windows, max z 13.63, 484s
 tile 8304: 86709 stars, 587 windows, max z 4.11, 501s
 tile 8431: 92416 stars, 564 windows, max z 5.27, 385s
+tile 8303: 87965 stars, 559 windows, max z 4.02, 385s
+tile 8559: 85954 stars, 552 windows, max z 4.16, 339s
+tile 11890: 287528 stars, 593 windows, max z 11.82, 487s
