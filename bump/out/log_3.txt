@@ -60,3 +60,8 @@ tile 9993: 183555 stars, 570 windows, max z 18.45, 270s
 tile 9994: 199261 stars, 553 windows, max z 10.29, 341s
 tile 10122: 222081 stars, 577 windows, max z 14.40, 276s
 tile 10123: 233751 stars, 569 windows, max z 33.79, 352s
+tile 10249: 246223 stars, 569 windows, max z 17.88, 250s
+tile 10250: 265847 stars, 567 windows, max z 16.77, 229s
+tile 10375: 286272 stars, 584 windows, max z 28.23, 229s
+tile 10376: 319923 stars, 578 windows, max z 37.05, 230s
+tile 12258: 164121 stars, 578 windows, max z 15.25, 271s
