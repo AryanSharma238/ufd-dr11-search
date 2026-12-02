@@ -5,3 +5,6 @@ tile 2893 ERROR window shape cannot be larger than input array shape
 tile 2894 ERROR Shape of passed values is (0, 1), indices imply (0, 4)
 tile 11209: 103201 stars, 652 windows, max z 8.70, 487s
 tile 11114: 101853 stars, 651 windows, max z 5.62, 482s
+tile 3557: 98910 stars, 576 windows, max z 5.78, 450s
+tile 3429: 99957 stars, 581 windows, max z 9.39, 448s
+tile 3813: 106911 stars, 576 windows, max z 4.96, 365s
