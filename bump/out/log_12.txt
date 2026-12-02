@@ -3,6 +3,9 @@ tile 2883 ERROR window shape cannot be larger than input array shape
 tile 2884 ERROR window shape cannot be larger than input array shape
 tile 2893 ERROR window shape cannot be larger than input array shape
 tile 2894 ERROR Shape of passed values is (0, 1), indices imply (0, 4)
-tile 8414: 79189 stars, 576 windows, max z 16.52, 328s
-tile 8158: 82894 stars, 600 windows, max z 9.81, 391s
-tile 11300: 105837 stars, 653 windows, max z 6.95, 308s
+tile 3088 ERROR window shape cannot be larger than input array shape
+tile 3089 ERROR window shape cannot be larger than input array shape
+tile 3217 ERROR window shape cannot be larger than input array shape
+tile 3218 ERROR window shape cannot be larger than input array shape
+tile 4126: 185114 stars, 575 windows, max z 6.38, 470s
+tile 4382: 214188 stars, 575 windows, max z 16.04, 327s
