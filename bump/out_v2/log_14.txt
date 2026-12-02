@@ -39,3 +39,5 @@ tile 8434: 86480 stars, 576 windows, max z 6.28, 585s
 tile 9080: 73143 stars, 593 windows, max z 3.27, 616s
 tile 9208: 74177 stars, 572 windows, max z 5.11, 653s
 tile 9337: 80033 stars, 571 windows, max z 8.47, 592s
+tile 9336: 83455 stars, 594 windows, max z 9.12, 583s
+tile 9464: 90994 stars, 577 windows, max z 8.26, 588s
