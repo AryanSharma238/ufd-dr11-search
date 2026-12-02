@@ -38,3 +38,6 @@ tile 2996 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1
 tile 3770: 69190 stars, 576 windows, max z 14.43, 485s
 tile 3897: 69038 stars, 598 windows, max z 23.08, 488s
 tile 3898: 62684 stars, 576 windows, max z 12.76, 477s
+tile 3515: 69859 stars, 590 windows, max z 17.17, 551s
+tile 3642: 67694 stars, 599 windows, max z 14.47, 582s
+tile 3519 ERROR window shape cannot be larger than input array shape
