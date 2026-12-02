@@ -33,3 +33,6 @@ tile 9719: 16532 stars, 91 windows, max z 3.43, 193s
 tile 9590: 70622 stars, 637 windows, max z 6.89, 343s
 tile 9718: 84604 stars, 505 windows, max z 11.90, 297s
 tile 9847: 21228 stars, 225 windows, max z 5.48, 71s
+tile 9846: 149949 stars, 572 windows, max z 10.68, 387s
+tile 9725: 98377 stars, 577 windows, max z 9.44, 416s
+tile 9854: 101064 stars, 580 windows, max z 10.62, 401s
