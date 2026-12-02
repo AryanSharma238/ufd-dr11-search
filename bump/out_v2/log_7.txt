@@ -5,3 +5,6 @@ tile 2892 ERROR window shape cannot be larger than input array shape
 tile 7132: 62406 stars, 572 windows, max z 5.85, 469s
 tile 9440: 75764 stars, 572 windows, max z 3.10, 392s
 tile 9184: 75941 stars, 572 windows, max z 4.79, 394s
+tile 9313: 80185 stars, 588 windows, max z 4.61, 385s
+tile 9441: 74395 stars, 594 windows, max z 8.70, 395s
+tile 9057: 82815 stars, 585 windows, max z 3.47, 384s
