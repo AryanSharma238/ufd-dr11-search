@@ -33,3 +33,4 @@ tile 4972: 75300 stars, 572 windows, max z 9.83, 678s
 tile 5356: 73928 stars, 592 windows, max z 6.02, 590s
 tile 5228: 79684 stars, 572 windows, max z 10.79, 564s
 tile 5099: 82901 stars, 572 windows, max z 9.95, 587s
+tile 5355: 87515 stars, 572 windows, max z 5.09, 571s
