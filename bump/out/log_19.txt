@@ -14,3 +14,7 @@ tile 10341: 202189 stars, 605 windows, max z 9.59, 304s
 tile 10214: 196268 stars, 582 windows, max z 12.08, 297s
 tile 3945: 96288 stars, 589 windows, max z 6.13, 404s
 tile 4201: 99568 stars, 575 windows, max z 19.83, 312s
+tile 4072: 102920 stars, 575 windows, max z 6.07, 338s
+tile 3944: 103925 stars, 588 windows, max z 15.13, 321s
+tile 4328: 103331 stars, 552 windows, max z 5.29, 295s
+tile 4200: 102670 stars, 545 windows, max z 7.42, 276s
