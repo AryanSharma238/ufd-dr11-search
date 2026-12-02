@@ -58,3 +58,6 @@ tile 5037 ERROR No objects to concatenate
 tile 4020: 118623 stars, 600 windows, max z 13.83, 529s
 tile 4147: 123890 stars, 575 windows, max z 23.71, 511s
 tile 4275: 128824 stars, 575 windows, max z 10.64, 419s
+tile 4402: 132935 stars, 575 windows, max z 5.68, 400s
+tile 4019: 140531 stars, 595 windows, max z 14.85, 423s
+tile 4146: 145839 stars, 575 windows, max z 12.66, 407s
