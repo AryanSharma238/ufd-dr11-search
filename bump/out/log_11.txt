@@ -1,0 +1,15 @@
+job 11: 97 tiles
+tile 3010 ERROR window shape cannot be larger than input array shape
+tile 3011 ERROR window shape cannot be larger than input array shape
+tile 3139 ERROR window shape cannot be larger than input array shape
+tile 3266 ERROR window shape cannot be larger than input array shape
+tile 3021 ERROR window shape cannot be larger than input array shape
+tile 3022 ERROR No objects to concatenate
+tile 3149 ERROR window shape cannot be larger than input array shape
+tile 3150 ERROR window shape cannot be larger than input array shape
+tile 3277 ERROR window shape cannot be larger than input array shape
+tile 3278 ERROR window shape cannot be larger than input array shape
+tile 5339: 24604 stars, 169 windows, max z 4.55, 97s
+tile 5083 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+tile 11470: 92415 stars, 661 windows, max z 15.79, 401s
+tile 11387: 100696 stars, 658 windows, max z 15.07, 385s
