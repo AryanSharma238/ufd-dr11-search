@@ -17,3 +17,5 @@ tile 5152 ERROR window shape cannot be larger than input array shape
   ret = ret.dtype.type(ret / rcount)
 tile 5025 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
 tile 2982 ERROR No objects to concatenate
+tile 6316: 170719 stars, 462 windows, max z 9.72, 906s
+tile 6187 ERROR Shape of passed values is (0, 1), indices imply (0, 4)
