@@ -56,3 +56,7 @@ tile 9205: 45363 stars, 504 windows, max z 4.09, 267s
 tile 9204: 8938 stars, 207 windows, max z 4.49, 66s
 tile 9333: 83150 stars, 408 windows, max z 7.30, 230s
 tile 9461: 82994 stars, 600 windows, max z 3.74, 253s
+tile 9460: 87742 stars, 414 windows, max z 6.29, 216s
+tile 10827: 283121 stars, 651 windows, max z 11.34, 377s
+tile 10834: 232634 stars, 578 windows, max z 14.30, 388s
+tile 10939: 141495 stars, 669 windows, max z 8.02, 196s
