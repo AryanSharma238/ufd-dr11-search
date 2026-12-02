@@ -28,3 +28,10 @@ tile 3232 ERROR window shape cannot be larger than input array shape
 tile 3231 ERROR window shape cannot be larger than input array shape
 tile 11587: 232044 stars, 635 windows, max z 19.78, 449s
 tile 11510: 232332 stars, 638 windows, max z 17.45, 485s
+tile 11429: 256672 stars, 658 windows, max z 7.84, 514s
+tile 11659: 230529 stars, 666 windows, max z 11.21, 431s
+tile 3108 ERROR No objects to concatenate
+tile 3364 ERROR No objects to concatenate
+tile 3237 ERROR No objects to concatenate
+tile 3109 ERROR No objects to concatenate
+tile 9257: 209938 stars, 486 windows, max z 8.12, 354s
