@@ -31,3 +31,4 @@ tile 5354: 84797 stars, 565 windows, max z 11.06, 595s
 tile 5226: 82939 stars, 572 windows, max z 3.39, 584s
 tile 5097: 89706 stars, 525 windows, max z 3.60, 550s
 tile 5353: 82750 stars, 572 windows, max z 5.94, 583s
+tile 12082: 153662 stars, 567 windows, max z 5.33, 667s
