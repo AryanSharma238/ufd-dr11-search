@@ -1,0 +1,20 @@
+name: xp-matched-filter
+on:
+  workflow_dispatch:
+  push: { paths: ["xpchem/mf.py", ".github/workflows/mf.yml"] }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - run: pip install -q pandas pyarrow healpy scikit-learn scipy && sudo apt-get -qq install -y aria2
+      - run: aria2c -q -x16 -s16 -k5M -d /tmp -o t.csv.gz "https://zenodo.org/records/7945154/files/table_1_catwise.csv.gz?download=1"
+      - run: set -o pipefail; python xpchem/prep.py /tmp/t.csv.gz /tmp/all.parquet 99 && python xpchem/mf.py /tmp/all.parquet | tee xpchem/mf.log
+      - run: |
+          git config user.name "ufd-bot"; git config user.email "bot@users.noreply.github.com"
+          git add xpchem/mf.log xpchem/mf_known.csv xpchem/mf_candidates.csv; git commit -m "matched filter results" || true
+          git pull --rebase --autostash && git push
