@@ -1,0 +1,62 @@
+job 9: 96 tiles
+tile 4291: 37069 stars, 575 windows, max z 7.85, 386s
+tile 3907 ERROR window shape cannot be larger than input array shape
+tile 4034 ERROR window shape cannot be larger than input array shape
+tile 4035 ERROR window shape cannot be larger than input array shape
+tile 4163 ERROR window shape cannot be larger than input array shape
+tile 4290: 38440 stars, 550 windows, max z 7.12, 350s
+tile 3917 ERROR window shape cannot be larger than input array shape
+tile 3918 ERROR window shape cannot be larger than input array shape
+tile 4045: 40512 stars, 575 windows, max z 10.01, 386s
+tile 6363: 65395 stars, 594 windows, max z 5.72, 398s
+tile 6492: 60481 stars, 546 windows, max z 5.61, 372s
+tile 6107: 63650 stars, 567 windows, max z 3.45, 380s
+tile 6236: 60970 stars, 567 windows, max z 5.44, 414s
+tile 6108: 47308 stars, 540 windows, max z 5.50, 400s
+tile 8416: 88382 stars, 578 windows, max z 3.13, 397s
+tile 8545: 89752 stars, 552 windows, max z 3.92, 374s
+tile 8160: 85047 stars, 575 windows, max z 8.67, 398s
+tile 8289: 94214 stars, 581 windows, max z 4.77, 387s
+tile 8417: 106927 stars, 576 windows, max z 5.14, 402s
+tile 8546: 118468 stars, 576 windows, max z 4.26, 389s
+tile 8161: 91370 stars, 575 windows, max z 8.84, 466s
+tile 8290: 94483 stars, 600 windows, max z 5.89, 515s
+tile 9444: 134698 stars, 594 windows, max z 12.88, 405s
+tile 9188: 146674 stars, 586 windows, max z 5.34, 420s
+tile 9317: 172502 stars, 594 windows, max z 13.71, 416s
+tile 9445: 189706 stars, 573 windows, max z 6.99, 389s
+tile 9061: 167545 stars, 596 windows, max z 11.92, 431s
+tile 9189: 213484 stars, 572 windows, max z 15.00, 522s
+tile 12154 ERROR <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>
+tile 6763: 114958 stars, 594 windows, max z 4.02, 546s
+tile 6634: 118992 stars, 575 windows, max z 4.79, 507s
+tile 7019: 124513 stars, 572 windows, max z 9.37, 397s
+tile 6890: 129616 stars, 572 windows, max z 6.18, 389s
+tile 6762: 121181 stars, 506 windows, max z 8.16, 362s
+tile 6633: 57428 stars, 306 windows, max z 8.68, 180s
+tile 4331: 59336 stars, 587 windows, max z 7.39, 392s
+tile 11830: 232131 stars, 580 windows, max z 6.31, 421s
+tile 11701: 267431 stars, 587 windows, max z 32.69, 463s
+tile 7409: 59195 stars, 572 windows, max z 4.32, 401s
+tile 7281: 60382 stars, 572 windows, max z 4.73, 391s
+tile 7152: 65183 stars, 572 windows, max z 9.15, 375s
+tile 7537: 68379 stars, 572 windows, max z 5.81, 376s
+tile 7408: 70402 stars, 572 windows, max z 4.22, 380s
+tile 12214: 176223 stars, 603 windows, max z 12.93, 454s
+tile 12188: 188798 stars, 583 windows, max z 8.79, 439s
+tile 10828: 282919 stars, 695 windows, max z 14.72, 492s
+tile 10934: 244685 stars, 481 windows, max z 13.77, 385s
+tile 10494 ERROR window shape cannot be larger than input array shape
+tile 10611: 21274 stars, 24 windows, max z 3.96, 62s
+tile 10612 ERROR window shape cannot be larger than input array shape
+tile 10725: 60217 stars, 72 windows, max z 4.79, 65s
+tile 10726 ERROR window shape cannot be larger than input array shape
+tile 7308: 67409 stars, 572 windows, max z 8.93, 481s
+tile 9232: 145809 stars, 572 windows, max z 7.78, 423s
+tile 12165: 191512 stars, 587 windows, max z 16.01, 395s
+tile 12132: 212797 stars, 598 windows, max z 16.48, 411s
+tile 12053: 291672 stars, 586 windows, max z 19.72, 485s
+tile 3478: 55826 stars, 578 windows, max z 8.14, 394s
+tile 3863: 68101 stars, 576 windows, max z 6.98, 390s
+tile 2970 ERROR window shape cannot be larger than input array shape
+tile 2971 ERROR window shape cannot be larger than input array shape

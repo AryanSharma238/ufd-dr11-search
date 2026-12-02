@@ -1,0 +1,52 @@
+job 19: 98 tiles
+tile 4554: 39334 stars, 598 windows, max z 9.07, 635s
+tile 4683: 36841 stars, 572 windows, max z 13.95, 509s
+tile 4426: 38174 stars, 594 windows, max z 10.45, 536s
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job.py:28: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 3796 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job.py:28: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 3669 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job.py:28: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 3540 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+tile 3413 ERROR No objects to concatenate
+tile 8543: 68104 stars, 576 windows, max z 3.16, 599s
+tile 8287: 74533 stars, 581 windows, max z 3.26, 598s
+tile 8415: 75534 stars, 552 windows, max z 3.42, 594s
+tile 8544: 80043 stars, 576 windows, max z 3.67, 598s
+tile 8159: 71514 stars, 605 windows, max z 3.49, 680s
+tile 8288: 83101 stars, 576 windows, max z 3.55, 741s
+tile 3172: 1055 stars, 2 windows, max z 0.60, 14s
+tile 3043 ERROR No objects to concatenate
+tile 9318: 189041 stars, 488 windows, max z 21.26, 535s
+tile 9446: 140926 stars, 357 windows, max z 13.69, 358s
+tile 2921 ERROR window shape cannot be larger than input array shape
+tile 3177: 64068 stars, 598 windows, max z 13.38, 590s
+tile 3048 ERROR window shape cannot be larger than input array shape
+tile 3304: 75633 stars, 575 windows, max z 5.76, 648s
+tile 3176: 79025 stars, 572 windows, max z 4.82, 603s
+tile 11475: 210199 stars, 575 windows, max z 13.16, 716s
+tile 6638: 64893 stars, 594 windows, max z 3.87, 723s
+tile 6894: 69809 stars, 594 windows, max z 3.90, 616s
+tile 6766: 72235 stars, 594 windows, max z 3.60, 657s
+tile 6637: 76091 stars, 594 windows, max z 2.81, 637s
+tile 7022: 83049 stars, 572 windows, max z 3.70, 616s
+tile 6893: 84802 stars, 594 windows, max z 3.75, 613s
+tile 6765: 86667 stars, 567 windows, max z 5.55, 594s
+tile 7021: 93918 stars, 572 windows, max z 4.16, 610s
+tile 12083: 181371 stars, 573 windows, max z 10.72, 667s
+tile 12041: 197346 stars, 568 windows, max z 5.52, 685s
+tile 9589: 104565 stars, 588 windows, max z 7.36, 733s
+tile 9717: 113103 stars, 583 windows, max z 11.86, 758s
+tile 9716: 125755 stars, 560 windows, max z 7.39, 626s
+tile 9845: 150653 stars, 580 windows, max z 11.29, 623s
+tile 9338: 73350 stars, 592 windows, max z 7.81, 612s
+tile 9466: 83543 stars, 580 windows, max z 11.66, 615s

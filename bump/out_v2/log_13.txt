@@ -1,0 +1,59 @@
+job 13: 112 tiles
+tile 4421: 38806 stars, 576 windows, max z 11.88, 452s
+tile 4548: 39280 stars, 572 windows, max z 9.65, 376s
+tile 4549: 37866 stars, 598 windows, max z 8.76, 423s
+tile 4677: 38778 stars, 572 windows, max z 9.03, 366s
+tile 4804: 37989 stars, 572 windows, max z 6.48, 353s
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job.py:28: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 4432 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+tile 4559: 5571 stars, 258 windows, max z 5.42, 82s
+tile 8030: 68760 stars, 575 windows, max z 3.50, 401s
+tile 7645: 59669 stars, 564 windows, max z 3.90, 376s
+tile 7774: 58405 stars, 575 windows, max z 3.12, 414s
+tile 7902: 69246 stars, 575 windows, max z 3.31, 386s
+tile 7646: 62754 stars, 598 windows, max z 5.34, 467s
+tile 11015: 80413 stars, 676 windows, max z 9.23, 387s
+tile 10912 ERROR window shape cannot be larger than input array shape
+tile 10805 ERROR window shape cannot be larger than input array shape
+tile 10806: 102885 stars, 664 windows, max z 12.14, 447s
+tile 3045: 52978 stars, 528 windows, max z 8.79, 396s
+tile 3301: 61576 stars, 575 windows, max z 3.91, 375s
+tile 3173: 60776 stars, 546 windows, max z 3.73, 379s
+tile 3044: 3352 stars, 28 windows, max z 1.46, 25s
+tile 3300: 62408 stars, 453 windows, max z 3.88, 299s
+tile 11019: 156908 stars, 593 windows, max z 5.06, 397s
+tile 10916: 162373 stars, 599 windows, max z 12.27, 383s
+tile 10809: 147367 stars, 590 windows, max z 23.35, 366s
+tile 4459: 66154 stars, 579 windows, max z 4.78, 485s
+tile 4715: 66155 stars, 572 windows, max z 3.52, 384s
+tile 4586: 70262 stars, 559 windows, max z 4.61, 421s
+tile 4458: 73165 stars, 575 windows, max z 3.92, 441s
+tile 4842: 74834 stars, 572 windows, max z 3.76, 387s
+tile 4714: 77625 stars, 572 windows, max z 3.92, 376s
+tile 4585: 80125 stars, 572 windows, max z 3.51, 376s
+tile 4841: 86051 stars, 572 windows, max z 3.11, 378s
+tile 11993: 171605 stars, 574 windows, max z 11.23, 408s
+tile 11888: 186069 stars, 579 windows, max z 13.63, 484s
+tile 8304: 86709 stars, 587 windows, max z 4.11, 501s
+tile 8431: 92416 stars, 564 windows, max z 5.27, 385s
+tile 8303: 87965 stars, 559 windows, max z 4.02, 385s
+tile 8559: 85954 stars, 552 windows, max z 4.16, 339s
+tile 11890: 287528 stars, 593 windows, max z 11.82, 487s
+tile 9079: 76295 stars, 579 windows, max z 3.64, 488s
+tile 9207: 78775 stars, 580 windows, max z 8.24, 484s
+tile 9078: 61545 stars, 579 windows, max z 4.70, 397s
+tile 9206: 73978 stars, 575 windows, max z 9.36, 373s
+tile 9335 ERROR window shape cannot be larger than input array shape
+tile 9463 ERROR window shape cannot be larger than input array shape
+tile 9334: 87389 stars, 575 windows, max z 4.36, 379s
+tile 9462: 77576 stars, 593 windows, max z 4.50, 383s
+tile 12280: 127797 stars, 650 windows, max z 5.18, 417s
+tile 12270: 140355 stars, 655 windows, max z 10.27, 447s
+tile 12256: 166320 stars, 661 windows, max z 7.13, 435s
+tile 12162: 250944 stars, 589 windows, max z 9.35, 397s
+tile 10500: 238395 stars, 566 windows, max z 23.75, 360s
+tile 10501: 346815 stars, 556 windows, max z 26.35, 525s
+tile 10618: 346149 stars, 570 windows, max z 19.89, 713s

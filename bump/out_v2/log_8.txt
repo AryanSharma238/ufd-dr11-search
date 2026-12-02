@@ -1,0 +1,91 @@
+job 8: 90 tiles
+tile 4419: 38569 stars, 578 windows, max z 8.21, 239s
+tile 4420: 36822 stars, 592 windows, max z 9.11, 287s
+tile 4546: 39570 stars, 598 windows, max z 10.59, 243s
+tile 4547: 38809 stars, 575 windows, max z 9.40, 279s
+tile 4675: 38146 stars, 598 windows, max z 8.40, 231s
+tile 4676: 40159 stars, 572 windows, max z 6.71, 214s
+tile 4803: 37785 stars, 598 windows, max z 8.03, 219s
+tile 4557: 38151 stars, 598 windows, max z 9.44, 244s
+tile 4558: 42795 stars, 593 windows, max z 8.09, 279s
+tile 6619: 58161 stars, 572 windows, max z 3.56, 242s
+tile 6748: 59956 stars, 567 windows, max z 3.84, 291s
+tile 6876: 56577 stars, 594 windows, max z 3.75, 234s
+tile 7004: 39972 stars, 644 windows, max z 7.21, 193s
+tile 8928: 81001 stars, 569 windows, max z 4.28, 241s
+tile 8672: 78126 stars, 596 windows, max z 4.69, 244s
+tile 8801: 88585 stars, 552 windows, max z 4.06, 221s
+tile 8929: 89631 stars, 546 windows, max z 4.27, 234s
+tile 8673: 96059 stars, 576 windows, max z 8.30, 314s
+tile 8802: 100765 stars, 506 windows, max z 4.04, 338s
+tile 9700 ERROR window shape cannot be larger than input array shape
+tile 9829 ERROR window shape cannot be larger than input array shape
+tile 12253: 121005 stars, 594 windows, max z 5.39, 297s
+tile 7275: 129397 stars, 506 windows, max z 4.81, 290s
+tile 7146: 66581 stars, 294 windows, max z 6.48, 185s
+tile 4716: 57993 stars, 598 windows, max z 3.87, 259s
+tile 4587: 60691 stars, 598 windows, max z 5.24, 246s
+tile 4843: 64638 stars, 572 windows, max z 3.73, 225s
+tile 11943: 201623 stars, 592 windows, max z 16.23, 319s
+tile 7794: 68628 stars, 596 windows, max z 4.33, 352s
+tile 7665: 69866 stars, 572 windows, max z 2.95, 348s
+tile 8050: 76307 stars, 575 windows, max z 4.00, 252s
+tile 7921: 79312 stars, 575 windows, max z 5.32, 242s
+tile 7793: 76514 stars, 586 windows, max z 4.16, 279s
+tile 7664: 75988 stars, 598 windows, max z 3.20, 238s
+tile 8049: 83890 stars, 575 windows, max z 3.13, 243s
+tile 7920: 84608 stars, 574 windows, max z 3.80, 314s
+tile 12269: 142627 stars, 657 windows, max z 3.45, 433s
+tile 9596: 86473 stars, 588 windows, max z 6.97, 365s
+tile 9724: 89476 stars, 566 windows, max z 6.31, 349s
+tile 9723: 90511 stars, 564 windows, max z 4.87, 255s
+tile 9852: 100249 stars, 580 windows, max z 5.61, 250s
+tile 10835: 239944 stars, 373 windows, max z 15.53, 188s
+tile 10836: 181218 stars, 336 windows, max z 16.14, 213s
+tile 9739: 148773 stars, 571 windows, max z 11.98, 261s
+tile 9740: 162160 stars, 581 windows, max z 9.89, 344s
+tile 9868: 178571 stars, 573 windows, max z 3.44, 255s
+tile 9873: 271496 stars, 568 windows, max z 16.52, 256s
+tile 9874: 265463 stars, 580 windows, max z 13.48, 264s
+tile 12220: 146451 stars, 600 windows, max z 8.60, 312s
+tile 4375: 74963 stars, 575 windows, max z 5.36, 248s
+tile 3483: 89984 stars, 567 windows, max z 9.48, 357s
+tile 3610: 85026 stars, 600 windows, max z 9.76, 338s
+tile 3739: 91052 stars, 576 windows, max z 6.22, 243s
+tile 10960: 676137 stars, 646 windows, max z 19.43, 433s
+tile 12135: 139492 stars, 679 windows, max z 9.63, 241s
+tile 12098: 138049 stars, 685 windows, max z 5.97, 260s
+tile 12057: 156824 stars, 712 windows, max z 4.74, 275s
+tile 11065: 299583 stars, 648 windows, max z 8.16, 274s
+tile 10964: 328716 stars, 646 windows, max z 7.86, 350s
+tile 10859: 369046 stars, 646 windows, max z 15.20, 408s
+tile 11257: 179479 stars, 617 windows, max z 6.82, 274s
+tile 11164: 195346 stars, 619 windows, max z 4.32, 246s
+tile 8363 ERROR window shape cannot be larger than input array shape
+tile 8490 ERROR window shape cannot be larger than input array shape
+tile 8618: 208511 stars, 576 windows, max z 11.10, 245s
+tile 8234: 194533 stars, 575 windows, max z 12.13, 308s
+tile 8362: 211631 stars, 594 windows, max z 6.75, 291s
+tile 8489: 232974 stars, 576 windows, max z 6.03, 243s
+tile 8233: 236247 stars, 600 windows, max z 7.13, 251s
+tile 4398 ERROR No objects to concatenate
+tile 4142 ERROR No objects to concatenate
+tile 4270 ERROR No objects to concatenate
+tile 4397 ERROR No objects to concatenate
+tile 4014 ERROR No objects to concatenate
+tile 4141 ERROR No objects to concatenate
+tile 4269 ERROR No objects to concatenate
+tile 3379 ERROR window shape cannot be larger than input array shape
+tile 3252 ERROR window shape cannot be larger than input array shape
+tile 3378 ERROR Shape of passed values is (0, 1), indices imply (0, 4)
+tile 3251 ERROR window shape cannot be larger than input array shape
+tile 3123 ERROR Shape of passed values is (0, 1), indices imply (0, 4)
+tile 3122 ERROR No objects to concatenate
+tile 4794: 55899 stars, 556 windows, max z 8.35, 237s
+tile 4921: 49808 stars, 572 windows, max z 6.82, 228s
+tile 4922: 46557 stars, 572 windows, max z 7.89, 237s
+tile 4539 ERROR window shape cannot be larger than input array shape
+tile 4666: 54392 stars, 575 windows, max z 13.22, 324s
+tile 4538: 56813 stars, 598 windows, max z 9.77, 262s
+tile 4543: 46296 stars, 581 windows, max z 9.03, 240s
+tile 4799: 41029 stars, 572 windows, max z 9.51, 217s

@@ -1,0 +1,58 @@
+job 7: 118 tiles
+tile 5059: 36064 stars, 572 windows, max z 5.79, 451s
+tile 4932: 36081 stars, 580 windows, max z 7.20, 443s
+tile 2892 ERROR window shape cannot be larger than input array shape
+tile 7132: 62406 stars, 572 windows, max z 5.85, 469s
+tile 9440: 75764 stars, 572 windows, max z 3.10, 392s
+tile 9184: 75941 stars, 572 windows, max z 4.79, 394s
+tile 9313: 80185 stars, 588 windows, max z 4.61, 385s
+tile 9441: 74395 stars, 594 windows, max z 8.70, 395s
+tile 9057: 82815 stars, 585 windows, max z 3.47, 384s
+tile 9185: 82881 stars, 580 windows, max z 5.09, 463s
+tile 9314 ERROR window shape cannot be larger than input array shape
+tile 9058: 71682 stars, 540 windows, max z 5.78, 360s
+tile 10339: 110170 stars, 623 windows, max z 3.66, 383s
+tile 10212: 103893 stars, 562 windows, max z 5.54, 363s
+tile 9956 ERROR window shape cannot be larger than input array shape
+tile 10085 ERROR window shape cannot be larger than input array shape
+tile 10340 ERROR window shape cannot be larger than input array shape
+tile 10213: 134727 stars, 586 windows, max z 9.06, 381s
+tile 9957: 151058 stars, 584 windows, max z 7.99, 445s
+tile 2919 ERROR window shape cannot be larger than input array shape
+tile 2918 ERROR window shape cannot be larger than input array shape
+tile 11627: 128073 stars, 607 windows, max z 15.92, 402s
+tile 11628: 171786 stars, 571 windows, max z 5.15, 398s
+tile 11553: 168488 stars, 578 windows, max z 22.95, 391s
+tile 5100: 60503 stars, 572 windows, max z 3.19, 516s
+tile 4972: 63752 stars, 572 windows, max z 3.69, 559s
+tile 5356: 63063 stars, 594 windows, max z 4.37, 400s
+tile 5228: 66454 stars, 572 windows, max z 3.01, 386s
+tile 5099 ERROR <urlopen error [Errno 111] Connection refused>
+tile 5355: 74700 stars, 572 windows, max z 3.84, 394s
+tile 12121: 145188 stars, 571 windows, max z 5.26, 409s
+tile 12040: 178808 stars, 566 windows, max z 4.62, 437s
+tile 8306: 85019 stars, 576 windows, max z 3.44, 517s
+tile 8177: 78043 stars, 575 windows, max z 3.22, 505s
+tile 8562: 81669 stars, 600 windows, max z 4.41, 420s
+tile 8433: 76184 stars, 570 windows, max z 8.16, 384s
+tile 8305: 78815 stars, 600 windows, max z 3.58, 409s
+tile 8176: 72214 stars, 575 windows, max z 5.94, 376s
+tile 8561: 75830 stars, 576 windows, max z 5.93, 380s
+tile 8432: 84900 stars, 583 windows, max z 5.94, 383s
+tile 8436: 73129 stars, 555 windows, max z 4.01, 391s
+tile 8565: 72609 stars, 576 windows, max z 4.13, 390s
+tile 9980: 112277 stars, 563 windows, max z 3.78, 496s
+tile 9979: 82087 stars, 561 windows, max z 4.25, 347s
+tile 10108: 103000 stars, 589 windows, max z 5.21, 469s
+tile 10236: 27113 stars, 716 windows, max z 4.59, 121s
+tile 10235: 101985 stars, 526 windows, max z 18.01, 325s
+tile 10362: 94612 stars, 486 windows, max z 3.67, 277s
+tile 10361: 141895 stars, 620 windows, max z 8.94, 368s
+tile 9988: 132203 stars, 581 windows, max z 9.17, 428s
+tile 9989: 128007 stars, 578 windows, max z 11.21, 482s
+tile 10117: 139950 stars, 588 windows, max z 15.16, 522s
+tile 10244: 169166 stars, 586 windows, max z 18.36, 385s
+tile 10245: 163310 stars, 569 windows, max z 11.75, 367s
+tile 10370: 185820 stars, 606 windows, max z 10.25, 364s
+tile 10371 ERROR window shape cannot be larger than input array shape
+tile 9995: 184100 stars, 574 windows, max z 3.82, 435s

@@ -1,0 +1,70 @@
+job 2: 100 tiles
+tile 4416: 44394 stars, 580 windows, max z 6.62, 451s
+tile 4417 ERROR window shape cannot be larger than input array shape
+tile 4544: 39456 stars, 572 windows, max z 7.68, 340s
+tile 4545 ERROR window shape cannot be larger than input array shape
+tile 4671: 40325 stars, 598 windows, max z 7.67, 441s
+tile 4672: 40747 stars, 598 windows, max z 9.25, 365s
+tile 4673: 39857 stars, 572 windows, max z 11.35, 339s
+tile 4800: 40104 stars, 572 windows, max z 9.10, 341s
+tile 4927: 40219 stars, 572 windows, max z 6.19, 341s
+tile 4418: 37975 stars, 598 windows, max z 5.64, 432s
+tile 3785 ERROR window shape cannot be larger than input array shape
+tile 3786 ERROR window shape cannot be larger than input array shape
+tile 3403 ERROR window shape cannot be larger than input array shape
+tile 3530 ERROR window shape cannot be larger than input array shape
+tile 3659 ERROR window shape cannot be larger than input array shape
+tile 3284 ERROR No objects to concatenate
+tile 3157 ERROR No objects to concatenate
+tile 8031: 73069 stars, 575 windows, max z 3.17, 380s
+tile 7775: 67949 stars, 583 windows, max z 3.99, 373s
+tile 7903: 69432 stars, 575 windows, max z 3.78, 371s
+tile 8032: 77474 stars, 575 windows, max z 6.95, 361s
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job.py:28: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 2916 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+tile 5095: 103268 stars, 572 windows, max z 6.61, 443s
+tile 4967: 96810 stars, 550 windows, max z 6.33, 427s
+tile 5351: 97207 stars, 441 windows, max z 4.05, 288s
+tile 2921 ERROR window shape cannot be larger than input array shape
+tile 2920 ERROR window shape cannot be larger than input array shape
+tile 7660: 131192 stars, 598 windows, max z 4.38, 496s
+tile 7916: 139357 stars, 486 windows, max z 5.60, 322s
+tile 7788: 88094 stars, 380 windows, max z 5.05, 285s
+tile 6126: 61750 stars, 567 windows, max z 7.02, 479s
+tile 6382: 62226 stars, 594 windows, max z 14.33, 386s
+tile 6254: 63939 stars, 594 windows, max z 6.92, 410s
+tile 6125: 67175 stars, 594 windows, max z 6.55, 405s
+tile 6510 ERROR <urlopen error [Errno 111] Connection refused>
+tile 6381: 71210 stars, 594 windows, max z 4.89, 369s
+tile 6253: 75074 stars, 594 windows, max z 6.71, 370s
+tile 6509: 76951 stars, 594 windows, max z 4.25, 364s
+tile 12083: 181371 stars, 573 windows, max z 10.72, 422s
+tile 12041: 197346 stars, 568 windows, max z 5.52, 452s
+tile 11945: 289874 stars, 574 windows, max z 10.64, 428s
+tile 11891: 328136 stars, 572 windows, max z 17.48, 442s
+tile 9978: 67227 stars, 560 windows, max z 5.68, 422s
+tile 10107: 109196 stars, 522 windows, max z 13.26, 450s
+tile 9977: 13658 stars, 52 windows, max z 3.74, 58s
+tile 10106: 88662 stars, 324 windows, max z 4.49, 215s
+tile 10234: 82145 stars, 377 windows, max z 13.64, 233s
+tile 10233: 107062 stars, 450 windows, max z 13.14, 258s
+tile 10491: 131295 stars, 607 windows, max z 11.64, 464s
+tile 10490: 150432 stars, 443 windows, max z 6.70, 310s
+tile 10609: 164057 stars, 657 windows, max z 9.52, 425s
+tile 10608: 132169 stars, 673 windows, max z 12.30, 298s
+tile 10723: 189631 stars, 551 windows, max z 13.48, 332s
+tile 10722: 224555 stars, 648 windows, max z 5.20, 356s
+tile 10497: 257722 stars, 557 windows, max z 16.57, 395s
+tile 10498: 275724 stars, 558 windows, max z 21.75, 488s
+tile 10615: 265647 stars, 587 windows, max z 21.08, 538s
+tile 10728: 330930 stars, 581 windows, max z 10.50, 384s
+tile 10729: 331511 stars, 565 windows, max z 21.42, 347s
+tile 9360: 141597 stars, 550 windows, max z 25.35, 383s
+tile 9487: 151625 stars, 567 windows, max z 14.42, 359s
+tile 9488: 141210 stars, 578 windows, max z 28.15, 365s
+tile 5907: 71543 stars, 546 windows, max z 6.52, 374s
+tile 11653: 446977 stars, 490 windows, max z 18.38, 358s
+tile 12133: 193155 stars, 630 windows, max z 5.44, 380s
