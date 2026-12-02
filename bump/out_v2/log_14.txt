@@ -33,3 +33,5 @@ tile 8179: 70155 stars, 575 windows, max z 3.03, 682s
 tile 8564: 78878 stars, 576 windows, max z 4.41, 599s
 tile 8435: 76822 stars, 576 windows, max z 4.33, 580s
 tile 8307: 77743 stars, 576 windows, max z 6.17, 593s
+tile 8178: 77946 stars, 575 windows, max z 3.66, 582s
+tile 8563: 85429 stars, 576 windows, max z 3.34, 586s
