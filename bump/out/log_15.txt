@@ -35,3 +35,5 @@ tile 10402: 378739 stars, 614 windows, max z 7.50, 635s
 tile 10277: 434045 stars, 580 windows, max z 16.08, 590s
 tile 10021: 428071 stars, 561 windows, max z 17.68, 746s
 tile 10401: 474698 stars, 623 windows, max z 14.92, 603s
+tile 10149: 531343 stars, 567 windows, max z 15.17, 828s
+tile 10276: 524181 stars, 589 windows, max z 19.12, 625s
