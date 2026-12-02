@@ -4,14 +4,15 @@ permissions: {contents: write}
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 25
+    strategy: {fail-fast: false, matrix: {route: [heidelberg, g-vo, unistra, noirlab, cdn]}}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install -q pyvo pandas healpy
-      - run: python rrl/fetch.py
+      - run: ROUTE=${{ matrix.route }} timeout 1300 python rrl/fetch.py
       - run: |
           git config user.name "dr11-search-bot"; git config user.email "actions@users.noreply.github.com"
-          git add -f rrl/gaia_rrl.csv.gz; git commit -qm "Gaia DR3 RR Lyrae catalogue" || true
-          for i in 1 2 3; do git pull -q --rebase --autostash origin main && git push -q origin HEAD:main && break; sleep 5; done
+          git add -f rrl/gaia_rrl_*.csv.gz; git commit -qm "Gaia DR3 RR Lyrae (${{ matrix.route }})" || true
+          for i in 1 2 3 4 5; do git pull -q --rebase --autostash origin main && git push -q origin HEAD:main && break; sleep 7; done
