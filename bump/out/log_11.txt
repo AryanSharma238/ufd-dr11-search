@@ -12,3 +12,5 @@ tile 2884 ERROR window shape cannot be larger than input array shape
 tile 4432 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
 tile 10912 ERROR window shape cannot be larger than input array shape
 tile 10805 ERROR window shape cannot be larger than input array shape
+tile 7792: 101751 stars, 598 windows, max z 15.25, 631s
+tile 7663: 105197 stars, 564 windows, max z 4.05, 615s
