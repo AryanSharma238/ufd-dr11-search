@@ -32,3 +32,5 @@ tile 3255 ERROR window shape cannot be larger than input array shape
 tile 3127 ERROR window shape cannot be larger than input array shape
 tile 3254 ERROR window shape cannot be larger than input array shape
 tile 3126 ERROR window shape cannot be larger than input array shape
+tile 3383: 98651 stars, 575 windows, max z 11.07, 489s
+tile 3260 ERROR window shape cannot be larger than input array shape
