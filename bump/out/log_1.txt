@@ -36,3 +36,5 @@ tile 4269 ERROR No objects to concatenate
   ret = ret.dtype.type(ret / rcount)
 tile 2996 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
 tile 3770: 69190 stars, 576 windows, max z 14.43, 485s
+tile 3897: 69038 stars, 598 windows, max z 23.08, 488s
+tile 3898: 62684 stars, 576 windows, max z 12.76, 477s
