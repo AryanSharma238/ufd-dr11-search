@@ -20,3 +20,7 @@ tile 10912 ERROR window shape cannot be larger than input array shape
 tile 10805 ERROR window shape cannot be larger than input array shape
 tile 10806: 102885 stars, 664 windows, max z 12.14, 447s
 tile 3045: 52978 stars, 528 windows, max z 8.79, 396s
+tile 3301: 61576 stars, 575 windows, max z 3.91, 375s
+tile 3173: 60776 stars, 546 windows, max z 3.73, 379s
+tile 3044: 3352 stars, 28 windows, max z 1.46, 25s
+tile 3300: 62408 stars, 453 windows, max z 3.88, 299s
