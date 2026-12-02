@@ -13,3 +13,6 @@ tile 5853 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1
 tile 9442 ERROR window shape cannot be larger than input array shape
 tile 9316 ERROR window shape cannot be larger than input array shape
 tile 2923 ERROR window shape cannot be larger than input array shape
+tile 8467: 170761 stars, 576 windows, max z 7.05, 647s
+tile 11653: 692449 stars, 486 windows, max z 19.32, 545s
+tile 12133: 227882 stars, 606 windows, max z 5.96, 585s
