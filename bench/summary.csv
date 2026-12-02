@@ -1,0 +1,7 @@
+test,method,dwarfs found,controls correct,false alarms,off_template,normal,extreme,all fakes
+real,count,20/23 [66%-97%],74/77,3,,,,
+real,isochrone,22/23 [78%-100%],72/77,5,,,,
+real,bump,18/23 [56%-93%],73/77,4,,,,
+inject,count,,75/79,4,7/7 [59%-100%],7/7 [59%-100%],0/7 [0%-41%],14/21 [43%-85%]
+inject,isochrone,,75/79,4,7/7 [59%-100%],7/7 [59%-100%],0/7 [0%-41%],14/21 [43%-85%]
+inject,bump,,74/79,5,7/7 [59%-100%],7/7 [59%-100%],0/7 [0%-41%],14/21 [43%-85%]
