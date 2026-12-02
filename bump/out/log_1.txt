@@ -47,3 +47,6 @@ tile 11475: 261248 stars, 576 windows, max z 17.85, 494s
 tile 6638: 77167 stars, 594 windows, max z 6.34, 509s
 tile 6894: 83432 stars, 594 windows, max z 18.17, 406s
 tile 6766: 86453 stars, 594 windows, max z 7.90, 442s
+tile 6637: 90323 stars, 594 windows, max z 12.67, 418s
+tile 7022: 98556 stars, 572 windows, max z 12.90, 397s
+tile 6893: 100648 stars, 594 windows, max z 7.39, 391s
