@@ -15,8 +15,8 @@ jobs:
       - run: sudo apt-get -qq install -y aria2 && aria2c -q -x16 -s16 -k5M -d /tmp -o t2.csv.gz "https://zenodo.org/records/7945154/files/table_2_catwise.csv.gz?download=1"
       - run: python xpchem/prep.py /tmp/t2.csv.gz /tmp/all.parquet 99 | tee xpchem/prep.log
       - run: python xpchem/search.py /tmp/all.parquet xpchem/peaks_chem.csv -2.0 | tee xpchem/search_chem.log
-      - run: python xpchem/search.py /tmp/all.parquet xpchem/peaks_nochem.csv none | tee xpchem/search_nochem.log
       - run: pip install -q astropy && python xpchem/inject.py /tmp/all.parquet xpchem/inject.csv 1500 | tee xpchem/inject.log
+      - run: python xpchem/search.py /tmp/all.parquet xpchem/peaks_nochem.csv none | tee xpchem/search_nochem.log
       - run: |
           git config user.name "ufd-bot"; git config user.email "bot@users.noreply.github.com"
           git add xpchem/*.log xpchem/peaks_*.csv xpchem/inject.csv; git commit -m "XP chemistry search results" || true

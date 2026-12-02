@@ -24,11 +24,15 @@ for r in (0.1, 0.2, 0.4, 0.8):
     rows.append(pd.DataFrame(dict(ra=cra, dec=cdec, r=r, n=n, mu=mu, z=z)))
 R = pd.concat(rows); R = R[(R.n >= 4) & (R.z >= 4)]
 R = R.sort_values("z", ascending=False)
-# merge peaks within 0.5 deg
-keep = []
-for _, s in R.iterrows():
-    if all(np.hypot((s.ra-k.ra)*np.cos(np.radians(s.dec)), s.dec-k.dec) > 0.5 for k in keep): keep.append(s)
-P = pd.DataFrame(keep)
+# merge peaks within 0.5 deg (greedy, tree-based), cap at 5000 strongest
+R = R.head(200000).reset_index(drop=True)
+RT = BallTree(np.radians(np.c_[R.dec.values, R.ra.values]), metric="haversine")
+used = np.zeros(len(R), bool); keep = []
+for i in range(len(R)):
+    if used[i]: continue
+    keep.append(i); used[RT.query_radius(np.radians([[R.dec[i], R.ra[i]]]), np.radians(0.5))[0]] = True
+    if len(keep) >= 5000: break
+P = R.iloc[keep].reset_index(drop=True)
 # proper-motion coherence of members
 if "pmra" in df and len(P):
     sc = []
