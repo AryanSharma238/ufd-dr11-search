@@ -25,3 +25,6 @@ tile 9444: 134698 stars, 594 windows, max z 12.88, 405s
 tile 9188: 146674 stars, 586 windows, max z 5.34, 420s
 tile 9317: 172502 stars, 594 windows, max z 13.71, 416s
 tile 9445: 189706 stars, 573 windows, max z 6.99, 389s
+tile 9061: 167545 stars, 596 windows, max z 11.92, 431s
+tile 9189: 213484 stars, 572 windows, max z 15.00, 522s
+tile 12154 ERROR <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>
