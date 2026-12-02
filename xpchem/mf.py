@@ -39,5 +39,15 @@ T = BallTree(np.radians(np.c_[kn.dec, kn.ra]), metric="haversine")
 d, _ = T.query(np.radians(np.c_[P.dec, P.ra]), k=1); P["dknown_deg"] = np.degrees(d[:, 0])
 def sep(r0, d0): return np.degrees(np.arccos(np.clip(np.sin(np.radians(P.dec))*np.sin(np.radians(d0))+np.cos(np.radians(P.dec))*np.cos(np.radians(d0))*np.cos(np.radians(P.ra-r0)), -1, 1)))
 P = P[(sep(80.9, -69.8) > 12) & (sep(13.2, -72.8) > 6) & (P.dknown_deg > 0.5)].sort_values("z", ascending=False)
+# require several high-weight stars (not one lucky star) inside 1.5x FWHM
+hw = w > 1.0; HT = BallTree(np.radians(np.c_[df.dec.values[hw], df.ra.values[hw]]), metric="haversine"); wh = w[hw]
+P = P.head(20000).reset_index(drop=True)
+idx = HT.query_radius(np.radians(np.c_[P.dec, P.ra]), np.radians(1.5*P.fwhm.values/60))
+P["n_mp"] = [len(i) for i in idx]; P["neff"] = [wh[i].sum()**2/max((wh[i]**2).sum(), 1e-9) for i in idx]
+# same statistic at known dwarfs, for calibration
+kk = g[g.dkpc < 120].copy(); ki = HT.query_radius(np.radians(np.c_[kk.dec, kk.ra]), np.radians(0.2))
+kk["n_mp"] = [len(i) for i in ki]; kk["neff"] = [wh[i].sum()**2/max((wh[i]**2).sum(), 1e-9) if len(i) else 0 for i in ki]
+print(kk.sort_values("z_mf", ascending=False)[["Name", "z_mf", "n_mp", "neff"]].head(25).round(1).to_string())
+P = P[(P.n_mp >= 4) & (P.neff >= 3)]
 P.to_csv("xpchem/mf_candidates.csv", index=False)
-print("unknown peaks z>=5:", len(P)); print(P.head(40).round(3).to_string())
+print("unknown peaks z>=5 with >=4 metal-poor stars, neff>=3:", len(P)); print(P.head(40).round(3).to_string())
