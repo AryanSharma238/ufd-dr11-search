@@ -36,3 +36,7 @@ tile 9076: 66256 stars, 535 windows, max z 20.09, 376s
 tile 9075: 97636 stars, 590 windows, max z 5.54, 334s
 tile 9203: 78966 stars, 567 windows, max z 4.81, 386s
 tile 9332: 28415 stars, 322 windows, max z 4.81, 95s
+tile 9202: 113100 stars, 572 windows, max z 10.79, 297s
+tile 9331: 111026 stars, 595 windows, max z 8.25, 291s
+tile 9459: 118369 stars, 581 windows, max z 9.04, 284s
+tile 9458: 128895 stars, 584 windows, max z 6.06, 297s
