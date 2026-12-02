@@ -5,3 +5,5 @@ tile 3403 ERROR window shape cannot be larger than input array shape
 tile 3530 ERROR window shape cannot be larger than input array shape
 tile 3659 ERROR window shape cannot be larger than input array shape
 tile 11831: 372060 stars, 582 windows, max z 13.80, 536s
+tile 11768: 338236 stars, 575 windows, max z 19.21, 553s
+tile 3739: 101429 stars, 576 windows, max z 9.30, 520s
