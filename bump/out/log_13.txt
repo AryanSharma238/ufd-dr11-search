@@ -59,3 +59,8 @@ tile 2961 ERROR window shape cannot be larger than input array shape
 tile 2962 ERROR window shape cannot be larger than input array shape
 tile 8725: 245325 stars, 593 windows, max z 7.63, 425s
 tile 8853: 247683 stars, 587 windows, max z 28.66, 507s
+tile 8980: 281180 stars, 575 windows, max z 18.09, 264s
+tile 8981: 330885 stars, 575 windows, max z 25.14, 241s
+tile 12166: 218871 stars, 612 windows, max z 14.26, 248s
+tile 12054: 314241 stars, 596 windows, max z 18.82, 286s
+tile 11851: 330052 stars, 666 windows, max z 12.99, 265s
