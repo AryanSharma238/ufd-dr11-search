@@ -34,3 +34,5 @@ tile 11509: 282383 stars, 661 windows, max z 6.66, 672s
 tile 11428: 317733 stars, 657 windows, max z 7.66, 711s
 tile 11658: 254618 stars, 684 windows, max z 20.23, 601s
 tile 11585: 302113 stars, 676 windows, max z 9.97, 596s
+tile 11508: 339450 stars, 702 windows, max z 10.57, 627s
+tile 11427: 379519 stars, 723 windows, max z 13.61, 617s
