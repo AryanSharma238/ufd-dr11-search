@@ -28,3 +28,8 @@ tile 4459: 77231 stars, 575 windows, max z 7.47, 335s
 tile 4715: 79814 stars, 572 windows, max z 18.98, 243s
 tile 4586: 82783 stars, 598 windows, max z 5.79, 277s
 tile 4458: 86500 stars, 598 windows, max z 7.52, 268s
+tile 4842: 88555 stars, 572 windows, max z 9.32, 250s
+tile 4714: 93829 stars, 572 windows, max z 10.56, 233s
+tile 4585: 96973 stars, 588 windows, max z 9.27, 237s
+tile 4841: 103100 stars, 572 windows, max z 8.61, 233s
+tile 11993: 205270 stars, 590 windows, max z 21.88, 268s
