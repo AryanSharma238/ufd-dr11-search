@@ -15,3 +15,7 @@ tile 5468: 14969 stars, 70 windows, max z 18.00, 85s
 tile 5596: 13434 stars, 56 windows, max z 3.34, 114s
 tile 7904: 87138 stars, 598 windows, max z 13.16, 318s
 tile 8033: 105625 stars, 565 windows, max z 12.07, 292s
+tile 7905: 114842 stars, 591 windows, max z 15.87, 311s
+tile 8034: 108828 stars, 598 windows, max z 35.79, 303s
+tile 8932: 218949 stars, 575 windows, max z 15.56, 313s
+tile 8676: 188223 stars, 494 windows, max z 9.57, 269s
