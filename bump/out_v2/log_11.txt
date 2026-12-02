@@ -53,3 +53,5 @@ tile 10364: 101541 stars, 646 windows, max z 7.53, 310s
 tile 10363: 76353 stars, 474 windows, max z 13.03, 282s
 tile 7431: 52622 stars, 509 windows, max z 3.96, 418s
 tile 12130: 279068 stars, 573 windows, max z 14.46, 525s
+tile 12092: 330798 stars, 568 windows, max z 14.51, 619s
+tile 3474: 47791 stars, 578 windows, max z 6.52, 523s
