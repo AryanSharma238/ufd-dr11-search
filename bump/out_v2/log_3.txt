@@ -35,3 +35,8 @@ tile 5613: 62681 stars, 567 windows, max z 3.40, 296s
 tile 5998: 61395 stars, 594 windows, max z 9.33, 257s
 tile 5485: 61314 stars, 572 windows, max z 3.84, 239s
 tile 5869: 63665 stars, 594 windows, max z 8.82, 251s
+tile 5741: 68044 stars, 594 windows, max z 4.66, 259s
+tile 5997: 73653 stars, 546 windows, max z 7.58, 244s
+tile 11994: 199305 stars, 579 windows, max z 4.72, 281s
+tile 11944 ERROR <urlopen error [Errno 111] Connection refused>
+tile 11889 ERROR <urlopen error [Errno 111] Connection refused>
