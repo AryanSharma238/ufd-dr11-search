@@ -16,7 +16,6 @@ jobs:
       - run: python xpchem/prep.py /tmp/t2.csv.gz /tmp/all.parquet 99 | tee xpchem/prep.log
       - run: python xpchem/search.py /tmp/all.parquet xpchem/peaks_chem.csv -2.0 | tee xpchem/search_chem.log
       - run: set -o pipefail; pip install -q astropy && mkdir -p /tmp/sfd && for h in ngp sgp; do curl -sSL -o /tmp/sfd/SFD_dust_4096_$h.fits https://github.com/kbarbary/sfddata/raw/master/SFD_dust_4096_$h.fits; done && python xpchem/known_test.py /tmp/all.parquet | tee xpchem/known_test.log && python xpchem/inject.py /tmp/all.parquet xpchem/inject.csv 1500 | tee xpchem/inject.log
-      - run: python xpchem/search.py /tmp/all.parquet xpchem/peaks_nochem.csv none | tee xpchem/search_nochem.log
       - run: |
           git config user.name "ufd-bot"; git config user.email "bot@users.noreply.github.com"
           git add xpchem/*.log xpchem/peaks_*.csv xpchem/inject.csv; git commit -m "XP chemistry search results" || true

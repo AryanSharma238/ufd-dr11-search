@@ -9,5 +9,9 @@ for i, ch in enumerate(pd.read_csv(src, chunksize=2_000_000)):
     if 'logg_xgboost' in ch: m &= ch.logg_xgboost < 3.5   # giants only
     keep = [c for c in ('source_id','ra','dec','l','b','parallax','parallax_error','pmra','pmdec','phot_g_mean_mag',mh,'logg_xgboost') if c in ch]
     parts.append(ch.loc[m, keep])
-df = pd.concat(parts); df.to_parquet(out)
+df = pd.concat(parts)
+if 'ra' not in df:   # Gaia source_id encodes HEALPix level-12 (nested) position, ~0.9 arcmin
+    import healpy as hp
+    df['ra'], df['dec'] = hp.pix2ang(4096, (df.source_id.values // 34359738368).astype(np.int64), nest=True, lonlat=True)
+df.to_parquet(out)
 print(f"rows scanned {n}, kept {len(df)} with {mh}<{cut}")
