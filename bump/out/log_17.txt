@@ -18,3 +18,4 @@ tile 10608: 160711 stars, 673 windows, max z 13.08, 475s
 tile 10723: 237646 stars, 571 windows, max z 14.58, 552s
 tile 10722: 275913 stars, 647 windows, max z 7.64, 580s
 tile 10497: 316979 stars, 570 windows, max z 16.55, 619s
+tile 10498: 340230 stars, 558 windows, max z 27.60, 743s
