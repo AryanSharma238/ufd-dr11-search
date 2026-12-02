@@ -27,3 +27,4 @@ tile 10147: 713585 stars, 503 windows, max z 30.12, 644s
 tile 10274: 877203 stars, 610 windows, max z 18.30, 619s
 tile 10018: 112629 stars, 45 windows, max z 25.67, 44s
 tile 10754: 229831 stars, 613 windows, max z 5.85, 646s
+tile 10641: 250168 stars, 611 windows, max z 7.96, 702s
