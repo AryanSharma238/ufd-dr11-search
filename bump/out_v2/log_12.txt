@@ -7,3 +7,5 @@ tile 4804: 37989 stars, 572 windows, max z 6.48, 448s
 tile 3407 ERROR window shape cannot be larger than input array shape
 tile 7517: 56173 stars, 598 windows, max z 3.63, 484s
 tile 7261: 65766 stars, 572 windows, max z 3.85, 479s
+tile 7389: 58728 stars, 572 windows, max z 5.49, 464s
+tile 7518: 58805 stars, 598 windows, max z 4.63, 489s
