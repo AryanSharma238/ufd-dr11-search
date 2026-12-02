@@ -9,7 +9,10 @@ tile 3149 ERROR window shape cannot be larger than input array shape
 tile 3150 ERROR window shape cannot be larger than input array shape
 tile 3277 ERROR window shape cannot be larger than input array shape
 tile 3278 ERROR window shape cannot be larger than input array shape
-tile 5339: 24604 stars, 169 windows, max z 4.55, 97s
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job.py:27: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
 tile 5083 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
-tile 11470: 92415 stars, 661 windows, max z 15.79, 401s
-tile 11387: 100696 stars, 658 windows, max z 15.07, 385s
+tile 4069: 100666 stars, 432 windows, max z 5.86, 369s
+tile 3941: 76782 stars, 338 windows, max z 9.15, 268s
