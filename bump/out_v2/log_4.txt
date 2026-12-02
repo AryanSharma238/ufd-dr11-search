@@ -22,3 +22,6 @@ tile 10578: 74815 stars, 688 windows, max z 3.68, 515s
 tile 10459: 75218 stars, 687 windows, max z 3.47, 513s
 tile 11301: 102785 stars, 640 windows, max z 3.40, 407s
 tile 11210: 101728 stars, 642 windows, max z 5.31, 447s
+tile 11115: 98588 stars, 617 windows, max z 5.79, 490s
+tile 4071: 76742 stars, 575 windows, max z 5.08, 522s
+tile 3943: 69974 stars, 600 windows, max z 4.27, 592s
