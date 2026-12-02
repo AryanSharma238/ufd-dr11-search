@@ -50,3 +50,9 @@ tile 9721: 116658 stars, 573 windows, max z 14.89, 245s
 tile 9850: 105342 stars, 516 windows, max z 14.24, 205s
 tile 9987: 84871 stars, 630 windows, max z 10.32, 332s
 tile 9986: 134858 stars, 570 windows, max z 12.63, 261s
+tile 10116: 162339 stars, 561 windows, max z 15.97, 330s
+tile 10115: 125017 stars, 535 windows, max z 12.91, 248s
+tile 10243: 119136 stars, 450 windows, max z 8.71, 201s
+tile 10242: 94075 stars, 593 windows, max z 11.14, 148s
+tile 10369: 129707 stars, 664 windows, max z 22.55, 172s
+tile 10368: 80142 stars, 190 windows, max z 9.47, 76s
