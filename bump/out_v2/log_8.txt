@@ -66,3 +66,20 @@ tile 8490 ERROR window shape cannot be larger than input array shape
 tile 8618: 208511 stars, 576 windows, max z 11.10, 245s
 tile 8234: 194533 stars, 575 windows, max z 12.13, 308s
 tile 8362: 211631 stars, 594 windows, max z 6.75, 291s
+tile 8489: 232974 stars, 576 windows, max z 6.03, 243s
+tile 8233: 236247 stars, 600 windows, max z 7.13, 251s
+tile 4398 ERROR No objects to concatenate
+tile 4142 ERROR No objects to concatenate
+tile 4270 ERROR No objects to concatenate
+tile 4397 ERROR No objects to concatenate
+tile 4014 ERROR No objects to concatenate
+tile 4141 ERROR No objects to concatenate
+tile 4269 ERROR No objects to concatenate
+tile 3379 ERROR window shape cannot be larger than input array shape
+tile 3252 ERROR window shape cannot be larger than input array shape
+tile 3378 ERROR Shape of passed values is (0, 1), indices imply (0, 4)
+tile 3251 ERROR window shape cannot be larger than input array shape
+tile 3123 ERROR Shape of passed values is (0, 1), indices imply (0, 4)
+tile 3122 ERROR No objects to concatenate
+tile 4794: 55899 stars, 556 windows, max z 8.35, 237s
+tile 4921: 49808 stars, 572 windows, max z 6.82, 228s
