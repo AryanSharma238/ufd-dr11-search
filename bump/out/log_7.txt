@@ -1,4 +1,6 @@
 job 7: 118 tiles
-tile 5059: 39145 stars, 572 windows, max z 6.78, 455s
-tile 4932: 38967 stars, 573 windows, max z 7.93, 455s
 tile 2892 ERROR window shape cannot be larger than input array shape
+tile 7132: 70857 stars, 572 windows, max z 6.98, 353s
+tile 9440: 88885 stars, 567 windows, max z 14.16, 268s
+tile 9184: 89387 stars, 572 windows, max z 8.46, 271s
+tile 9313: 94574 stars, 592 windows, max z 5.95, 255s
