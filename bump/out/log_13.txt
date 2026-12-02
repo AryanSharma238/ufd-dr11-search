@@ -76,3 +76,6 @@ tile 3869: 144891 stars, 576 windows, max z 4.81, 242s
 tile 3614: 153302 stars, 576 windows, max z 21.36, 330s
 tile 11064: 417788 stars, 678 windows, max z 37.05, 289s
 tile 10963: 468680 stars, 675 windows, max z 37.05, 431s
+tile 10858: 587582 stars, 671 windows, max z 27.47, 627s
+tile 11063: 550999 stars, 708 windows, max z 27.59, 285s
+tile 10962: 622080 stars, 706 windows, max z 37.05, 309s
