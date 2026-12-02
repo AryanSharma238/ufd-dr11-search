@@ -1,8 +1,8 @@
-job 3: 103 tiles
-tile 4160: 46624 stars, 117803 windows, max z 5.68, 358s
+job 3: 119 tiles
 tile 4288 ERROR window shape cannot be larger than input array shape
-tile 4415: 47476 stars, 575 windows, max z 9.48, 349s
 tile 3905 ERROR window shape cannot be larger than input array shape
 tile 3906 ERROR window shape cannot be larger than input array shape
 tile 4032 ERROR window shape cannot be larger than input array shape
 tile 4033 ERROR window shape cannot be larger than input array shape
+tile 4162 ERROR window shape cannot be larger than input array shape
+tile 4172: 42329 stars, 575 windows, max z 10.48, 507s
