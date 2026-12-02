@@ -19,8 +19,8 @@ def window_z(X, win, side, q=0.95, seed=0):
     if n0 > 4000: side = np.random.default_rng(seed).choice(side, 4000, replace=False); n0 = 4000
     Xa = np.r_[X[win], X[side]]; y = np.r_[np.ones(n1), np.zeros(n0)]
     p = np.zeros(len(y)); w = np.where(y == 1, n0/n1, 1.0)
-    for tr, te in StratifiedKFold(5, shuffle=True, random_state=seed).split(Xa, y):
-        clf = HistGradientBoostingClassifier(max_iter=40, max_depth=3, learning_rate=0.1, l2_regularization=1.0)
+    for tr, te in StratifiedKFold(3, shuffle=True, random_state=seed).split(Xa, y):
+        clf = HistGradientBoostingClassifier(max_iter=30, max_depth=3, learning_rate=0.1, l2_regularization=1.0)
         clf.fit(Xa[tr], y[tr], sample_weight=w[tr]); p[te] = clf.predict_proba(Xa[te])[:, 1]
     thr = np.quantile(p[y == 0], q); k = int((p[y == 1] > thr).sum()); mu = (1-q)*n1
     return float(norm.isf(np.clip(poisson.sf(k-1, mu), 1e-300, 1))) if k > mu else 0.0, n1

@@ -1,0 +1,30 @@
+name: bump-hunt-search
+on:
+  workflow_dispatch: {}
+  push: { paths: [".github/workflows/bump.yml", "bump/scan_job.py"] }
+permissions: {contents: write, actions: write}
+concurrency: {group: bump, cancel-in-progress: true}
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    strategy:
+      fail-fast: false
+      matrix: {job: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q numpy pandas scipy scikit-learn healpy fitsio
+      - name: Scan (pushes partial results every 20 min)
+        env: {SWEEP_DIR: /tmp/sweeps, SWEEP_KEEP: "3", OMP_NUM_THREADS: "4"}
+        run: |
+          git config user.name "bump-bot"; git config user.email "actions@users.noreply.github.com"
+          B=b/${{ github.run_id }}-${{ matrix.job }}; git checkout -q -b $B
+          python bump/scan_job.py ${{ matrix.job }} 20 run2/dr11/todo.json bump/out > /tmp/log.txt 2>&1 &
+          P=$!
+          while kill -0 $P 2>/dev/null; do
+            sleep 1200; cp /tmp/log.txt bump/out/log_${{ matrix.job }}.txt
+            git add -f bump/out; git commit -qm partial || true; git push -qf origin $B || true
+          done
+          cp /tmp/log.txt bump/out/log_${{ matrix.job }}.txt; git add -f bump/out; git commit -qm final || true; git push -qf origin $B

@@ -1,0 +1,31 @@
+"""Blind CWoLa bump-hunt over DR11 tiles. Usage: scan_job.py JOB NJOBS TODO.json OUTDIR
+Each tile: stars (PSF, g<24.5) from NERSC sweeps (main + no-i), window grid step 4', window r=3', ring 6-15'.
+Writes OUTDIR/<tile>.csv (ra,dec,z,n_window) as it goes; skips tiles already done."""
+import sys, os, json, time, numpy as np, pandas as pd
+sys.path[:0] = ["ufd2", "run2/dr11", "bump"]
+from ufd import tiles
+import sweep
+from cwola import scan
+job, nj, todo, out = int(sys.argv[1]), int(sys.argv[2]), sys.argv[3], sys.argv[4]
+os.makedirs(out, exist_ok=True)
+T = json.load(open(todo))
+# group tiles that share sweep cells so each worker downloads few files
+key = {t: sweep.cells(t)[0] for t in T}; blocks = {}
+for t in T: blocks.setdefault(key[t], []).append(t)
+mine = [t for i, k in enumerate(sorted(blocks)) if i % nj == job for t in blocks[k]]
+print(f"job {job}: {len(mine)} tiles", flush=True)
+for t in mine:
+    f = f"{out}/{t}.csv"
+    if os.path.exists(f): continue
+    t0 = time.time()
+    try:
+        parts = [sweep.tile_stars(t, noi=n, gmax=24.5, tile_of=tiles.tile_of) for n in (False, True)]
+        d = pd.concat([p for p in parts if p is not None], ignore_index=True)
+        d = d[(d.g < 24.5) & (d.r < 24.5)]
+        ii = np.where((d.i > 10) & (d.i < 30), d.i, np.nan)
+        X = np.c_[d.g, d.g - d.r, d.r - ii]
+        R = scan(d.ra.values, d.dec.values, X, step=4/60, rw=3/60, r0=6/60, r1=15/60)
+        pd.DataFrame(R, columns=["ra", "dec", "z", "n_window"]).assign(tile=t).to_csv(f, index=False)
+        print(f"tile {t}: {len(d)} stars, {len(R)} windows, max z {R[:,2].max() if len(R) else 0:.2f}, {time.time()-t0:.0f}s", flush=True)
+    except Exception as e:
+        print(f"tile {t} ERROR {e}", flush=True)
