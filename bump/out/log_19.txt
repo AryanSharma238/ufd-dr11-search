@@ -33,3 +33,7 @@ tile 2927: 52741 stars, 594 windows, max z 15.71, 273s
 tile 8051: 80655 stars, 575 windows, max z 5.59, 294s
 tile 7922: 70073 stars, 575 windows, max z 5.03, 267s
 tile 9080: 83670 stars, 588 windows, max z 12.19, 312s
+tile 9208: 84838 stars, 572 windows, max z 6.65, 371s
+tile 9337: 92560 stars, 572 windows, max z 9.60, 295s
+tile 9336: 97824 stars, 594 windows, max z 25.17, 289s
+tile 9464: 104792 stars, 573 windows, max z 9.75, 275s
