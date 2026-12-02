@@ -27,3 +27,5 @@ tile 12081: 133888 stars, 564 windows, max z 5.09, 638s
 tile 12120: 137787 stars, 578 windows, max z 26.65, 626s
 tile 6636: 108124 stars, 594 windows, max z 9.05, 731s
 tile 6892: 113891 stars, 572 windows, max z 17.47, 616s
+tile 6764: 111583 stars, 594 windows, max z 7.32, 665s
+tile 6635: 128242 stars, 594 windows, max z 8.65, 648s
