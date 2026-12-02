@@ -33,3 +33,7 @@ tile 8174: 107608 stars, 575 windows, max z 7.49, 462s
 tile 8430: 117227 stars, 552 windows, max z 3.69, 304s
 tile 8302: 120965 stars, 480 windows, max z 4.66, 313s
 tile 8173: 143135 stars, 575 windows, max z 5.49, 332s
+tile 8558: 112517 stars, 484 windows, max z 4.49, 266s
+tile 8429: 70113 stars, 440 windows, max z 6.53, 178s
+tile 3055: 44340 stars, 589 windows, max z 10.15, 378s
+tile 8308 ERROR <urlopen error [Errno 111] Connection refused>
