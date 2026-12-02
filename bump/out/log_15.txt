@@ -40,3 +40,6 @@ tile 10276: 524181 stars, 589 windows, max z 19.12, 625s
 tile 10020: 683947 stars, 577 windows, max z 16.69, 652s
 tile 8873: 283057 stars, 575 windows, max z 5.86, 798s
 tile 9000: 327583 stars, 552 windows, max z 5.89, 613s
+tile 8744: 327092 stars, 576 windows, max z 18.87, 694s
+tile 8872: 347966 stars, 525 windows, max z 8.24, 610s
+tile 4396 ERROR No objects to concatenate
