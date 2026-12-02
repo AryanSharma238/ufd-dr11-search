@@ -82,3 +82,6 @@ tile 4897 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1
 tile 11345: 231433 stars, 617 windows, max z 8.55, 292s
 tile 11256: 246663 stars, 639 windows, max z 9.86, 356s
 tile 11163: 276611 stars, 638 windows, max z 8.39, 385s
+tile 10024: 192689 stars, 585 windows, max z 4.95, 432s
+tile 10404: 243052 stars, 596 windows, max z 16.70, 306s
+tile 10152: 258174 stars, 585 windows, max z 5.48, 321s
