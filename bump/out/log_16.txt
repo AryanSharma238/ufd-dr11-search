@@ -1,7 +1,11 @@
-job 16: 96 tiles
-tile 3783: 49989 stars, 580 windows, max z 12.10, 292s
-tile 4433 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
-tile 6237: 79222 stars, 546 windows, max z 11.86, 292s
-tile 9698 ERROR window shape cannot be larger than input array shape
-tile 9827 ERROR window shape cannot be larger than input array shape
-tile 9571: 109737 stars, 580 windows, max z 9.95, 288s
+job 16: 90 tiles
+tile 3913 ERROR window shape cannot be larger than input array shape
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job.py:27: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 3668 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+tile 3411 ERROR No objects to concatenate
+tile 3412 ERROR No objects to concatenate
+tile 3538 ERROR No objects to concatenate
+tile 10463 ERROR window shape cannot be larger than input array shape
