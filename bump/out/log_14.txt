@@ -1,6 +1,12 @@
 job 14: 88 tiles
-tile 3780: 47640 stars, 576 windows, max z 10.83, 464s
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job.py:27: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
 tile 4433 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
-tile 6237: 79222 stars, 546 windows, max z 11.86, 481s
 tile 9698 ERROR window shape cannot be larger than input array shape
 tile 9827 ERROR window shape cannot be larger than input array shape
+tile 9828 ERROR window shape cannot be larger than input array shape
+tile 9572 ERROR window shape cannot be larger than input array shape
+tile 11117 ERROR window shape cannot be larger than input array shape
+tile 3049 ERROR window shape cannot be larger than input array shape
