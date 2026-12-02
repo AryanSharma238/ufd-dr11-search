@@ -9,7 +9,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: pip install -q pyvo pandas
+      - run: pip install -q pyvo pandas healpy
       - run: python rrl/fetch.py
       - run: |
           git config user.name "dr11-search-bot"; git config user.email "actions@users.noreply.github.com"
