@@ -38,3 +38,7 @@ tile 11946: 456773 stars, 585 windows, max z 18.53, 361s
 tile 10486: 129170 stars, 473 windows, max z 12.85, 333s
 tile 10485: 162115 stars, 663 windows, max z 9.90, 349s
 tile 10604: 141287 stars, 315 windows, max z 14.45, 297s
+tile 10603: 217031 stars, 500 windows, max z 17.21, 270s
+tile 10718: 254249 stars, 673 windows, max z 10.89, 314s
+tile 10717: 303605 stars, 670 windows, max z 15.16, 297s
+tile 9990: 161036 stars, 579 windows, max z 22.25, 345s
