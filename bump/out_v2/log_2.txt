@@ -1,0 +1,5 @@
+job 2: 100 tiles
+tile 4416: 44394 stars, 580 windows, max z 6.62, 451s
+tile 4417 ERROR window shape cannot be larger than input array shape
+tile 4544: 39456 stars, 572 windows, max z 7.68, 340s
+tile 4545 ERROR window shape cannot be larger than input array shape
