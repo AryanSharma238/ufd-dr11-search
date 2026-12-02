@@ -85,3 +85,5 @@ tile 5425: 102280 stars, 572 windows, max z 12.10, 245s
 tile 3510: 85031 stars, 586 windows, max z 16.55, 268s
 tile 3511: 81992 stars, 575 windows, max z 13.39, 319s
 tile 3638: 79364 stars, 600 windows, max z 13.99, 271s
+tile 3516: 58443 stars, 591 windows, max z 8.28, 326s
+tile 3643: 57937 stars, 590 windows, max z 8.43, 262s
