@@ -44,3 +44,6 @@ tile 10105: 15710 stars, 308 windows, max z 3.75, 140s
 tile 10104: 181108 stars, 553 windows, max z 9.21, 403s
 tile 10232: 191751 stars, 567 windows, max z 10.38, 381s
 tile 10359: 213594 stars, 602 windows, max z 14.39, 370s
+tile 10358: 262297 stars, 591 windows, max z 10.41, 373s
+tile 9856: 102737 stars, 580 windows, max z 9.19, 413s
+tile 9855: 105065 stars, 580 windows, max z 9.31, 383s
