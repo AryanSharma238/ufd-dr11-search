@@ -57,3 +57,7 @@ tile 12006: 395921 stars, 593 windows, max z 23.59, 350s
 tile 11956: 423174 stars, 561 windows, max z 15.04, 340s
 tile 10002: 308900 stars, 581 windows, max z 23.08, 367s
 tile 10131: 366810 stars, 589 windows, max z 20.28, 294s
+tile 10258: 453249 stars, 526 windows, max z 34.38, 276s
+tile 12195: 165033 stars, 598 windows, max z 14.37, 359s
+tile 3864: 71808 stars, 576 windows, max z 7.41, 316s
+tile 4764: 128219 stars, 494 windows, max z 7.85, 331s
