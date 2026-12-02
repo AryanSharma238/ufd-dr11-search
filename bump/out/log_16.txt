@@ -17,3 +17,5 @@ tile 2978 ERROR window shape cannot be larger than input array shape
 tile 9765: 268486 stars, 622 windows, max z 14.21, 778s
 tile 9893: 561047 stars, 533 windows, max z 22.97, 610s
 tile 9637: 750253 stars, 520 windows, max z 13.40, 722s
+tile 9764: 522015 stars, 435 windows, max z 17.81, 553s
+tile 8617: 291318 stars, 576 windows, max z 9.16, 653s
