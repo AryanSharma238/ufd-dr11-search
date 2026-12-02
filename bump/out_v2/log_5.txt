@@ -60,3 +60,6 @@ tile 9460: 87742 stars, 414 windows, max z 6.29, 216s
 tile 10827: 283121 stars, 651 windows, max z 11.34, 377s
 tile 10834: 232634 stars, 578 windows, max z 14.30, 388s
 tile 10939: 141495 stars, 669 windows, max z 8.02, 196s
+tile 12163: 220985 stars, 580 windows, max z 14.84, 348s
+tile 12129: 279841 stars, 555 windows, max z 13.10, 300s
+tile 12050: 364102 stars, 571 windows, max z 16.99, 396s
