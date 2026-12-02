@@ -27,3 +27,5 @@ tile 9843: 137093 stars, 352 windows, max z 10.80, 293s
 tile 10481: 262547 stars, 611 windows, max z 9.52, 586s
 tile 10480: 293851 stars, 591 windows, max z 11.31, 500s
 tile 10599: 310294 stars, 551 windows, max z 9.27, 516s
+tile 9983: 121854 stars, 574 windows, max z 10.12, 602s
+tile 10112: 137027 stars, 567 windows, max z 9.75, 596s
