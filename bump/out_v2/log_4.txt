@@ -52,3 +52,5 @@ tile 12191: 210078 stars, 612 windows, max z 11.36, 467s
 tile 9866: 146121 stars, 575 windows, max z 14.49, 409s
 tile 9867: 156397 stars, 580 windows, max z 15.31, 407s
 tile 12164: 213291 stars, 568 windows, max z 18.20, 403s
+tile 12093: 315420 stars, 590 windows, max z 15.72, 471s
+tile 12052: 334830 stars, 596 windows, max z 13.71, 517s
