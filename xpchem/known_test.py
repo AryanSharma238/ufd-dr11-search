@@ -7,7 +7,7 @@ df = pd.read_parquet(sys.argv[1]); df = df[~((df.parallax - 3*df.parallax_error)
 kn = pd.read_csv("run2/known_objects.csv")
 T = {"chem": df[df.mh_xgboost < -2.0], "nochem": df}
 T = {k: BallTree(np.radians(np.c_[v.dec.values, v.ra.values]), metric="haversine") for k, v in T.items()}
-C = np.radians(np.c_[kn.dec.values, kn.ra.values]); out = kn[["name", "type", "ra", "dec", "dm"]].copy()
+C = np.radians(np.c_[kn.dec.values, kn.ra.values]); out = kn[["Name", "type", "ra", "dec", "dm"]].copy()
 for k, t in T.items():
     bg = (t.query_radius(C, np.radians(4.0), count_only=True) - t.query_radius(C, np.radians(1.0), count_only=True)) / (np.pi*15)
     zs = []
@@ -18,5 +18,5 @@ for k, t in T.items():
 out["dist_kpc"] = 10**(out.dm/5 + 1)/1e3
 out.to_csv("xpchem/known_test.csv", index=False)
 g = out[out.type == "galaxy"].sort_values("dist_kpc")
-print(g[g.dist_kpc < 120][["name", "dist_kpc", "z_chem", "z_nochem"]].round(1).to_string())
+print(g[g.dist_kpc < 120][["Name", "dist_kpc", "z_chem", "z_nochem"]].round(1).to_string())
 print(out.groupby("type")[["det_chem", "det_nochem"]].agg(["sum", "count"]).to_string())
