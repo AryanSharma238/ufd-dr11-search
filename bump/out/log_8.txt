@@ -30,3 +30,6 @@ tile 7665: 82193 stars, 592 windows, max z 17.49, 509s
 tile 8050: 87711 stars, 575 windows, max z 5.95, 390s
 tile 7921: 91716 stars, 575 windows, max z 10.36, 381s
 tile 7793: 89205 stars, 594 windows, max z 9.13, 409s
+tile 7664: 87977 stars, 598 windows, max z 5.80, 389s
+tile 8049: 98457 stars, 575 windows, max z 12.99, 378s
+tile 7920: 98896 stars, 575 windows, max z 11.41, 380s
