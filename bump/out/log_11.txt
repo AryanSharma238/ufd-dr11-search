@@ -22,3 +22,5 @@ tile 9588: 123429 stars, 467 windows, max z 4.16, 510s
 tile 9587 ERROR window shape cannot be larger than input array shape
 tile 9715: 173254 stars, 563 windows, max z 13.56, 548s
 tile 9844: 185486 stars, 580 windows, max z 15.37, 498s
+tile 9714: 178656 stars, 500 windows, max z 21.92, 449s
+tile 9843: 137093 stars, 352 windows, max z 10.80, 293s
