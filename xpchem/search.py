@@ -6,8 +6,8 @@ from scipy.stats import poisson, norm
 from sklearn.neighbors import BallTree
 df = pd.read_parquet(sys.argv[1]); out = sys.argv[2]
 mh = [c for c in df.columns if c.startswith("mh")][0]
-cut = float(sys.argv[3]) if len(sys.argv) > 3 else -2.0
-df = df[(df[mh] < cut)]
+arg = sys.argv[3] if len(sys.argv) > 3 else "-2.0"
+if arg != "none": df = df[(df[mh] < float(arg))]   # "none" = A/B baseline without chemistry
 if "parallax" in df: df = df[~((df.parallax - 3*df.parallax_error) > 0.1)]   # drop clearly nearby stars
 ra, dec = np.radians(df.ra.values), np.radians(df.dec.values)
 X = np.c_[dec, ra]; tree = BallTree(X, metric="haversine")

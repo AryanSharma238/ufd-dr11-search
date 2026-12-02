@@ -13,9 +13,10 @@ jobs:
         with: { python-version: "3.11" }
       - run: pip install -q pandas pyarrow healpy scikit-learn scipy
       - run: curl -sSL -o /tmp/t2.csv.gz "https://zenodo.org/records/7945154/files/table_2_catwise.csv.gz?download=1"
-      - run: python xpchem/prep.py /tmp/t2.csv.gz /tmp/mp.parquet -1.5 | tee xpchem/prep.log
-      - run: python xpchem/search.py /tmp/mp.parquet xpchem/peaks.csv -2.0 | tee xpchem/search.log
+      - run: python xpchem/prep.py /tmp/t2.csv.gz /tmp/all.parquet 99 | tee xpchem/prep.log
+      - run: python xpchem/search.py /tmp/all.parquet xpchem/peaks_chem.csv -2.0 | tee xpchem/search_chem.log
+      - run: python xpchem/search.py /tmp/all.parquet xpchem/peaks_nochem.csv none | tee xpchem/search_nochem.log
       - run: |
           git config user.name "ufd-bot"; git config user.email "bot@users.noreply.github.com"
-          git add xpchem/*.log xpchem/peaks.csv; git commit -m "XP chemistry search results" || true
+          git add xpchem/*.log xpchem/peaks_*.csv; git commit -m "XP chemistry search results" || true
           git pull --rebase --autostash && git push
