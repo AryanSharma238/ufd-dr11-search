@@ -66,3 +66,7 @@ tile 5152 ERROR window shape cannot be larger than input array shape
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
   ret = ret.dtype.type(ret / rcount)
 tile 5025 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+tile 11511: 242929 stars, 634 windows, max z 16.37, 410s
+tile 11430: 217054 stars, 612 windows, max z 6.67, 387s
+tile 11660: 214579 stars, 636 windows, max z 10.70, 311s
+tile 2982 ERROR No objects to concatenate
