@@ -1,0 +1,17 @@
+name: fetch-gaia-rrl
+on: {workflow_dispatch: {}, push: {paths: ["rrl/fetch.py"]}}
+permissions: {contents: write}
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q astroquery pandas
+      - run: python rrl/fetch.py
+      - run: |
+          git config user.name "dr11-search-bot"; git config user.email "actions@users.noreply.github.com"
+          git add -f rrl/gaia_rrl.csv.gz; git commit -qm "Gaia DR3 RR Lyrae catalogue" || true
+          for i in 1 2 3; do git pull -q --rebase --autostash origin main && git push -q origin HEAD:main && break; sleep 5; done
