@@ -55,3 +55,6 @@ tile 5165 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1
   ret = ret.dtype.type(ret / rcount)
 tile 5293 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
 tile 5037 ERROR No objects to concatenate
+tile 4020: 118623 stars, 600 windows, max z 13.83, 529s
+tile 4147: 123890 stars, 575 windows, max z 23.71, 511s
+tile 4275: 128824 stars, 575 windows, max z 10.64, 419s
