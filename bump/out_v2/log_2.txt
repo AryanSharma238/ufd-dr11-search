@@ -65,3 +65,6 @@ tile 10729: 331511 stars, 565 windows, max z 21.42, 347s
 tile 9360: 141597 stars, 550 windows, max z 25.35, 383s
 tile 9487: 151625 stars, 567 windows, max z 14.42, 359s
 tile 9488: 141210 stars, 578 windows, max z 28.15, 365s
+tile 5907: 71543 stars, 546 windows, max z 6.52, 374s
+tile 11653: 446977 stars, 490 windows, max z 18.38, 358s
+tile 12133: 193155 stars, 630 windows, max z 5.44, 380s
