@@ -1,0 +1,10 @@
+job 18: 90 tiles
+tile 3784 ERROR window shape cannot be larger than input array shape
+tile 3668 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+tile 3411 ERROR No objects to concatenate
+tile 3412 ERROR No objects to concatenate
+tile 3538 ERROR No objects to concatenate
+tile 9568: 79268 stars, 588 windows, max z 22.07, 397s
+tile 8930: 124569 stars, 519 windows, max z 12.70, 239s
+tile 8674: 152060 stars, 576 windows, max z 7.00, 256s
+tile 8803: 155619 stars, 575 windows, max z 6.07, 240s

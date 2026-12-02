@@ -1,0 +1,3 @@
+job 8: 90 tiles
+tile 4419: 42641 stars, 577 windows, max z 11.27, 387s
+tile 4420: 40854 stars, 598 windows, max z 20.48, 437s

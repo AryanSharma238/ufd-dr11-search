@@ -24,8 +24,10 @@ for t in mine:
         d = d[(d.g < 24.5) & (d.r < 24.5)]
         ii = np.where((d.i > 10) & (d.i < 30), d.i, np.nan)
         X = np.c_[d.g, d.g - d.r, d.r - ii]
-        R = scan(d.ra.values, d.dec.values, X, step=4/60, rw=3/60, r0=6/60, r1=15/60)
-        pd.DataFrame(R, columns=["ra", "dec", "z", "n_window"]).assign(tile=t).to_csv(f, index=False)
+        rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+        ra_u = ((d.ra.values - rc + 180) % 360) - 180 + rc                              # unwrap around tile centre
+        R = scan(ra_u, d.dec.values, X, step=4/60, rw=3/60, r0=6/60, r1=15/60)
+        pd.DataFrame(R, columns=["ra", "dec", "z", "n_window"]).assign(tile=t, ra=lambda x: x.ra % 360).to_csv(f, index=False)
         print(f"tile {t}: {len(d)} stars, {len(R)} windows, max z {R[:,2].max() if len(R) else 0:.2f}, {time.time()-t0:.0f}s", flush=True)
     except Exception as e:
         print(f"tile {t} ERROR {e}", flush=True)

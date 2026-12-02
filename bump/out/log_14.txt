@@ -1,0 +1,6 @@
+job 14: 88 tiles
+tile 3780: 47640 stars, 576 windows, max z 10.83, 464s
+tile 4433 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+tile 6237: 79222 stars, 546 windows, max z 11.86, 481s
+tile 9698 ERROR window shape cannot be larger than input array shape
+tile 9827 ERROR window shape cannot be larger than input array shape
