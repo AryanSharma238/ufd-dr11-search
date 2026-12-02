@@ -19,3 +19,5 @@ tile 11470: 78754 stars, 665 windows, max z 16.17, 552s
 tile 11387: 86910 stars, 658 windows, max z 13.29, 538s
 tile 4069: 78789 stars, 432 windows, max z 3.24, 413s
 tile 3941: 58093 stars, 342 windows, max z 5.30, 329s
+tile 11626: 110330 stars, 595 windows, max z 7.20, 459s
+tile 11552: 128718 stars, 609 windows, max z 10.62, 461s
