@@ -72,3 +72,7 @@ tile 3613: 135609 stars, 574 windows, max z 6.51, 243s
 tile 3741: 130446 stars, 576 windows, max z 6.57, 246s
 tile 3486: 135044 stars, 575 windows, max z 10.80, 322s
 tile 3742: 147189 stars, 576 windows, max z 11.86, 259s
+tile 3869: 144891 stars, 576 windows, max z 4.81, 242s
+tile 3614: 153302 stars, 576 windows, max z 21.36, 330s
+tile 11064: 417788 stars, 678 windows, max z 37.05, 289s
+tile 10963: 468680 stars, 675 windows, max z 37.05, 431s
