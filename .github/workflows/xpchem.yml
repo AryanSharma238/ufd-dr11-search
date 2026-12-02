@@ -12,7 +12,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
       - run: pip install -q pandas pyarrow healpy scikit-learn scipy
-      - run: curl -sSL -o /tmp/t2.csv.gz "https://zenodo.org/records/7945154/files/table_2_catwise.csv.gz?download=1"
+      - run: sudo apt-get -qq install -y aria2 && aria2c -q -x16 -s16 -k5M -d /tmp -o t2.csv.gz "https://zenodo.org/records/7945154/files/table_2_catwise.csv.gz?download=1"
       - run: python xpchem/prep.py /tmp/t2.csv.gz /tmp/all.parquet 99 | tee xpchem/prep.log
       - run: python xpchem/search.py /tmp/all.parquet xpchem/peaks_chem.csv -2.0 | tee xpchem/search_chem.log
       - run: python xpchem/search.py /tmp/all.parquet xpchem/peaks_nochem.csv none | tee xpchem/search_nochem.log
