@@ -34,3 +34,8 @@ tile 8287: 89937 stars, 552 windows, max z 32.16, 385s
 tile 8415: 89052 stars, 576 windows, max z 11.96, 397s
 tile 8544: 94058 stars, 576 windows, max z 9.64, 381s
 tile 8159: 84160 stars, 583 windows, max z 10.46, 552s
+tile 8288: 98234 stars, 576 windows, max z 5.09, 527s
+tile 3172: 1405 stars, 2 windows, max z 0.00, 11s
+tile 3043 ERROR No objects to concatenate
+tile 9318: 244459 stars, 486 windows, max z 22.47, 400s
+tile 9446: 183521 stars, 348 windows, max z 12.11, 227s
