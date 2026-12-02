@@ -33,3 +33,8 @@ tile 4714: 93829 stars, 572 windows, max z 10.56, 233s
 tile 4585: 96973 stars, 588 windows, max z 9.27, 237s
 tile 4841: 103100 stars, 572 windows, max z 8.61, 233s
 tile 11993: 205270 stars, 590 windows, max z 21.88, 268s
+tile 11888: 227057 stars, 581 windows, max z 14.16, 350s
+tile 8304: 101767 stars, 585 windows, max z 6.47, 364s
+tile 8431: 110192 stars, 563 windows, max z 6.34, 241s
+tile 8303: 106147 stars, 576 windows, max z 6.20, 246s
+tile 8559: 104716 stars, 552 windows, max z 6.61, 206s
