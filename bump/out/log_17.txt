@@ -4,3 +4,5 @@ tile 3282 ERROR No objects to concatenate
 tile 3283 ERROR No objects to concatenate
 tile 3156 ERROR No objects to concatenate
 tile 11945: 367028 stars, 593 windows, max z 12.30, 689s
+tile 11891: 436979 stars, 576 windows, max z 20.69, 711s
+tile 9978: 79339 stars, 561 windows, max z 7.44, 618s
