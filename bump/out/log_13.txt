@@ -1,4 +1,11 @@
 job 13: 112 tiles
-tile 4421: 42163 stars, 575 windows, max z 11.67, 351s
-tile 4548: 42529 stars, 572 windows, max z 10.35, 286s
-tile 4549: 41248 stars, 598 windows, max z 12.36, 337s
+tile 4677: 42151 stars, 572 windows, max z 11.76, 252s
+tile 4804: 41431 stars, 572 windows, max z 7.54, 217s
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job.py:27: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 4432 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+tile 4559: 6195 stars, 263 windows, max z 7.75, 54s
+tile 8030: 79247 stars, 575 windows, max z 14.85, 279s
+tile 7645: 68360 stars, 559 windows, max z 5.17, 250s
