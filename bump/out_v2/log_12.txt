@@ -32,3 +32,5 @@ tile 11700: 220017 stars, 561 windows, max z 6.61, 589s
 tile 7280: 72697 stars, 572 windows, max z 3.94, 777s
 tile 7151: 74194 stars, 582 windows, max z 3.82, 649s
 tile 7536: 78189 stars, 572 windows, max z 3.32, 499s
+tile 7407: 79914 stars, 572 windows, max z 7.21, 484s
+tile 7279: 79909 stars, 572 windows, max z 4.04, 501s
