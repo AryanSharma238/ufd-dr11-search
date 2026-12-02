@@ -33,3 +33,5 @@ tile 8302: 150550 stars, 480 windows, max z 4.27, 567s
 tile 8173: 180654 stars, 575 windows, max z 12.65, 631s
 tile 8558: 147274 stars, 484 windows, max z 15.07, 521s
 tile 8429: 91450 stars, 428 windows, max z 6.93, 353s
+tile 2927: 52741 stars, 594 windows, max z 15.71, 540s
+tile 2931: 44756 stars, 590 windows, max z 8.86, 518s
