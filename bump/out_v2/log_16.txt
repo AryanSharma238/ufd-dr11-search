@@ -51,3 +51,7 @@ tile 10366: 121231 stars, 714 windows, max z 5.03, 244s
 tile 10365: 149332 stars, 708 windows, max z 13.25, 282s
 tile 9992: 149733 stars, 574 windows, max z 6.10, 416s
 tile 10120: 154681 stars, 587 windows, max z 5.17, 319s
+tile 10121: 172180 stars, 588 windows, max z 4.77, 391s
+tile 10248: 177889 stars, 571 windows, max z 15.13, 289s
+tile 10373 ERROR window shape cannot be larger than input array shape
+tile 10374: 194177 stars, 579 windows, max z 24.84, 269s
