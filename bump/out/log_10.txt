@@ -22,3 +22,6 @@ tile 8676: 188223 stars, 494 windows, max z 9.57, 269s
 tile 11697: 151849 stars, 603 windows, max z 7.31, 375s
 tile 11764: 160231 stars, 600 windows, max z 11.03, 381s
 tile 11827: 162217 stars, 596 windows, max z 8.95, 301s
+tile 6251: 98957 stars, 591 windows, max z 15.08, 491s
+tile 6122: 105832 stars, 540 windows, max z 7.23, 449s
+tile 6507: 129950 stars, 594 windows, max z 5.10, 320s
