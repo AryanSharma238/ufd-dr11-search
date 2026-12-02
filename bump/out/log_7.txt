@@ -20,3 +20,5 @@ tile 9317: 217129 stars, 586 windows, max z 14.52, 618s
 tile 9445: 234072 stars, 579 windows, max z 12.26, 588s
 tile 9061: 218113 stars, 595 windows, max z 30.60, 665s
 tile 9189: 271855 stars, 572 windows, max z 14.94, 700s
+tile 12154: 113121 stars, 587 windows, max z 9.74, 579s
+tile 6763: 144322 stars, 572 windows, max z 10.43, 691s
