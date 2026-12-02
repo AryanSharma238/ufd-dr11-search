@@ -12,3 +12,5 @@ tile 11117 ERROR window shape cannot be larger than input array shape
 tile 3049 ERROR window shape cannot be larger than input array shape
 tile 11787: 742232 stars, 599 windows, max z 23.87, 707s
 tile 11722: 789912 stars, 555 windows, max z 19.23, 676s
+tile 12242: 151128 stars, 670 windows, max z 32.57, 616s
+tile 3228 ERROR window shape cannot be larger than input array shape
