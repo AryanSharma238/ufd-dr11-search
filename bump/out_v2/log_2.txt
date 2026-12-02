@@ -12,3 +12,10 @@ tile 4418: 37975 stars, 598 windows, max z 5.64, 432s
 tile 3785 ERROR window shape cannot be larger than input array shape
 tile 3786 ERROR window shape cannot be larger than input array shape
 tile 3403 ERROR window shape cannot be larger than input array shape
+tile 3530 ERROR window shape cannot be larger than input array shape
+tile 3659 ERROR window shape cannot be larger than input array shape
+tile 3284 ERROR No objects to concatenate
+tile 3157 ERROR No objects to concatenate
+tile 8031: 73069 stars, 575 windows, max z 3.17, 380s
+tile 7775: 67949 stars, 583 windows, max z 3.99, 373s
+tile 7903: 69432 stars, 575 windows, max z 3.78, 371s
