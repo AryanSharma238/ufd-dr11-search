@@ -12,3 +12,5 @@ tile 10106: 105715 stars, 324 windows, max z 5.84, 350s
 tile 10234: 99722 stars, 377 windows, max z 14.39, 368s
 tile 10233: 131224 stars, 450 windows, max z 12.11, 411s
 tile 10491: 155833 stars, 605 windows, max z 12.38, 726s
+tile 10490: 180455 stars, 466 windows, max z 7.48, 497s
+tile 10609: 200690 stars, 656 windows, max z 10.79, 672s
