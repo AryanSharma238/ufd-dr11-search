@@ -1,0 +1,3 @@
+job 10: 88 tiles
+tile 3778: 46067 stars, 576 windows, max z 11.56, 506s
+tile 3651 ERROR window shape cannot be larger than input array shape
