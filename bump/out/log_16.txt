@@ -13,3 +13,5 @@ tile 3538 ERROR No objects to concatenate
 tile 8931: 147838 stars, 580 windows, max z 11.90, 633s
 tile 8675: 178904 stars, 552 windows, max z 5.30, 663s
 tile 8804: 149399 stars, 456 windows, max z 7.34, 599s
+tile 10697: 152863 stars, 606 windows, max z 22.90, 582s
+tile 10582: 155561 stars, 621 windows, max z 10.48, 590s
