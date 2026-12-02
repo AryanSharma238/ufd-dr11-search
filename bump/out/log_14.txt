@@ -28,3 +28,5 @@ tile 6511: 71737 stars, 583 windows, max z 14.57, 584s
 tile 8308: 82746 stars, 593 windows, max z 13.81, 741s
 tile 8179: 80645 stars, 600 windows, max z 6.47, 734s
 tile 8564: 94181 stars, 576 windows, max z 19.55, 599s
+tile 8435: 89336 stars, 577 windows, max z 8.26, 585s
+tile 8307: 91989 stars, 594 windows, max z 23.38, 608s
