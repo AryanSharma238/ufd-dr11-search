@@ -37,3 +37,6 @@ tile 6892: 93660 stars, 572 windows, max z 3.81, 409s
 tile 6764: 89344 stars, 594 windows, max z 4.83, 445s
 tile 6635: 104703 stars, 594 windows, max z 3.38, 426s
 tile 7020: 98886 stars, 572 windows, max z 8.12, 401s
+tile 6891: 102482 stars, 572 windows, max z 4.45, 383s
+tile 5229: 58864 stars, 572 windows, max z 3.73, 387s
+tile 11831: 290097 stars, 586 windows, max z 13.94, 424s
