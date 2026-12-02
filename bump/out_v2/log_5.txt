@@ -43,3 +43,7 @@ tile 6124 ERROR <urlopen error [Errno -2] Name or service not known>
 tile 6380: 83498 stars, 594 windows, max z 2.72, 430s
 tile 6252: 87010 stars, 572 windows, max z 11.24, 375s
 tile 6123: 90143 stars, 567 windows, max z 3.88, 327s
+tile 6508: 95433 stars, 594 windows, max z 3.81, 328s
+tile 6379: 94682 stars, 594 windows, max z 3.42, 304s
+tile 3054: 46989 stars, 572 windows, max z 5.93, 348s
+tile 9074: 63287 stars, 598 windows, max z 9.76, 346s
