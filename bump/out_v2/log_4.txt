@@ -40,3 +40,6 @@ tile 7020: 98886 stars, 572 windows, max z 8.12, 401s
 tile 6891: 102482 stars, 572 windows, max z 4.45, 383s
 tile 5229: 58864 stars, 572 windows, max z 3.73, 387s
 tile 11831: 290097 stars, 586 windows, max z 13.94, 424s
+tile 11768: 262334 stars, 558 windows, max z 16.26, 434s
+tile 9589: 104565 stars, 588 windows, max z 7.36, 515s
+tile 9717: 113103 stars, 583 windows, max z 11.86, 510s
