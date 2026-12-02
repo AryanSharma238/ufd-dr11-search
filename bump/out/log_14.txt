@@ -38,3 +38,6 @@ tile 9208: 84838 stars, 572 windows, max z 6.65, 660s
 tile 9337: 92560 stars, 572 windows, max z 9.60, 600s
 tile 9336: 97824 stars, 594 windows, max z 25.17, 594s
 tile 9464: 104792 stars, 573 windows, max z 9.75, 581s
+tile 10489: 146794 stars, 719 windows, max z 15.20, 664s
+tile 10607: 40815 stars, 397 windows, max z 4.57, 260s
+tile 10721: 166401 stars, 508 windows, max z 22.58, 408s
