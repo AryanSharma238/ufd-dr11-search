@@ -72,3 +72,5 @@ tile 3503 ERROR No objects to concatenate
 tile 3510: 102243 stars, 585 windows, max z 18.63, 632s
 tile 3511: 94576 stars, 578 windows, max z 14.21, 671s
 tile 3638: 93123 stars, 599 windows, max z 22.38, 641s
+tile 3516: 65457 stars, 569 windows, max z 10.77, 661s
+tile 3643: 64628 stars, 587 windows, max z 8.72, 586s
