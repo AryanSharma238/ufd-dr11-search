@@ -11,3 +11,5 @@ tile 3411 ERROR No objects to concatenate
 tile 3412 ERROR No objects to concatenate
 tile 3538 ERROR No objects to concatenate
 tile 8931: 147838 stars, 580 windows, max z 11.90, 633s
+tile 8675: 178904 stars, 552 windows, max z 5.30, 663s
+tile 8804: 149399 stars, 456 windows, max z 7.34, 599s
