@@ -39,3 +39,8 @@ tile 11886: 142592 stars, 603 windows, max z 11.18, 295s
 tile 11941: 142807 stars, 577 windows, max z 9.17, 297s
 tile 11992: 150154 stars, 593 windows, max z 20.24, 256s
 tile 6124: 91830 stars, 594 windows, max z 11.81, 356s
+tile 6380: 98426 stars, 594 windows, max z 7.02, 249s
+tile 6252: 103832 stars, 594 windows, max z 12.19, 293s
+tile 6123: 109288 stars, 594 windows, max z 7.81, 270s
+tile 6508: 113883 stars, 594 windows, max z 11.92, 249s
+tile 6379: 115993 stars, 594 windows, max z 32.06, 236s
