@@ -9,3 +9,7 @@ tile 4432 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1
 tile 4559: 6195 stars, 263 windows, max z 7.75, 54s
 tile 8030: 79247 stars, 575 windows, max z 14.85, 279s
 tile 7645: 68360 stars, 559 windows, max z 5.17, 250s
+tile 7774: 68652 stars, 575 windows, max z 8.14, 313s
+tile 7902: 81753 stars, 575 windows, max z 11.59, 262s
+tile 7646: 74221 stars, 598 windows, max z 4.97, 293s
+tile 11015: 96240 stars, 652 windows, max z 23.52, 270s
