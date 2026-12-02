@@ -35,3 +35,7 @@ tile 7916: 139357 stars, 486 windows, max z 5.60, 322s
 tile 7788: 88094 stars, 380 windows, max z 5.05, 285s
 tile 6126: 61750 stars, 567 windows, max z 7.02, 479s
 tile 6382: 62226 stars, 594 windows, max z 14.33, 386s
+tile 6254: 63939 stars, 594 windows, max z 6.92, 410s
+tile 6125: 67175 stars, 594 windows, max z 6.55, 405s
+tile 6510 ERROR <urlopen error [Errno 111] Connection refused>
+tile 6381: 71210 stars, 594 windows, max z 4.89, 369s
