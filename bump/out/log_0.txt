@@ -18,3 +18,7 @@ tile 4129 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1
 tile 4002 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
 tile 11067: 248018 stars, 618 windows, max z 20.29, 323s
 tile 10966: 280388 stars, 615 windows, max z 11.47, 420s
+tile 10861: 310295 stars, 615 windows, max z 6.22, 474s
+tile 11066: 312773 stars, 633 windows, max z 19.31, 305s
+tile 10965: 330032 stars, 635 windows, max z 14.32, 328s
+tile 10860: 383354 stars, 632 windows, max z 7.09, 289s
