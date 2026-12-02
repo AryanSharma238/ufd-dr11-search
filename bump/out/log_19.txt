@@ -38,3 +38,17 @@ tile 4401: 154586 stars, 576 windows, max z 6.93, 506s
 tile 4018: 81422 stars, 252 windows, max z 11.09, 260s
 tile 4145: 77465 stars, 302 windows, max z 3.93, 325s
 tile 4273: 76128 stars, 306 windows, max z 5.98, 231s
+tile 4400: 92683 stars, 392 windows, max z 9.13, 251s
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job.py:27: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 4017 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job.py:27: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 4144 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+tile 2999 ERROR window shape cannot be larger than input array shape
+tile 2998 ERROR window shape cannot be larger than input array shape
+tile 3004 ERROR window shape cannot be larger than input array shape
