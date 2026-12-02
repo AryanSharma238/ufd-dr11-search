@@ -6,3 +6,7 @@ tile 3156 ERROR No objects to concatenate
 tile 11945: 367028 stars, 593 windows, max z 12.30, 689s
 tile 11891: 436979 stars, 576 windows, max z 20.69, 711s
 tile 9978: 79339 stars, 561 windows, max z 7.44, 618s
+tile 10107: 129575 stars, 522 windows, max z 18.26, 706s
+tile 9977: 16653 stars, 45 windows, max z 3.43, 68s
+tile 10106: 105715 stars, 324 windows, max z 5.84, 350s
+tile 10234: 99722 stars, 377 windows, max z 14.39, 368s
