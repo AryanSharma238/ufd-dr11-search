@@ -13,3 +13,7 @@ tile 3904: 46303 stars, 576 windows, max z 6.24, 311s
 tile 4556: 39545 stars, 598 windows, max z 8.64, 318s
 tile 5209: 30096 stars, 594 windows, max z 3.16, 236s
 tile 7519: 70008 stars, 572 windows, max z 4.89, 235s
+tile 11550: 112234 stars, 619 windows, max z 5.05, 245s
+tile 11471: 98577 stars, 641 windows, max z 5.40, 288s
+tile 11388: 98095 stars, 617 windows, max z 8.74, 303s
+tile 4583: 79927 stars, 572 windows, max z 4.52, 321s
