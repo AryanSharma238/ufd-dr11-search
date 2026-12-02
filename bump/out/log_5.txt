@@ -22,3 +22,7 @@ tile 10336: 86881 stars, 681 windows, max z 8.25, 235s
 tile 10209: 87740 stars, 614 windows, max z 6.23, 230s
 tile 9953: 85964 stars, 575 windows, max z 13.73, 304s
 tile 10082: 83125 stars, 589 windows, max z 10.69, 367s
+tile 11016: 116501 stars, 637 windows, max z 26.86, 237s
+tile 10913: 113420 stars, 637 windows, max z 29.49, 239s
+tile 11017: 134438 stars, 619 windows, max z 16.38, 235s
+tile 10914: 132141 stars, 617 windows, max z 24.37, 309s
