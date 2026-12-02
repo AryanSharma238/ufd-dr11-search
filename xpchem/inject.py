@@ -14,8 +14,15 @@ from astropy.coordinates import SkyCoord; import astropy.units as u
 lon = rng.uniform(0, 360, nfake*3); sl = rng.uniform(-1, 1, nfake*3); lat = np.degrees(np.arcsin(sl))
 c = SkyCoord(l=lon*u.deg, b=lat*u.deg, frame="galactic").icrs
 F = pd.DataFrame(dict(ra=c.ra.deg, dec=c.dec.deg, l=lon, b=lat)).iloc[:nfake]
-import sfdmap
-F["ebv"] = sfdmap.SFDMap("/tmp/sfd", scaling=0.86).ebv(F.ra.values, F.dec.values)
+from astropy.io import fits; from astropy.wcs import WCS
+def sfd_ebv(l, b):
+    out = np.zeros(len(l))
+    for h, m in (("ngp", b >= 0), ("sgp", b < 0)):
+        with fits.open(f"/tmp/sfd/SFD_dust_4096_{h}.fits") as f:
+            w = WCS(f[0].header); x, y = w.wcs_world2pix(l[m], b[m], 0)
+            d = f[0].data; out[m] = d[np.clip(np.round(y).astype(int), 0, d.shape[0]-1), np.clip(np.round(x).astype(int), 0, d.shape[1]-1)]
+    return 0.86*out
+F["ebv"] = sfd_ebv(F.l.values, F.b.values)
 F["N"] = rng.choice([4, 6, 8, 12, 16, 24, 32], len(F)); F["rh"] = rng.choice([0.05, 0.1, 0.2, 0.4], len(F))
 def tree_of(d): return BallTree(np.radians(np.c_[d.dec.values, d.ra.values]), metric="haversine")
 base = {"chem": df[df[mh] < -2.0], "nochem": df}
