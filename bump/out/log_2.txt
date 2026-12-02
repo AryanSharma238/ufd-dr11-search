@@ -5,3 +5,7 @@ tile 8436: 85415 stars, 576 windows, max z 6.92, 591s
 tile 8565: 84299 stars, 576 windows, max z 13.51, 596s
 tile 9980: 129632 stars, 580 windows, max z 8.95, 715s
 tile 9979: 94386 stars, 559 windows, max z 5.31, 509s
+tile 10108: 121084 stars, 589 windows, max z 7.52, 693s
+tile 10236: 33222 stars, 718 windows, max z 6.29, 176s
+tile 10235: 121195 stars, 532 windows, max z 18.01, 504s
+tile 10362: 114630 stars, 484 windows, max z 7.20, 425s
