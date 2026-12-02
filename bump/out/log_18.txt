@@ -25,3 +25,6 @@ tile 4840: 97463 stars, 598 windows, max z 5.43, 330s
 tile 4712: 98978 stars, 598 windows, max z 7.80, 307s
 tile 12155: 138727 stars, 591 windows, max z 12.59, 328s
 tile 12039: 176618 stars, 574 windows, max z 13.91, 358s
+tile 8174: 131455 stars, 575 windows, max z 6.54, 397s
+tile 8430: 144873 stars, 552 windows, max z 4.96, 288s
+tile 8302: 150550 stars, 480 windows, max z 4.27, 300s
