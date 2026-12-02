@@ -83,3 +83,9 @@ tile 3123 ERROR Shape of passed values is (0, 1), indices imply (0, 4)
 tile 3122 ERROR No objects to concatenate
 tile 4794: 55899 stars, 556 windows, max z 8.35, 237s
 tile 4921: 49808 stars, 572 windows, max z 6.82, 228s
+tile 4922: 46557 stars, 572 windows, max z 7.89, 237s
+tile 4539 ERROR window shape cannot be larger than input array shape
+tile 4666: 54392 stars, 575 windows, max z 13.22, 324s
+tile 4538: 56813 stars, 598 windows, max z 9.77, 262s
+tile 4543: 46296 stars, 581 windows, max z 9.03, 240s
+tile 4799: 41029 stars, 572 windows, max z 9.51, 217s
