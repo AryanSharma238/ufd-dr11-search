@@ -10,3 +10,6 @@ tile 8927: 83359 stars, 575 windows, max z 8.98, 295s
 tile 8671: 87653 stars, 600 windows, max z 6.65, 395s
 tile 8800: 90699 stars, 578 windows, max z 13.98, 538s
 tile 3428: 21303 stars, 60 windows, max z 3.91, 45s
+tile 9574: 250679 stars, 588 windows, max z 15.70, 323s
+tile 3433: 85269 stars, 580 windows, max z 16.48, 500s
+tile 3689: 86444 stars, 576 windows, max z 12.96, 298s
