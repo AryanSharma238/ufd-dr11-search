@@ -53,3 +53,6 @@ tile 9996: 232019 stars, 580 windows, max z 24.96, 390s
 tile 10124: 235002 stars, 588 windows, max z 10.45, 453s
 tile 10251: 282256 stars, 567 windows, max z 25.32, 277s
 tile 10252: 298061 stars, 560 windows, max z 11.93, 250s
+tile 10377: 335879 stars, 575 windows, max z 21.67, 248s
+tile 10378: 355106 stars, 568 windows, max z 13.24, 246s
+tile 10001: 409905 stars, 564 windows, max z 12.77, 554s
