@@ -64,3 +64,7 @@ tile 8981: 330885 stars, 575 windows, max z 25.14, 241s
 tile 12166: 218871 stars, 612 windows, max z 14.26, 248s
 tile 12054: 314241 stars, 596 windows, max z 18.82, 286s
 tile 11851: 330052 stars, 666 windows, max z 12.99, 265s
+tile 11790: 366856 stars, 650 windows, max z 37.05, 314s
+tile 11725: 322900 stars, 456 windows, max z 17.97, 405s
+tile 3870: 166224 stars, 576 windows, max z 7.96, 288s
+tile 3485: 120172 stars, 575 windows, max z 4.09, 287s
