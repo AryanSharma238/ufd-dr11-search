@@ -9,3 +9,7 @@ tile 8928: 81001 stars, 569 windows, max z 4.28, 589s
 tile 8672: 78126 stars, 596 windows, max z 4.69, 596s
 tile 8801: 88585 stars, 552 windows, max z 4.06, 565s
 tile 8929: 89631 stars, 546 windows, max z 4.27, 569s
+tile 8673: 96059 stars, 576 windows, max z 8.30, 665s
+tile 8802: 100765 stars, 506 windows, max z 4.04, 667s
+tile 9700 ERROR window shape cannot be larger than input array shape
+tile 9829 ERROR window shape cannot be larger than input array shape
