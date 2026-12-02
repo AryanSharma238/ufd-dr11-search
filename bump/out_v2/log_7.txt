@@ -31,3 +31,6 @@ tile 5099 ERROR <urlopen error [Errno 111] Connection refused>
 tile 5355: 74700 stars, 572 windows, max z 3.84, 394s
 tile 12121: 145188 stars, 571 windows, max z 5.26, 409s
 tile 12040: 178808 stars, 566 windows, max z 4.62, 437s
+tile 8306: 85019 stars, 576 windows, max z 3.44, 517s
+tile 8177: 78043 stars, 575 windows, max z 3.22, 505s
+tile 8562: 81669 stars, 600 windows, max z 4.41, 420s
