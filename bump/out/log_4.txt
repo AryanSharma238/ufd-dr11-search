@@ -14,3 +14,5 @@ tile 3532 ERROR window shape cannot be larger than input array shape
 tile 3660 ERROR window shape cannot be larger than input array shape
 tile 3787 ERROR window shape cannot be larger than input array shape
 tile 3788 ERROR window shape cannot be larger than input array shape
+tile 10462 ERROR window shape cannot be larger than input array shape
+tile 3047 ERROR window shape cannot be larger than input array shape
