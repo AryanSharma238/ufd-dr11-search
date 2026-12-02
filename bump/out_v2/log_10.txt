@@ -1,3 +1,13 @@
 job 10: 88 tiles
 tile 3778: 46067 stars, 576 windows, max z 11.56, 506s
 tile 3651 ERROR window shape cannot be larger than input array shape
+tile 3779: 44468 stars, 584 windows, max z 10.87, 506s
+tile 2893 ERROR window shape cannot be larger than input array shape
+tile 2894 ERROR Shape of passed values is (0, 1), indices imply (0, 4)
+tile 3021 ERROR window shape cannot be larger than input array shape
+tile 3022 ERROR No objects to concatenate
+tile 3149 ERROR window shape cannot be larger than input array shape
+tile 3150 ERROR window shape cannot be larger than input array shape
+tile 3277 ERROR window shape cannot be larger than input array shape
+tile 3278 ERROR window shape cannot be larger than input array shape
+tile 8414: 65344 stars, 576 windows, max z 3.45, 588s
