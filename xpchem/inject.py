@@ -1,3 +1,4 @@
+from dustmaps.config import config; config["data_dir"]="/tmp/dm"
 """A/B injection test: plant fake dwarfs (metal-poor giants, co-moving, Plummer profile) into the
 real XP giant catalogue and test detection at the fake's position WITH vs WITHOUT the metallicity cut.
 Same detection rule as search.py: any radius in (0.1,0.2,0.4,0.8) deg with n>=4 and Poisson z>=4
@@ -14,6 +15,8 @@ from astropy.coordinates import SkyCoord; import astropy.units as u
 lon = rng.uniform(0, 360, nfake*3); sl = rng.uniform(-1, 1, nfake*3); lat = np.degrees(np.arcsin(sl))
 c = SkyCoord(l=lon*u.deg, b=lat*u.deg, frame="galactic").icrs
 F = pd.DataFrame(dict(ra=c.ra.deg, dec=c.dec.deg, l=lon, b=lat)).iloc[:nfake]
+from dustmaps.sfd import SFDQuery
+F["ebv"] = SFDQuery()(SkyCoord(ra=F.ra.values*u.deg, dec=F.dec.values*u.deg))
 F["N"] = rng.choice([4, 6, 8, 12, 16, 24, 32], len(F)); F["rh"] = rng.choice([0.05, 0.1, 0.2, 0.4], len(F))
 def tree_of(d): return BallTree(np.radians(np.c_[d.dec.values, d.ra.values]), metric="haversine")
 base = {"chem": df[df[mh] < -2.0], "nochem": df}
@@ -24,7 +27,7 @@ def plummer(n, rh):
 res = []
 for i, f in F.iterrows():
     dx, dy = plummer(int(f.N), f.rh); fra = f.ra + dx/np.cos(np.radians(f.dec)); fde = f.dec + dy
-    fmh = rng.normal(-2.3, 0.45, int(f.N))
+    e = min(f.ebv, 3.0); fmh = rng.normal(-2.3, 0.45, int(f.N)) + rng.normal(0.5*e, 0.3+0.6*e, int(f.N))
     C = np.radians([[f.dec, f.ra]])
     row = dict(f)
     for k, T in trees.items():

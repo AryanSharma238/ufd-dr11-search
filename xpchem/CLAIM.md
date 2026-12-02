@@ -7,3 +7,5 @@ with Gaia PM + XP metallicities; Gaia PM satellite searches with mock injection 
 Not claimed as "first". Test = identical search with vs without the metallicity cut, on the same
 sky and the same injected dwarfs; report recovery and false alarms vs latitude, E(B-V),
 distance, luminosity. New overdensities are candidates only.
+
+Injection now includes dust: member [M/H] gets bias +0.5 E(B-V) and extra scatter 0.3+0.6 E(B-V) (SFD map). Assumed, not fitted.
