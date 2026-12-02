@@ -10,3 +10,5 @@ tile 3412 ERROR No objects to concatenate
 tile 3538 ERROR No objects to concatenate
 tile 10463 ERROR window shape cannot be larger than input array shape
 tile 9616 ERROR window shape cannot be larger than input array shape
+tile 9744: 289157 stars, 571 windows, max z 21.75, 756s
+tile 9872: 299531 stars, 580 windows, max z 20.64, 623s
