@@ -29,3 +29,6 @@ tile 4327: 78937 stars, 546 windows, max z 5.98, 390s
 tile 4199: 75641 stars, 575 windows, max z 5.33, 400s
 tile 4070 ERROR <urlopen error [Errno 111] Connection refused>
 tile 3942 ERROR <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate (_ssl.c:1011)>
+tile 4198: 92173 stars, 575 windows, max z 4.91, 392s
+tile 12081: 115940 stars, 568 windows, max z 5.08, 455s
+tile 12120: 115145 stars, 599 windows, max z 6.50, 429s
