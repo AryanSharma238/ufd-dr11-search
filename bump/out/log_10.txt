@@ -19,3 +19,6 @@ tile 7905: 114842 stars, 591 windows, max z 15.87, 311s
 tile 8034: 108828 stars, 598 windows, max z 35.79, 303s
 tile 8932: 218949 stars, 575 windows, max z 15.56, 313s
 tile 8676: 188223 stars, 494 windows, max z 9.57, 269s
+tile 11697: 151849 stars, 603 windows, max z 7.31, 375s
+tile 11764: 160231 stars, 600 windows, max z 11.03, 381s
+tile 11827: 162217 stars, 596 windows, max z 8.95, 301s
