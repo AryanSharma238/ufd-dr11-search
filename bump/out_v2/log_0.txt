@@ -42,3 +42,5 @@ tile 12091: 334241 stars, 572 windows, max z 13.55, 474s
 tile 9999: 271911 stars, 584 windows, max z 7.21, 489s
 tile 10127: 294982 stars, 581 windows, max z 5.47, 380s
 tile 10000: 294074 stars, 573 windows, max z 20.49, 574s
+tile 10128: 334204 stars, 565 windows, max z 14.53, 627s
+tile 10255: 319392 stars, 539 windows, max z 13.45, 392s
