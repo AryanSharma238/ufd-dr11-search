@@ -24,3 +24,5 @@ tile 4074: 66610 stars, 575 windows, max z 5.63, 524s
 tile 3946: 72140 stars, 576 windows, max z 10.25, 503s
 tile 4330: 68007 stars, 575 windows, max z 5.31, 485s
 tile 4202: 72751 stars, 575 windows, max z 8.46, 482s
+tile 4073: 77631 stars, 575 windows, max z 4.26, 482s
+tile 4329: 79673 stars, 575 windows, max z 3.58, 484s
