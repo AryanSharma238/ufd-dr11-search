@@ -65,3 +65,7 @@ tile 10250: 265847 stars, 567 windows, max z 16.77, 229s
 tile 10375: 286272 stars, 584 windows, max z 28.23, 229s
 tile 10376: 319923 stars, 578 windows, max z 37.05, 230s
 tile 12258: 164121 stars, 578 windows, max z 15.25, 271s
+tile 4499: 61441 stars, 550 windows, max z 18.86, 240s
+tile 4500: 63732 stars, 575 windows, max z 24.81, 303s
+tile 4626: 58304 stars, 572 windows, max z 8.22, 246s
+tile 4627: 62273 stars, 572 windows, max z 9.78, 300s
