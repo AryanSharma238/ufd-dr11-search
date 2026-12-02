@@ -73,3 +73,7 @@ tile 7463 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1
 tile 6956: 174903 stars, 580 windows, max z 4.28, 323s
 tile 7084: 196301 stars, 584 windows, max z 4.50, 245s
 tile 6700: 174642 stars, 594 windows, max z 6.48, 357s
+tile 6828: 206036 stars, 567 windows, max z 5.73, 424s
+tile 6955: 220610 stars, 572 windows, max z 5.28, 261s
+tile 5041: 120594 stars, 572 windows, max z 7.47, 267s
+tile 5168: 125113 stars, 572 windows, max z 6.32, 237s
