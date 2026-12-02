@@ -1,4 +1,3 @@
-from dustmaps.config import config; config["data_dir"]="/tmp/dm"
 """A/B injection test: plant fake dwarfs (metal-poor giants, co-moving, Plummer profile) into the
 real XP giant catalogue and test detection at the fake's position WITH vs WITHOUT the metallicity cut.
 Same detection rule as search.py: any radius in (0.1,0.2,0.4,0.8) deg with n>=4 and Poisson z>=4
@@ -15,8 +14,8 @@ from astropy.coordinates import SkyCoord; import astropy.units as u
 lon = rng.uniform(0, 360, nfake*3); sl = rng.uniform(-1, 1, nfake*3); lat = np.degrees(np.arcsin(sl))
 c = SkyCoord(l=lon*u.deg, b=lat*u.deg, frame="galactic").icrs
 F = pd.DataFrame(dict(ra=c.ra.deg, dec=c.dec.deg, l=lon, b=lat)).iloc[:nfake]
-from dustmaps.sfd import SFDQuery
-F["ebv"] = SFDQuery()(SkyCoord(ra=F.ra.values*u.deg, dec=F.dec.values*u.deg))
+import sfdmap
+F["ebv"] = sfdmap.SFDMap("/tmp/sfd", scaling=0.86).ebv(F.ra.values, F.dec.values)
 F["N"] = rng.choice([4, 6, 8, 12, 16, 24, 32], len(F)); F["rh"] = rng.choice([0.05, 0.1, 0.2, 0.4], len(F))
 def tree_of(d): return BallTree(np.radians(np.c_[d.dec.values, d.ra.values]), metric="haversine")
 base = {"chem": df[df[mh] < -2.0], "nochem": df}
