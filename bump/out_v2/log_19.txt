@@ -26,3 +26,7 @@ tile 8159: 71514 stars, 605 windows, max z 3.49, 680s
 tile 8288: 83101 stars, 576 windows, max z 3.55, 741s
 tile 3172: 1055 stars, 2 windows, max z 0.60, 14s
 tile 3043 ERROR No objects to concatenate
+tile 9318: 189041 stars, 488 windows, max z 21.26, 535s
+tile 9446: 140926 stars, 357 windows, max z 13.69, 358s
+tile 2921 ERROR window shape cannot be larger than input array shape
+tile 3177: 64068 stars, 598 windows, max z 13.38, 590s
