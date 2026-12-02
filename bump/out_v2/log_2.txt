@@ -42,3 +42,5 @@ tile 6381: 71210 stars, 594 windows, max z 4.89, 369s
 tile 6253: 75074 stars, 594 windows, max z 6.71, 370s
 tile 6509: 76951 stars, 594 windows, max z 4.25, 364s
 tile 12083: 181371 stars, 573 windows, max z 10.72, 422s
+tile 12041: 197346 stars, 568 windows, max z 5.52, 452s
+tile 11945: 289874 stars, 574 windows, max z 10.64, 428s
