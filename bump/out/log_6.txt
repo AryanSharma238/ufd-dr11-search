@@ -9,3 +9,7 @@ tile 9825: 87264 stars, 580 windows, max z 10.07, 381s
 tile 9569: 91324 stars, 582 windows, max z 8.66, 382s
 tile 9697: 90851 stars, 572 windows, max z 27.06, 451s
 tile 9826: 88363 stars, 574 windows, max z 24.26, 394s
+tile 9570: 96382 stars, 568 windows, max z 24.80, 418s
+tile 10696: 128803 stars, 636 windows, max z 31.99, 401s
+tile 10581: 131879 stars, 635 windows, max z 14.31, 435s
+tile 10462 ERROR window shape cannot be larger than input array shape
