@@ -74,3 +74,6 @@ tile 11511: 191105 stars, 626 windows, max z 6.64, 388s
 tile 11430: 184452 stars, 632 windows, max z 4.44, 385s
 tile 11660: 182340 stars, 638 windows, max z 15.56, 304s
 tile 2982 ERROR No objects to concatenate
+tile 6444: 199802 stars, 594 windows, max z 6.41, 353s
+tile 6572: 162841 stars, 567 windows, max z 5.45, 294s
+tile 6188: 142634 stars, 594 windows, max z 5.81, 411s
