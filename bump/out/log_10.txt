@@ -61,3 +61,6 @@ tile 3223 ERROR window shape cannot be larger than input array shape
 tile 3350: 62839 stars, 575 windows, max z 14.66, 298s
 tile 12221: 146484 stars, 648 windows, max z 10.26, 374s
 tile 12196: 153182 stars, 697 windows, max z 7.36, 396s
+tile 5021: 186398 stars, 572 windows, max z 9.62, 439s
+tile 5277: 199898 stars, 572 windows, max z 16.07, 299s
+tile 5149: 194018 stars, 584 windows, max z 8.65, 304s
