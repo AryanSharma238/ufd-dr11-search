@@ -11,3 +11,5 @@ tile 3150 ERROR window shape cannot be larger than input array shape
 tile 3277 ERROR window shape cannot be larger than input array shape
 tile 3278 ERROR window shape cannot be larger than input array shape
 tile 8414: 65344 stars, 576 windows, max z 3.45, 588s
+tile 8158: 69660 stars, 575 windows, max z 2.95, 655s
+tile 11300: 92180 stars, 653 windows, max z 3.94, 590s
