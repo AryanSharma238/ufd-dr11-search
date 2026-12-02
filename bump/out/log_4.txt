@@ -24,3 +24,5 @@ tile 9570: 96382 stars, 568 windows, max z 24.80, 628s
 tile 10696: 128803 stars, 636 windows, max z 31.99, 609s
 tile 10581: 131879 stars, 635 windows, max z 14.31, 653s
 tile 10462 ERROR window shape cannot be larger than input array shape
+tile 3047 ERROR window shape cannot be larger than input array shape
+tile 3303: 98309 stars, 575 windows, max z 27.98, 600s
