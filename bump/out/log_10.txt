@@ -28,3 +28,5 @@ tile 10640: 306946 stars, 622 windows, max z 10.30, 416s
 tile 10523: 333970 stars, 616 windows, max z 9.36, 395s
 tile 7595: 218863 stars, 572 windows, max z 12.16, 452s
 tile 7339: 238165 stars, 572 windows, max z 6.31, 522s
+tile 7466: 245599 stars, 572 windows, max z 7.20, 449s
+tile 7594: 264280 stars, 558 windows, max z 6.36, 403s
