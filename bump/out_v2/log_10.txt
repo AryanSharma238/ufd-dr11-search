@@ -34,3 +34,6 @@ tile 5353: 82750 stars, 572 windows, max z 5.94, 583s
 tile 12082: 153662 stars, 567 windows, max z 5.33, 667s
 tile 8304: 86709 stars, 587 windows, max z 4.11, 717s
 tile 8431: 92416 stars, 564 windows, max z 5.27, 594s
+tile 8303: 87965 stars, 559 windows, max z 4.02, 589s
+tile 8559: 85954 stars, 552 windows, max z 4.16, 523s
+tile 11832: 345250 stars, 582 windows, max z 20.94, 639s
