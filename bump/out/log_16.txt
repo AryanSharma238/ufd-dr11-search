@@ -37,3 +37,5 @@ tile 2927: 52741 stars, 594 windows, max z 15.71, 540s
 tile 2931: 44756 stars, 590 windows, max z 8.86, 518s
 tile 3058: 49488 stars, 579 windows, max z 6.54, 513s
 tile 10482: 224202 stars, 624 windows, max z 15.80, 701s
+tile 10601: 270718 stars, 635 windows, max z 7.28, 691s
+tile 10600: 300459 stars, 603 windows, max z 5.46, 601s
