@@ -1,7 +1,15 @@
 job 15: 86 tiles
-tile 3783: 49989 stars, 580 windows, max z 12.10, 547s
 tile 3410 ERROR No objects to concatenate
-tile 5981: 18650 stars, 456 windows, max z 7.90, 153s
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job.py:27: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
 tile 5725 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job.py:27: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
 tile 5853 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
 tile 9442 ERROR window shape cannot be larger than input array shape
+tile 9316 ERROR window shape cannot be larger than input array shape
+tile 2923 ERROR window shape cannot be larger than input array shape
