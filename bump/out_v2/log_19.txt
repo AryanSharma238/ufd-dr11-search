@@ -21,3 +21,5 @@ tile 3413 ERROR No objects to concatenate
 tile 8543: 68104 stars, 576 windows, max z 3.16, 599s
 tile 8287: 74533 stars, 581 windows, max z 3.26, 598s
 tile 8415: 75534 stars, 552 windows, max z 3.42, 594s
+tile 8544: 80043 stars, 576 windows, max z 3.67, 598s
+tile 8159: 71514 stars, 605 windows, max z 3.49, 680s
