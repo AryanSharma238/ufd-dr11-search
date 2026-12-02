@@ -40,3 +40,6 @@ tile 9202: 113100 stars, 572 windows, max z 10.79, 297s
 tile 9331: 111026 stars, 595 windows, max z 8.25, 291s
 tile 9459: 118369 stars, 581 windows, max z 9.04, 284s
 tile 9458: 128895 stars, 584 windows, max z 6.06, 297s
+tile 10481: 214973 stars, 608 windows, max z 8.36, 401s
+tile 10480: 228433 stars, 593 windows, max z 9.31, 307s
+tile 10599: 243911 stars, 552 windows, max z 8.50, 349s
