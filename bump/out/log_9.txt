@@ -27,3 +27,7 @@ tile 9189: 271855 stars, 572 windows, max z 14.94, 514s
 tile 12154: 113121 stars, 587 windows, max z 9.74, 371s
 tile 6763: 144322 stars, 572 windows, max z 10.43, 528s
 tile 6634: 150740 stars, 594 windows, max z 7.02, 479s
+tile 7019: 155336 stars, 572 windows, max z 7.90, 370s
+tile 6890: 163622 stars, 572 windows, max z 5.53, 368s
+tile 6762: 152966 stars, 506 windows, max z 11.51, 345s
+tile 6633: 74914 stars, 306 windows, max z 11.06, 170s
