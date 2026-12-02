@@ -1,34 +1,34 @@
                 Name  dist_kpc  z_chem  z_nochem
-23          Draco II      21.6     1.4       0.4
 1493        Draco II      21.6     1.4       0.3
-52           Segue 1      22.9     0.0       1.9
+23          Draco II      21.6     1.4       0.4
 59        Tucana III      22.9     0.0       1.6
 1521         Segue 1      22.9     0.0       1.9
 1528      Tucana III      22.9     0.0       1.6
-1519     Sagittarius      26.3     0.1      20.2
+52           Segue 1      22.9     0.0       1.9
 50       Sagittarius      26.3     0.1      20.2
-33          Hydrus I      27.5     3.8       1.5
+1519     Sagittarius      26.3     0.1      20.2
 1503        Hydrus I      27.5     3.8       1.5
-1484      Carina III      27.8     1.6       0.9
+33          Hydrus I      27.5     3.8       1.5
 13        Carina III      27.8     1.6       0.9
-57     Triangulum II      28.4     0.0       0.6
+1484      Carina III      27.8     1.6       0.9
 1526   Triangulum II      28.4     0.0       0.6
-1486        Cetus II      29.9     0.0       0.0
+57     Triangulum II      28.4     0.0       0.6
 16          Cetus II      29.9     0.0       0.0
+1486        Cetus II      29.9     0.0       0.0
 48      Reticulum II      31.6     1.0       2.3
 1517    Reticulum II      31.6     1.0       2.3
-1532   Ursa Major II      34.7     0.0       1.8
 63     Ursa Major II      34.7     0.0       1.8
-53           Segue 2      36.5     0.0       0.2
+1532   Ursa Major II      34.7     0.0       1.8
 1522         Segue 2      36.5     0.0       0.2
+53           Segue 2      36.5     0.0       0.2
 1483       Carina II      37.4     2.3      -0.1
 12         Carina II      37.4     2.3      -0.1
 68         Willman 1      38.0     0.0       1.9
 1537       Willman 1      38.0     0.0       1.9
 1476       Bootes II      41.7     0.0       0.3
 5          Bootes II      41.7     0.0       0.3
-19    Coma Berenices      42.3     0.0       0.6
 1489  Coma Berenices      42.3     0.0       0.6
+19    Coma Berenices      42.3     0.0       0.6
 1515       Pictor II      44.9     0.6      -0.3
 46         Pictor II      44.9     0.6      -0.3
 1477      Bootes III      46.6     0.3       0.0
@@ -39,61 +39,61 @@
 1510             LMC      49.6     0.0      37.0
 1530        Tucana V      55.0     2.5       1.5
 61          Tucana V      55.0     2.5       1.5
-28           Grus II      55.2     1.3       1.7
 1498         Grus II      55.2     1.3       2.1
-1527       Tucana II      56.2     0.0       1.1
+28           Grus II      55.2     1.3       1.7
 58         Tucana II      56.2     0.0       1.1
+1527       Tucana II      56.2     0.0       1.1
 56               SMC      62.8     3.0      37.0
 1525             SMC      62.8     3.0      37.0
-4           Bootes I      66.4     4.1       5.2
 1475        Bootes I      66.4     4.1       5.2
-1495     Eridanus IV      69.8     0.0       1.6
+4           Bootes I      66.4     4.1       5.2
 25       Eridanus IV      69.8     0.0       1.6
+1495     Eridanus IV      69.8     0.0       1.6
 64        Ursa Minor      70.1     8.5       9.7
 1533      Ursa Minor      70.1     8.5       9.7
-1491         DELVE 2      71.1     0.0       0.0
 21           DELVE 2      71.1     0.0       0.0
-66          Virgo II      72.4     0.0       0.0
+1491         DELVE 2      71.1     0.0       0.0
 1535        Virgo II      72.4     0.0       0.0
-1501   Horologium II      78.0     0.0       0.3
+66          Virgo II      72.4     0.0       0.0
 31     Horologium II      78.0     0.0       0.3
-30      Horologium I      79.4     0.0       0.9
+1501   Horologium II      78.0     0.0       0.3
 1500    Horologium I      79.4     0.0       0.9
+30      Horologium I      79.4     0.0       0.9
 1492           Draco      81.5     4.7      11.4
 22             Draco      81.5     4.7      11.4
-39       Leo Minor I      81.7     0.0       0.0
 1509     Leo Minor I      81.7     0.0       0.0
-1513      Phoenix II      83.2     0.3       0.0
+39       Leo Minor I      81.7     0.0       0.0
 43        Phoenix II      83.2     0.3       0.0
-51          Sculptor      83.9     9.4      30.1
+1513      Phoenix II      83.2     0.3       0.0
 1520        Sculptor      83.9     9.4      30.1
-1474    Aquarius III      85.5     0.0       3.1
+51          Sculptor      83.9     9.4      30.1
 2       Aquarius III      85.5     0.0       3.1
-54           Sextans      85.9     2.5       4.2
+1474    Aquarius III      85.5     0.0       3.1
 1523         Sextans      85.9     2.5       4.2
-1512      Pegasus IV      89.9     0.0      -0.4
+54           Sextans      85.9     2.5       4.2
 42        Pegasus IV      89.9     0.0      -0.4
-65           Virgo I      91.2     0.0       2.5
+1512      Pegasus IV      89.9     0.0      -0.4
 1534         Virgo I      91.2     0.0       2.5
-1518   Reticulum III      91.6     1.1       0.8
+65           Virgo I      91.2     0.0       2.5
 49     Reticulum III      91.6     1.1       0.8
+1518   Reticulum III      91.6     1.1       0.8
 62      Ursa Major I      97.3     0.0       2.0
 1531    Ursa Major I      97.3     0.0       2.0
 1479        Bootes V     101.9     0.0       0.0
 8           Bootes V     101.9     0.0       0.0
 14         Carina IV     104.7     0.0      -0.6
-11            Carina     105.6     0.0       8.7
 1482          Carina     105.6     0.0       8.7
+11            Carina     105.6     0.0       8.7
 1        Aquarius II     107.6     0.0       0.0
 1473     Aquarius II     107.6     0.0       0.0
 3        Aquarius IV     107.6     0.7       0.0
 38            Leo VI     111.2     0.0       0.0
 1508          Leo VI     111.2     0.0       0.0
-45          Pictor I     114.8     0.0       1.0
-44       Phoenix III     114.8     0.0       0.6
 1514        Pictor I     114.8     0.0       1.0
-20         Crater II     116.6     1.5       0.8
+44       Phoenix III     114.8     0.0       0.6
+45          Pictor I     114.8     0.0       1.0
 1490       Crater II     116.6     1.5       0.8
+20         Crater II     116.6     1.5       0.8
 1485     Centaurus I     117.7     0.2       1.8
 15       Centaurus I     117.7     0.2       1.8
            det_chem       det_nochem      
