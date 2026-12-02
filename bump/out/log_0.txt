@@ -57,3 +57,4 @@ tile 3632 ERROR No objects to concatenate
 tile 7865: 31217 stars, 520 windows, max z 6.99, 356s
 tile 5694: 45033 stars, 567 windows, max z 6.54, 378s
 tile 5565: 46319 stars, 572 windows, max z 17.28, 293s
+tile 5693: 47869 stars, 572 windows, max z 7.79, 272s
