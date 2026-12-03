@@ -1,0 +1,2 @@
+part,kind,name,ra,dec,truth,count_0,isochrone_0,bump_0,count_1,isochrone_1,bump_1,count_2,isochrone_2,bump_2
+calib,control,ctrl0,175.8098513293707,-38.75502098038319,0,0.0,1.2437306044918013,0.0,0.7548329383589585,1.9074716999276122,0.0,0.0,0.0,0.0
