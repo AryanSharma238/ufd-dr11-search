@@ -1,46 +1,5 @@
-job 14: 88 tiles
-tile 3780: 43151 stars, 576 windows, max z 9.97, 495s
-/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job.py:28: RuntimeWarning: Mean of empty slice
-  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
-  ret = ret.dtype.type(ret / rcount)
-tile 4433 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
-tile 6237: 65014 stars, 567 windows, max z 7.22, 563s
-tile 9698 ERROR window shape cannot be larger than input array shape
-tile 9827 ERROR window shape cannot be larger than input array shape
-tile 9571: 92259 stars, 580 windows, max z 9.19, 578s
-tile 9699: 104580 stars, 574 windows, max z 10.23, 679s
-tile 9828 ERROR window shape cannot be larger than input array shape
-tile 9572 ERROR window shape cannot be larger than input array shape
-tile 11302: 121342 stars, 596 windows, max z 3.05, 587s
-tile 11211: 110777 stars, 621 windows, max z 8.65, 583s
-tile 11116: 112370 stars, 618 windows, max z 10.18, 572s
-tile 11212: 142769 stars, 607 windows, max z 7.76, 634s
-tile 11117 ERROR window shape cannot be larger than input array shape
-tile 5481: 82266 stars, 594 windows, max z 5.68, 668s
-tile 5737: 98854 stars, 594 windows, max z 4.69, 613s
-tile 5608: 94852 stars, 586 windows, max z 8.02, 624s
-tile 5993: 116654 stars, 572 windows, max z 5.92, 603s
-tile 5480: 107870 stars, 572 windows, max z 5.90, 609s
-tile 5864: 104274 stars, 550 windows, max z 5.82, 573s
-tile 5736: 75823 stars, 380 windows, max z 4.16, 389s
-tile 3049 ERROR window shape cannot be larger than input array shape
-tile 3305: 59524 stars, 614 windows, max z 12.74, 527s
-tile 11307: 201731 stars, 380 windows, max z 20.70, 429s
-tile 6511: 60297 stars, 594 windows, max z 3.20, 567s
-tile 8308: 72208 stars, 571 windows, max z 7.36, 689s
-tile 8179: 70155 stars, 575 windows, max z 3.03, 682s
-tile 8564: 78878 stars, 576 windows, max z 4.41, 599s
-tile 8435: 76822 stars, 576 windows, max z 4.33, 580s
-tile 8307: 77743 stars, 576 windows, max z 6.17, 593s
-tile 8178: 77946 stars, 575 windows, max z 3.66, 582s
-tile 8563: 85429 stars, 576 windows, max z 3.34, 586s
-tile 8434: 86480 stars, 576 windows, max z 6.28, 585s
-tile 9080: 73143 stars, 593 windows, max z 3.27, 616s
-tile 9208: 74177 stars, 572 windows, max z 5.11, 653s
-tile 9337: 80033 stars, 571 windows, max z 8.47, 592s
-tile 9336: 83455 stars, 594 windows, max z 9.12, 583s
-tile 9464: 90994 stars, 577 windows, max z 8.26, 588s
-tile 10489: 121424 stars, 718 windows, max z 15.90, 652s
-tile 10607: 33495 stars, 396 windows, max z 3.80, 257s
-tile 10721: 135729 stars, 508 windows, max z 21.20, 414s
+job 14: 95 tiles
+tile 4292: 36346 stars, 575 windows, max z 10.81, 265s
+tile 3407 ERROR window shape cannot be larger than input array shape
+tile 7792: 85659 stars, 598 windows, max z 3.51, 442s
+tile 7663: 89614 stars, 565 windows, max z 3.17, 412s
