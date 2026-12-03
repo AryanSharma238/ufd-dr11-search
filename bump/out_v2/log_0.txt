@@ -8,3 +8,5 @@ tile 3612: 101070 stars, 576 windows, max z 7.63, 608s
 tile 3740: 101923 stars, 576 windows, max z 10.51, 463s
 tile 10748: 582864 stars, 724 windows, max z 19.67, 822s
 tile 10635: 601394 stars, 696 windows, max z 24.14, 637s
+tile 10747: 671062 stars, 602 windows, max z 32.05, 695s
+tile 10634: 428879 stars, 384 windows, max z 33.40, 379s
