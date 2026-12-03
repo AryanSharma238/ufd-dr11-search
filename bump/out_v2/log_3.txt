@@ -1,83 +1,8 @@
 job 3: 103 tiles
-tile 4160: 42267 stars, 575 windows, max z 5.36, 249s
 tile 4288 ERROR window shape cannot be larger than input array shape
-tile 4415: 43408 stars, 575 windows, max z 7.89, 221s
 tile 3905 ERROR window shape cannot be larger than input array shape
 tile 3906 ERROR window shape cannot be larger than input array shape
 tile 4032 ERROR window shape cannot be larger than input array shape
 tile 4033 ERROR window shape cannot be larger than input array shape
-tile 4161: 42783 stars, 575 windows, max z 5.59, 229s
 tile 4162 ERROR window shape cannot be larger than input array shape
-tile 4289: 39881 stars, 575 windows, max z 13.01, 219s
-tile 3904: 46303 stars, 576 windows, max z 6.24, 311s
-tile 4556: 39545 stars, 598 windows, max z 8.64, 318s
-tile 5209: 30096 stars, 594 windows, max z 3.16, 236s
-tile 7519: 70008 stars, 572 windows, max z 4.89, 235s
-tile 11550: 112234 stars, 619 windows, max z 5.05, 245s
-tile 11471: 98577 stars, 641 windows, max z 5.40, 288s
-tile 11388: 98095 stars, 617 windows, max z 8.74, 303s
-tile 4583: 79927 stars, 572 windows, max z 4.52, 321s
-tile 4455: 55397 stars, 598 windows, max z 5.82, 300s
-tile 4839: 97018 stars, 552 windows, max z 5.86, 240s
-tile 4711: 92870 stars, 598 windows, max z 4.52, 251s
-tile 4582: 83613 stars, 529 windows, max z 4.20, 241s
-tile 4454: 67631 stars, 440 windows, max z 6.28, 182s
-tile 4838: 64069 stars, 378 windows, max z 5.14, 150s
-tile 12185: 96297 stars, 574 windows, max z 10.01, 273s
-tile 12212: 105581 stars, 580 windows, max z 5.28, 317s
-tile 7148: 108468 stars, 572 windows, max z 3.61, 406s
-tile 7404: 121317 stars, 572 windows, max z 2.53, 267s
-tile 7276: 122819 stars, 572 windows, max z 6.69, 308s
-tile 7147: 124206 stars, 572 windows, max z 6.95, 295s
-tile 7532: 139985 stars, 572 windows, max z 4.57, 267s
-tile 7403: 140246 stars, 572 windows, max z 5.85, 257s
-tile 5613: 62681 stars, 567 windows, max z 3.40, 296s
-tile 5998: 61395 stars, 594 windows, max z 9.33, 257s
-tile 5485: 61314 stars, 572 windows, max z 3.84, 239s
-tile 5869: 63665 stars, 594 windows, max z 8.82, 251s
-tile 5741: 68044 stars, 594 windows, max z 4.66, 259s
-tile 5997: 73653 stars, 546 windows, max z 7.58, 244s
-tile 11994: 199305 stars, 579 windows, max z 4.72, 281s
-tile 11944 ERROR <urlopen error [Errno 111] Connection refused>
-tile 11889 ERROR <urlopen error [Errno 111] Connection refused>
-tile 9973: 170205 stars, 573 windows, max z 10.19, 451s
-tile 9972: 165970 stars, 559 windows, max z 14.58, 264s
-tile 10229: 188013 stars, 552 windows, max z 6.06, 245s
-tile 9595: 81141 stars, 566 windows, max z 9.61, 326s
-tile 9594: 80986 stars, 588 windows, max z 8.19, 264s
-tile 9722 ERROR window shape cannot be larger than input array shape
-tile 9851: 76183 stars, 453 windows, max z 9.64, 207s
-tile 9721: 98860 stars, 572 windows, max z 8.05, 259s
-tile 9850: 88995 stars, 513 windows, max z 12.46, 224s
-tile 9987: 71828 stars, 583 windows, max z 10.19, 317s
-tile 9986: 116820 stars, 570 windows, max z 6.66, 268s
-tile 10116: 142106 stars, 558 windows, max z 11.23, 335s
-tile 10115: 107844 stars, 519 windows, max z 6.26, 246s
-tile 10243: 103328 stars, 451 windows, max z 8.34, 207s
-tile 10242: 81506 stars, 590 windows, max z 4.03, 150s
-tile 10369: 110792 stars, 664 windows, max z 19.70, 175s
-tile 10368: 67713 stars, 191 windows, max z 9.87, 78s
-tile 9993: 159450 stars, 570 windows, max z 16.58, 275s
-tile 9994: 169501 stars, 551 windows, max z 10.49, 353s
-tile 10122: 189791 stars, 582 windows, max z 5.75, 283s
-tile 10123: 193784 stars, 572 windows, max z 33.71, 359s
-tile 10249: 202248 stars, 575 windows, max z 13.87, 252s
-tile 10250: 217727 stars, 564 windows, max z 10.10, 233s
-tile 10375: 236505 stars, 587 windows, max z 13.47, 233s
-tile 10376: 264206 stars, 580 windows, max z 37.05, 238s
-tile 12258: 139968 stars, 576 windows, max z 13.58, 280s
-tile 4499: 55387 stars, 586 windows, max z 7.23, 249s
-tile 4500: 57093 stars, 590 windows, max z 5.01, 300s
-tile 4626: 53601 stars, 572 windows, max z 6.90, 243s
-tile 4627: 56835 stars, 569 windows, max z 8.65, 318s
-tile 4756: 58453 stars, 598 windows, max z 5.28, 247s
-tile 8854: 273288 stars, 575 windows, max z 8.11, 291s
-tile 11907: 273080 stars, 638 windows, max z 18.76, 323s
-tile 12134: 148804 stars, 705 windows, max z 10.28, 255s
-tile 12097: 176362 stars, 711 windows, max z 4.67, 304s
-tile 12056: 200684 stars, 683 windows, max z 7.42, 303s
-tile 4511: 212052 stars, 575 windows, max z 5.92, 284s
-tile 4767: 216025 stars, 572 windows, max z 13.06, 239s
-tile 4639: 225582 stars, 598 windows, max z 7.15, 439s
-tile 4512: 206848 stars, 550 windows, max z 12.52, 434s
-tile 4895: 151076 stars, 460 windows, max z 7.64, 214s
+tile 11944: 234865 stars, 568 windows, max z 7.44, 595s
