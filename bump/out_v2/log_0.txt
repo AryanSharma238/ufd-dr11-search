@@ -32,3 +32,34 @@ tile 10965: 271582 stars, 637 windows, max z 14.43, 519s
 tile 10860: 315045 stars, 634 windows, max z 7.27, 409s
 tile 9641: 292031 stars, 567 windows, max z 35.12, 696s
 tile 9768: 253353 stars, 583 windows, max z 9.15, 601s
+tile 9640: 413609 stars, 565 windows, max z 10.62, 616s
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job.py:28: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 5420 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+tile 5292 ERROR No objects to concatenate
+tile 5419 ERROR window shape cannot be larger than input array shape
+tile 5036 ERROR No objects to concatenate
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job.py:28: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 5163 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job.py:28: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 3762 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job.py:28: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 3889 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+tile 3506 ERROR No objects to concatenate
+tile 3633 ERROR No objects to concatenate
+tile 3761 ERROR No objects to concatenate
+tile 3888 ERROR No objects to concatenate
+tile 3505 ERROR No objects to concatenate
+tile 3632 ERROR No objects to concatenate
+tile 7865: 28317 stars, 520 windows, max z 3.89, 462s
