@@ -1,76 +1,14 @@
 job 16: 96 tiles
-tile 3783: 45324 stars, 584 windows, max z 12.67, 286s
 /home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job.py:28: RuntimeWarning: Mean of empty slice
   rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
   ret = ret.dtype.type(ret / rcount)
 tile 4433 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
-tile 6237: 65014 stars, 567 windows, max z 7.22, 295s
 tile 9698 ERROR window shape cannot be larger than input array shape
 tile 9827 ERROR window shape cannot be larger than input array shape
-tile 9571: 92259 stars, 580 windows, max z 9.19, 285s
-tile 9699: 104580 stars, 574 windows, max z 10.23, 378s
 tile 9828 ERROR window shape cannot be larger than input array shape
 tile 9572 ERROR window shape cannot be larger than input array shape
-tile 11302: 121342 stars, 596 windows, max z 3.05, 298s
-tile 11211: 110777 stars, 621 windows, max z 8.65, 289s
-tile 11116: 112370 stars, 618 windows, max z 10.18, 280s
-tile 11212: 142769 stars, 607 windows, max z 7.76, 328s
 tile 11117 ERROR window shape cannot be larger than input array shape
-tile 5481: 82266 stars, 594 windows, max z 5.68, 372s
-tile 5737: 98854 stars, 594 windows, max z 4.69, 296s
-tile 5608: 94852 stars, 586 windows, max z 8.02, 325s
-tile 5993: 116654 stars, 572 windows, max z 5.92, 299s
-tile 5480: 107870 stars, 572 windows, max z 5.90, 302s
-tile 5864: 104274 stars, 550 windows, max z 5.82, 279s
-tile 5736: 75823 stars, 380 windows, max z 4.16, 187s
 tile 3049 ERROR window shape cannot be larger than input array shape
-tile 3305: 59524 stars, 614 windows, max z 12.74, 270s
-tile 11307: 201731 stars, 380 windows, max z 20.70, 217s
-tile 6639: 59957 stars, 572 windows, max z 2.95, 407s
-tile 7024: 64508 stars, 594 windows, max z 4.46, 294s
-tile 6895: 63611 stars, 572 windows, max z 3.86, 287s
-tile 6767: 65440 stars, 572 windows, max z 3.90, 306s
-tile 7023: 69263 stars, 572 windows, max z 2.97, 289s
-tile 9076: 66256 stars, 535 windows, max z 20.09, 376s
-tile 9075: 97636 stars, 590 windows, max z 5.54, 334s
-tile 9203: 78966 stars, 567 windows, max z 4.81, 386s
-tile 9332: 28415 stars, 322 windows, max z 4.81, 95s
-tile 9202: 113100 stars, 572 windows, max z 10.79, 297s
-tile 9331: 111026 stars, 595 windows, max z 8.25, 291s
-tile 9459: 118369 stars, 581 windows, max z 9.04, 284s
-tile 9458: 128895 stars, 584 windows, max z 6.06, 297s
-tile 10481: 214973 stars, 608 windows, max z 8.36, 401s
-tile 10480: 228433 stars, 593 windows, max z 9.31, 307s
-tile 10599: 243911 stars, 552 windows, max z 8.50, 349s
-tile 9983: 104947 stars, 579 windows, max z 4.63, 416s
-tile 10112: 119530 stars, 566 windows, max z 8.83, 416s
-tile 10111: 121063 stars, 569 windows, max z 4.79, 314s
-tile 10239: 139986 stars, 620 windows, max z 13.54, 296s
-tile 10366: 121231 stars, 714 windows, max z 5.03, 244s
-tile 10365: 149332 stars, 708 windows, max z 13.25, 282s
-tile 9992: 149733 stars, 574 windows, max z 6.10, 416s
-tile 10120: 154681 stars, 587 windows, max z 5.17, 319s
-tile 10121: 172180 stars, 588 windows, max z 4.77, 391s
-tile 10248: 177889 stars, 571 windows, max z 15.13, 289s
 tile 10373 ERROR window shape cannot be larger than input array shape
-tile 10374: 194177 stars, 579 windows, max z 24.84, 269s
-tile 9486: 168994 stars, 580 windows, max z 5.07, 322s
-tile 12007: 365471 stars, 593 windows, max z 11.15, 316s
-tile 11904: 494995 stars, 564 windows, max z 13.58, 345s
-tile 3477: 56020 stars, 586 windows, max z 15.46, 358s
-tile 3604: 55636 stars, 600 windows, max z 7.30, 296s
 tile 3605 ERROR window shape cannot be larger than input array shape
-tile 3733: 58683 stars, 576 windows, max z 5.48, 282s
-tile 3860: 53608 stars, 562 windows, max z 5.69, 263s
-tile 4504: 79061 stars, 598 windows, max z 3.98, 311s
-tile 4505: 84958 stars, 585 windows, max z 6.77, 365s
-tile 4632: 82406 stars, 575 windows, max z 7.25, 412s
-tile 4761: 86024 stars, 572 windows, max z 6.54, 291s
-tile 4888: 87298 stars, 572 windows, max z 6.45, 274s
-tile 5659: 137516 stars, 551 windows, max z 10.93, 309s
-tile 5532: 124796 stars, 580 windows, max z 9.36, 401s
-tile 5915: 152262 stars, 594 windows, max z 8.08, 306s
-tile 5788: 152548 stars, 594 windows, max z 7.51, 289s
-tile 5660: 175343 stars, 546 windows, max z 7.28, 333s
-tile 5916: 176458 stars, 594 windows, max z 10.02, 303s
