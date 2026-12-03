@@ -29,3 +29,5 @@ tile 9998: 235520 stars, 570 windows, max z 13.13, 718s
 tile 10125: 222895 stars, 554 windows, max z 11.57, 619s
 tile 10126: 265039 stars, 587 windows, max z 10.12, 757s
 tile 10253: 256606 stars, 572 windows, max z 18.18, 617s
+tile 10254: 315490 stars, 558 windows, max z 19.18, 593s
+tile 10379: 318104 stars, 550 windows, max z 17.47, 573s
