@@ -9,54 +9,11 @@ tile 3149 ERROR window shape cannot be larger than input array shape
 tile 3150 ERROR window shape cannot be larger than input array shape
 tile 3277 ERROR window shape cannot be larger than input array shape
 tile 3278 ERROR window shape cannot be larger than input array shape
-tile 5339: 20577 stars, 169 windows, max z 3.17, 143s
 /home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job.py:28: RuntimeWarning: Mean of empty slice
   rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
   ret = ret.dtype.type(ret / rcount)
 tile 5083 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
-tile 11470: 78754 stars, 665 windows, max z 16.17, 552s
-tile 11387: 86910 stars, 658 windows, max z 13.29, 538s
-tile 4069: 78789 stars, 432 windows, max z 3.24, 413s
-tile 3941: 58093 stars, 342 windows, max z 5.30, 329s
-tile 11626: 110330 stars, 595 windows, max z 7.20, 459s
-tile 11552: 128718 stars, 609 windows, max z 10.62, 461s
-tile 5483: 79793 stars, 594 windows, max z 6.92, 608s
-tile 5739: 85392 stars, 567 windows, max z 4.62, 455s
-tile 5610: 68290 stars, 460 windows, max z 3.99, 402s
-tile 5995: 84899 stars, 594 windows, max z 4.26, 469s
-tile 5482: 75585 stars, 486 windows, max z 8.26, 413s
-tile 5866: 75837 stars, 594 windows, max z 4.38, 467s
-tile 5738: 60587 stars, 420 windows, max z 10.66, 311s
-tile 5609: 77637 stars, 528 windows, max z 5.88, 408s
-tile 5994: 87868 stars, 572 windows, max z 5.24, 469s
-tile 5865: 105722 stars, 572 windows, max z 4.08, 467s
-tile 12235: 140600 stars, 574 windows, max z 4.14, 531s
-tile 12186: 122823 stars, 575 windows, max z 5.90, 570s
-tile 9072: 123820 stars, 575 windows, max z 6.20, 549s
-tile 2930: 42215 stars, 590 windows, max z 6.51, 514s
-tile 9975: 95395 stars, 400 windows, max z 4.83, 439s
-tile 9974: 148417 stars, 565 windows, max z 8.78, 504s
-tile 10103: 170179 stars, 554 windows, max z 8.09, 562s
-tile 10231: 191755 stars, 574 windows, max z 11.28, 468s
-tile 10102: 169609 stars, 576 windows, max z 4.22, 483s
-tile 10230: 190505 stars, 545 windows, max z 5.08, 438s
-tile 10357: 230322 stars, 589 windows, max z 12.34, 459s
-tile 10356: 105733 stars, 418 windows, max z 4.24, 270s
-tile 9982: 112290 stars, 551 windows, max z 8.03, 582s
-tile 9981: 102730 stars, 591 windows, max z 3.63, 507s
-tile 10110: 103417 stars, 550 windows, max z 4.69, 555s
-tile 10109: 76669 stars, 380 windows, max z 3.83, 362s
-tile 10238: 87654 stars, 630 windows, max z 5.56, 425s
-tile 10237: 59940 stars, 292 windows, max z 8.40, 227s
-tile 10364: 101541 stars, 646 windows, max z 7.53, 310s
-tile 10363: 76353 stars, 474 windows, max z 13.03, 282s
-tile 7431: 52622 stars, 509 windows, max z 3.96, 418s
-tile 12130: 279068 stars, 573 windows, max z 14.46, 525s
-tile 12092: 330798 stars, 568 windows, max z 14.51, 619s
-tile 3474: 47791 stars, 578 windows, max z 6.52, 523s
-tile 3730: 49267 stars, 576 windows, max z 5.91, 445s
-tile 3857: 48470 stars, 576 windows, max z 7.65, 430s
-tile 11848: 485477 stars, 601 windows, max z 11.39, 531s
 tile 2966 ERROR window shape cannot be larger than input array shape
 tile 2967 ERROR window shape cannot be larger than input array shape
+tile 12167: 141893 stars, 683 windows, max z 7.22, 489s
