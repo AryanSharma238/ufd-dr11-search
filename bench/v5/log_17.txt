@@ -1,3 +1,18 @@
 ctrl 17
 ctrl 37
 ctrl 57
+ctrl 77
+ctrl 97
+ctrl 117
+ctrl 137
+ctrl 157
+ctrl 177
+ctrl 197
+ctrl 217
+ctrl 237
+ctrl 257
+ctrl 277
+ctrl 297
+17 B 281
+37 B 573
+57 B 618
