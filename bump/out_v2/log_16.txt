@@ -36,3 +36,5 @@ tile 7596: 165585 stars, 598 windows, max z 6.17, 502s
 tile 7212: 175584 stars, 572 windows, max z 4.51, 553s
 tile 7340: 182164 stars, 572 windows, max z 3.31, 630s
 tile 7467: 186886 stars, 572 windows, max z 5.08, 474s
+tile 7211: 206722 stars, 572 windows, max z 5.63, 480s
+tile 5554: 94218 stars, 572 windows, max z 12.22, 619s
