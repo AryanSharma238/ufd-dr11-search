@@ -3,3 +3,4 @@ tile 3407 ERROR window shape cannot be larger than input array shape
 tile 12095 ERROR window shape cannot be larger than input array shape
 tile 3096 ERROR window shape cannot be larger than input array shape
 tile 4124: 120229 stars, 575 windows, max z 5.78, 623s
+tile 11062: 544227 stars, 707 windows, max z 23.23, 553s
