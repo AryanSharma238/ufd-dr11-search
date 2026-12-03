@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/home/runner/work/ufd-dr11-search/ufd-dr11-search/bench/bench4.py", line 32, in <module>
+    from ugali.isochrone import factory
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/ugali/isochrone/__init__.py", line 5, in <module>
+    from ugali.isochrone.model import get_iso_dir
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/ugali/isochrone/model.py", line 48, in <module>
+    from ugali.utils.stats import norm_cdf
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/ugali/utils/stats.py", line 16, in <module>
+    from ugali.utils import mlab
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/ugali/utils/mlab.py", line 5, in <module>
+    import six
+ModuleNotFoundError: No module named 'six'
