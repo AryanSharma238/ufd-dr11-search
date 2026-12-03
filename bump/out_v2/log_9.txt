@@ -43,3 +43,4 @@ tile 2979 ERROR Shape of passed values is (0, 1), indices imply (0, 4)
 tile 7975: 230718 stars, 378 windows, max z 26.94, 467s
 tile 8103: 85047 stars, 54 windows, max z 13.61, 58s
 tile 7719: 29483 stars, 6 windows, max z 4.86, 168s
+tile 7847: 481666 stars, 550 windows, max z 22.52, 831s
