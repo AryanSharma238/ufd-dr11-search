@@ -1,0 +1,7 @@
+ctrl 14
+ctrl 34
+ctrl 54
+ctrl 74
+ctrl 94
+ctrl 114
+ctrl 134
