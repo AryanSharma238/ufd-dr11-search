@@ -20,3 +20,5 @@ tile 12167: 141893 stars, 683 windows, max z 7.22, 489s
 tile 4765: 156165 stars, 572 windows, max z 7.80, 476s
 tile 4637: 171578 stars, 598 windows, max z 5.56, 484s
 tile 4510: 181759 stars, 578 windows, max z 5.98, 594s
+tile 4893: 143795 stars, 598 windows, max z 14.51, 467s
+tile 4766: 179254 stars, 572 windows, max z 10.22, 440s
