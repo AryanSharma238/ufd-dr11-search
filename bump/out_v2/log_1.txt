@@ -64,3 +64,5 @@ tile 3873 ERROR Shape of passed values is (0, 1), indices imply (0, 4)
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
   ret = ret.dtype.type(ret / rcount)
 tile 3746 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+tile 10752: 287624 stars, 633 windows, max z 5.46, 501s
+tile 10639: 312617 stars, 631 windows, max z 12.47, 592s
