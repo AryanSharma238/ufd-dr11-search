@@ -1,90 +1,12 @@
 job 15: 98 tiles
-tile 3780: 43151 stars, 576 windows, max z 9.97, 230s
 tile 3152 ERROR No objects to concatenate
 tile 3023 ERROR No objects to concatenate
 tile 3151 ERROR No objects to concatenate
-tile 7005: 54876 stars, 594 windows, max z 3.56, 231s
-tile 6749: 54303 stars, 440 windows, max z 4.07, 196s
-tile 6877: 9411 stars, 513 windows, max z 5.10, 32s
-tile 10337: 83073 stars, 662 windows, max z 3.65, 249s
-tile 10210: 81697 stars, 601 windows, max z 3.64, 222s
 tile 9954 ERROR window shape cannot be larger than input array shape
 tile 10083 ERROR window shape cannot be larger than input array shape
-tile 10338: 83516 stars, 599 windows, max z 8.28, 239s
-tile 10211: 68564 stars, 563 windows, max z 8.20, 194s
 tile 9955 ERROR window shape cannot be larger than input array shape
 tile 10084 ERROR window shape cannot be larger than input array shape
-tile 11625: 112453 stars, 617 windows, max z 5.02, 234s
-tile 11551: 106048 stars, 621 windows, max z 7.12, 235s
-tile 11472: 120002 stars, 602 windows, max z 12.63, 304s
-tile 11389: 117435 stars, 623 windows, max z 8.90, 378s
-tile 6249: 112495 stars, 420 windows, max z 3.90, 362s
-tile 3562: 62072 stars, 574 windows, max z 4.24, 452s
-tile 3434: 66821 stars, 576 windows, max z 8.97, 267s
-tile 3818: 62882 stars, 552 windows, max z 14.11, 250s
-tile 3690: 65170 stars, 576 windows, max z 11.21, 230s
-tile 3561: 69505 stars, 600 windows, max z 11.39, 232s
-tile 3817: 74121 stars, 577 windows, max z 11.63, 230s
-tile 11394: 280638 stars, 467 windows, max z 19.17, 354s
-tile 7280: 72697 stars, 572 windows, max z 3.94, 428s
-tile 7151: 74194 stars, 582 windows, max z 3.82, 559s
-tile 7536: 78189 stars, 572 windows, max z 3.32, 249s
-tile 7407: 79914 stars, 572 windows, max z 7.21, 241s
-tile 7279: 79909 stars, 572 windows, max z 4.04, 279s
-tile 7535: 85546 stars, 575 windows, max z 3.74, 235s
-tile 9588: 102587 stars, 462 windows, max z 5.77, 456s
 tile 9587 ERROR window shape cannot be larger than input array shape
-tile 9715: 139189 stars, 563 windows, max z 13.14, 442s
-tile 9844: 149049 stars, 580 windows, max z 13.54, 260s
-tile 9714 ERROR <urlopen error [Errno 111] Connection refused>
-tile 9843: 108775 stars, 350 windows, max z 7.72, 177s
-tile 11997: 342140 stars, 617 windows, max z 12.85, 325s
-tile 10488: 161980 stars, 659 windows, max z 6.11, 468s
-tile 10487: 175961 stars, 716 windows, max z 13.31, 461s
-tile 10606: 98965 stars, 782 windows, max z 9.30, 364s
-tile 10605: 179881 stars, 700 windows, max z 22.18, 463s
-tile 10720: 79987 stars, 724 windows, max z 17.47, 110s
-tile 10719: 170331 stars, 424 windows, max z 30.44, 162s
+tile 9714: 139936 stars, 504 windows, max z 12.35, 212s
 tile 10495 ERROR window shape cannot be larger than input array shape
-tile 10496: 217872 stars, 580 windows, max z 12.10, 452s
 tile 10613 ERROR window shape cannot be larger than input array shape
-tile 10614: 279465 stars, 570 windows, max z 7.51, 456s
-tile 10727 ERROR window shape cannot be larger than input array shape
-tile 9613: 162597 stars, 583 windows, max z 4.36, 284s
-tile 9614: 170405 stars, 588 windows, max z 3.59, 494s
-tile 9741: 187396 stars, 564 windows, max z 3.54, 309s
-tile 9869: 193338 stars, 580 windows, max z 5.43, 243s
-tile 9742: 198690 stars, 567 windows, max z 5.10, 405s
-tile 9870: 211730 stars, 580 windows, max z 3.81, 265s
-tile 12131: 252446 stars, 556 windows, max z 21.33, 249s
-tile 12094 ERROR window shape cannot be larger than input array shape
-tile 4372: 57270 stars, 575 windows, max z 7.15, 239s
-tile 11849: 385672 stars, 610 windows, max z 16.87, 299s
-tile 11788: 408430 stars, 586 windows, max z 15.31, 406s
-tile 11723: 438065 stars, 590 windows, max z 14.30, 502s
-tile 11339: 572055 stars, 619 windows, max z 20.85, 295s
-tile 11250: 581029 stars, 633 windows, max z 18.97, 438s
-tile 2973 ERROR window shape cannot be larger than input array shape
-tile 2974 ERROR window shape cannot be larger than input array shape
-tile 10398: 638365 stars, 700 windows, max z 23.58, 488s
-tile 10146: 721140 stars, 532 windows, max z 28.65, 809s
-tile 10273: 762704 stars, 605 windows, max z 27.40, 311s
-tile 10397: 697941 stars, 705 windows, max z 33.83, 254s
-tile 10017: 22434 stars, 12 windows, max z 5.19, 360s
-tile 10145: 356836 stars, 252 windows, max z 37.05, 203s
-tile 3106 ERROR window shape cannot be larger than input array shape
-tile 3362: 13782 stars, 52 windows, max z 6.40, 18s
-/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job.py:28: RuntimeWarning: Mean of empty slice
-  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
-  ret = ret.dtype.type(ret / rcount)
-tile 3235 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
-tile 3107 ERROR No objects to concatenate
-tile 3363 ERROR No objects to concatenate
-tile 3236 ERROR No objects to concatenate
-tile 8487 ERROR Shape of passed values is (0, 1), indices imply (0, 4)
-/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job.py:28: RuntimeWarning: Mean of empty slice
-  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
-  ret = ret.dtype.type(ret / rcount)
-tile 8615 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
