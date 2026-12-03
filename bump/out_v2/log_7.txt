@@ -8,3 +8,7 @@ tile 2919 ERROR window shape cannot be larger than input array shape
 tile 2918 ERROR window shape cannot be larger than input array shape
 tile 5099: 70021 stars, 572 windows, max z 3.34, 313s
 tile 10371 ERROR window shape cannot be larger than input array shape
+tile 9996: 195658 stars, 585 windows, max z 6.80, 480s
+tile 10124: 197902 stars, 589 windows, max z 5.20, 474s
+tile 10251: 236356 stars, 557 windows, max z 4.76, 312s
+tile 10252: 245874 stars, 565 windows, max z 7.94, 294s
