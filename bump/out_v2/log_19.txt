@@ -22,3 +22,5 @@ tile 4328: 85973 stars, 552 windows, max z 3.96, 483s
 tile 4200: 85545 stars, 549 windows, max z 5.30, 363s
 tile 11887: 139375 stars, 581 windows, max z 9.40, 648s
 tile 11942: 134280 stars, 593 windows, max z 7.04, 702s
+tile 7662: 99427 stars, 598 windows, max z 3.19, 526s
+tile 7918: 110876 stars, 575 windows, max z 4.22, 389s
