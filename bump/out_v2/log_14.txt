@@ -10,3 +10,7 @@ tile 8047: 89367 stars, 575 windows, max z 4.27, 281s
 tile 8822: 70148 stars, 593 windows, max z 21.14, 314s
 tile 8950: 68732 stars, 575 windows, max z 4.24, 277s
 tile 10829: 268455 stars, 553 windows, max z 22.01, 342s
+tile 10936: 287563 stars, 660 windows, max z 19.24, 390s
+tile 10935: 309208 stars, 679 windows, max z 15.95, 388s
+tile 10837: 341782 stars, 596 windows, max z 12.04, 430s
+tile 9997: 217404 stars, 572 windows, max z 8.08, 325s
