@@ -32,3 +32,5 @@ tile 4641 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
   ret = ret.dtype.type(ret / rcount)
 tile 4897 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+tile 11345: 198537 stars, 611 windows, max z 7.19, 491s
+tile 11256: 208968 stars, 640 windows, max z 9.83, 560s
