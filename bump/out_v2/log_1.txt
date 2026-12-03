@@ -2,3 +2,5 @@ job 1: 102 tiles
 tile 3914 ERROR window shape cannot be larger than input array shape
 tile 3915 ERROR window shape cannot be larger than input array shape
 tile 4041: 40866 stars, 575 windows, max z 13.19, 426s
+tile 4042: 39148 stars, 552 windows, max z 9.47, 456s
+tile 4170: 39000 stars, 575 windows, max z 8.33, 407s
