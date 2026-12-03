@@ -10,7 +10,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: pip install -q numpy pandas scipy scikit-learn healpy fitsio ugali==1.9.0
+      - run: pip install -q -r requirements.lock ugali==1.9.0 six scikit-learn fitsio healpy
       - id: iso
         uses: actions/cache@v4
         with: {path: /tmp/parsec, key: parsec-bressan2012-8cb69e9d}
