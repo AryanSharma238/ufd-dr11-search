@@ -17,7 +17,7 @@ def window_z(X, win, side, q=0.95, seed=0):
     n1, n0 = len(win), len(side)
     if n1 < 10 or n0 < 100: return 0.0, n1
     if n0 > 4000: side = np.random.default_rng(seed).choice(side, 4000, replace=False); n0 = 4000
-    Xa = np.r_[X[win], X[side]]; y = np.r_[np.ones(n1), np.zeros(n0)]
+    Xa = np.r_[X[win], X[side]]; Xa = Xa[:, np.isfinite(Xa).any(0)]; y = np.r_[np.ones(n1), np.zeros(n0)]   # drop all-empty columns (e.g. no i band)
     p = np.zeros(len(y)); w = np.where(y == 1, n0/n1, 1.0)
     for tr, te in StratifiedKFold(3, shuffle=True, random_state=seed).split(Xa, y):
         clf = HistGradientBoostingClassifier(max_iter=30, max_depth=3, learning_rate=0.1, l2_regularization=1.0)
