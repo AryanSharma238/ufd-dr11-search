@@ -5,3 +5,17 @@ ctrl 74
 ctrl 94
 ctrl 114
 ctrl 134
+ctrl 154
+ctrl 174
+ctrl 194
+ctrl 214
+ctrl 234
+ctrl 254
+ctrl 274
+ctrl 294
+14 C 41
+34 C 94
+54 C 49
+74 C 101
+94 C 305
+114 C 89
