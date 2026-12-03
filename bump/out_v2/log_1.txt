@@ -66,3 +66,5 @@ tile 3873 ERROR Shape of passed values is (0, 1), indices imply (0, 4)
 tile 3746 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
 tile 10752: 287624 stars, 633 windows, max z 5.46, 501s
 tile 10639: 312617 stars, 631 windows, max z 12.47, 592s
+tile 10522: 342462 stars, 628 windows, max z 12.72, 667s
+tile 9385: 297548 stars, 568 windows, max z 37.05, 529s
