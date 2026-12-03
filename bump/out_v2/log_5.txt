@@ -36,3 +36,7 @@ tile 8485 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1
 tile 7593: 16022 stars, 195 windows, max z 5.40, 156s
 tile 5934: 161135 stars, 594 windows, max z 5.98, 348s
 tile 6062: 171967 stars, 594 windows, max z 12.01, 290s
+tile 5678: 168040 stars, 594 windows, max z 3.82, 500s
+tile 5806: 179925 stars, 572 windows, max z 3.80, 311s
+tile 5933: 177985 stars, 546 windows, max z 5.11, 274s
+tile 6061: 134646 stars, 594 windows, max z 11.62, 263s
