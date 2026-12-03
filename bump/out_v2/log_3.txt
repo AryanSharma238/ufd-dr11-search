@@ -24,3 +24,5 @@ tile 8360: 215973 stars, 400 windows, max z 7.37, 375s
 tile 7085: 162225 stars, 594 windows, max z 14.12, 489s
 tile 6701: 161885 stars, 594 windows, max z 9.52, 493s
 tile 6829: 173962 stars, 546 windows, max z 4.55, 445s
+tile 5555: 81715 stars, 572 windows, max z 8.48, 489s
+tile 3512: 76344 stars, 595 windows, max z 9.33, 491s
