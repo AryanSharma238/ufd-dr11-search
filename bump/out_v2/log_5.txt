@@ -24,3 +24,7 @@ tile 3743: 148534 stars, 576 windows, max z 9.57, 284s
 tile 3615: 153169 stars, 576 windows, max z 9.34, 434s
 tile 3488: 156954 stars, 575 windows, max z 11.40, 502s
 tile 3871: 172087 stars, 576 windows, max z 5.14, 312s
+tile 3744: 169346 stars, 537 windows, max z 10.62, 275s
+tile 11854: 176806 stars, 662 windows, max z 4.21, 301s
+tile 11793: 182171 stars, 665 windows, max z 6.94, 358s
+tile 11728: 197838 stars, 664 windows, max z 13.70, 397s
