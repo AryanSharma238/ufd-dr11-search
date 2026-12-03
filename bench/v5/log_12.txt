@@ -1,0 +1,9 @@
+ctrl 12
+ctrl 32
+ctrl 52
+ctrl 72
+ctrl 92
+ctrl 112
+ctrl 132
+ctrl 152
+ctrl 172
