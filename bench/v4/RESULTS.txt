@@ -1,0 +1,9 @@
+calibration patches 253, fakes 400
+canonical          n=125: count 65% (56%-73%) | isochrone 86% (79%-92%) | bump 73% (64%-80%)
+   bump-only 2 vs isochrone-only 19 (p=0.000221); bump-only 15 vs count-only 5 (p=0.0414)
+mixed old+young    n=100: count 68% (58%-77%) | isochrone 86% (78%-92%) | bump 91% (84%-96%)
+   bump-only 8 vs isochrone-only 3 (p=0.227); bump-only 23 vs count-only 0 (p=2.38e-07)
+young metal-rich   n=100: count 42% (32%-52%) | isochrone 51% (41%-61%) | bump 75% (65%-83%)
+   bump-only 24 vs isochrone-only 0 (p=1.19e-07); bump-only 35 vs count-only 2 (p=1.02e-08)
+distance spread    n=75: count 59% (47%-70%) | isochrone 87% (77%-93%) | bump 73% (62%-83%)
+   bump-only 1 vs isochrone-only 11 (p=0.00635); bump-only 12 vs count-only 1 (p=0.00342)
