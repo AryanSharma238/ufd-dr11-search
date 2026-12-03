@@ -20,3 +20,5 @@ tile 5338: 49237 stars, 594 windows, max z 3.55, 529s
 tile 5082: 6694 stars, 48 windows, max z 2.53, 79s
 tile 5211: 36607 stars, 420 windows, max z 4.08, 385s
 tile 9696: 71363 stars, 581 windows, max z 3.77, 607s
+tile 9825: 74947 stars, 580 windows, max z 3.21, 570s
+tile 9569: 77604 stars, 578 windows, max z 4.04, 572s
