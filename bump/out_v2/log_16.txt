@@ -32,3 +32,5 @@ tile 7974: 506877 stars, 399 windows, max z 24.63, 382s
 tile 8102 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
 tile 7718: 178347 stars, 140 windows, max z 11.61, 114s
 tile 7846 ERROR Shape of passed values is (0, 1), indices imply (0, 4)
+tile 7596: 165585 stars, 598 windows, max z 6.17, 502s
+tile 7212: 175584 stars, 572 windows, max z 4.51, 553s
