@@ -5,3 +5,6 @@ tile 3023 ERROR No objects to concatenate
 tile 3151 ERROR No objects to concatenate
 tile 9954 ERROR window shape cannot be larger than input array shape
 tile 10083 ERROR window shape cannot be larger than input array shape
+tile 9955 ERROR window shape cannot be larger than input array shape
+tile 10084 ERROR window shape cannot be larger than input array shape
+tile 9849 ERROR window shape cannot be larger than input array shape
