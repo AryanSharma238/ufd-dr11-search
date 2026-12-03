@@ -55,3 +55,5 @@ tile 7846 ERROR Shape of passed values is (0, 1), indices imply (0, 4)
 tile 7596: 165585 stars, 598 windows, max z 6.17, 648s
 tile 7212: 175584 stars, 572 windows, max z 4.51, 697s
 tile 7340: 182164 stars, 572 windows, max z 3.31, 780s
+tile 7467: 186886 stars, 572 windows, max z 5.08, 615s
+tile 7211: 206722 stars, 572 windows, max z 5.63, 620s
