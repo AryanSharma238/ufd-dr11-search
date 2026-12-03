@@ -63,3 +63,5 @@ tile 3888 ERROR No objects to concatenate
 tile 3505 ERROR No objects to concatenate
 tile 3632 ERROR No objects to concatenate
 tile 7865: 28317 stars, 520 windows, max z 3.89, 462s
+tile 5694: 41711 stars, 567 windows, max z 6.57, 538s
+tile 5565: 41872 stars, 572 windows, max z 7.59, 408s
