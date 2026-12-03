@@ -16,3 +16,6 @@ tile 9893: 420559 stars, 556 windows, max z 18.74, 498s
 tile 9637: 567973 stars, 520 windows, max z 15.99, 615s
 tile 9764: 393142 stars, 435 windows, max z 19.92, 442s
 tile 8617: 246232 stars, 576 windows, max z 6.01, 523s
+tile 8361: 248221 stars, 575 windows, max z 11.90, 599s
+tile 8488: 283188 stars, 552 windows, max z 11.92, 484s
+tile 8616: 211058 stars, 500 windows, max z 5.02, 317s
