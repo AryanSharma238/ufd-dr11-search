@@ -1,0 +1,32 @@
+name: benchmark-v5
+on: {workflow_dispatch: {}}
+permissions: {contents: write}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy: {fail-fast: false, matrix: {job: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.lock ugali==1.9.0 six scikit-learn==1.9.1 fitsio healpy
+      - id: iso
+        uses: actions/cache@v4
+        with: {path: /tmp/parsec, key: parsec-bressan2012-8cb69e9d}
+      - if: steps.iso.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p /tmp/parsec && cd /tmp/parsec
+          curl -sSL -o iso.tgz https://github.com/DarkEnergySurvey/ugali/releases/download/v1.9.0/ugali-des-bressan2012.tar.gz
+          echo "8cb69e9d497fd82bee5112b40206aeb2ce00796ef8a3e79e31595da91f124325  iso.tgz" | sha256sum -c
+          tar -xzf iso.tgz && rm iso.tgz
+      - name: Run calibration + fakes (saves every 20 min)
+        env: {UGALIDIR: /tmp/parsec, JOB: "${{ matrix.job }}", NJ: "20", SWEEP: "1", SWEEP_DIR: /tmp/sweeps, SWEEP_KEEP: "3", OUT: bench/v5}
+        run: |
+          git config user.name bench-bot; git config user.email actions@users.noreply.github.com
+          B=bench5/${{ github.run_id }}-${{ matrix.job }}; git checkout -q -b $B
+          ( python bench/bench5.py calib ${{ matrix.job }} 20 && python bench/bench5.py grid ${{ matrix.job }} 20 500 ) > /tmp/log.txt 2>&1 &
+          P=$!
+          save() { mkdir -p bench/v5; cp /tmp/log.txt bench/v5/log_${{ matrix.job }}.txt; git add -f bench/v5; git commit -qm partial || true; git push -qf origin $B || true; }
+          while kill -0 $P 2>/dev/null; do sleep 600; save; done
+          save
