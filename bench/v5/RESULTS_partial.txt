@@ -1,0 +1,13 @@
+calibration patches 268, fakes 379
+   v5: bump5-only 0 vs isochrone-only 23 (p=2.38e-07); v5-only 3 vs v4-only 10 (p=0.0923)
+canonical          n=123: count 65% (56%-73%) | isochrone 86% (79%-92%) | bump 73% (64%-81%) | bump5 67% (58%-76%)
+   bump-only 2 vs isochrone-only 18 (p=0.000402); bump-only 15 vs count-only 5 (p=0.0414)
+   v5: bump5-only 2 vs isochrone-only 12 (p=0.0129); v5-only 0 vs v4-only 15 (p=6.1e-05)
+mixed old+young    n=100: count 68% (58%-77%) | isochrone 86% (78%-92%) | bump 91% (84%-96%) | bump5 76% (66%-84%)
+   bump-only 8 vs isochrone-only 3 (p=0.227); bump-only 23 vs count-only 0 (p=2.38e-07)
+   v5: bump5-only 10 vs isochrone-only 2 (p=0.0386); v5-only 0 vs v4-only 11 (p=0.000977)
+young metal-rich   n=74: count 43% (32%-55%) | isochrone 53% (41%-64%) | bump 78% (67%-87%) | bump5 64% (52%-74%)
+   bump-only 19 vs isochrone-only 0 (p=3.81e-06); bump-only 26 vs count-only 0 (p=2.98e-08)
+   v5: bump5-only 2 vs isochrone-only 17 (p=0.000729); v5-only 0 vs v4-only 6 (p=0.0312)
+distance spread    n=82: count 61% (50%-72%) | isochrone 87% (77%-93%) | bump 76% (65%-84%) | bump5 68% (57%-78%)
+   bump-only 2 vs isochrone-only 11 (p=0.0225); bump-only 13 vs count-only 1 (p=0.00183)
