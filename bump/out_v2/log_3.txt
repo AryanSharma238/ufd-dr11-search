@@ -11,3 +11,5 @@ tile 9722 ERROR window shape cannot be larger than input array shape
 tile 4768: 141501 stars, 330 windows, max z 8.00, 303s
 tile 2977 ERROR window shape cannot be larger than input array shape
 tile 2978 ERROR window shape cannot be larger than input array shape
+tile 9765: 207067 stars, 625 windows, max z 13.53, 634s
+tile 9893: 420559 stars, 556 windows, max z 18.74, 498s
