@@ -42,3 +42,4 @@ tile 10861: 256737 stars, 613 windows, max z 4.48, 746s
 tile 11066: 257807 stars, 635 windows, max z 5.76, 602s
 tile 10965: 271582 stars, 637 windows, max z 14.43, 608s
 tile 10860: 315045 stars, 634 windows, max z 7.27, 580s
+tile 9641: 292031 stars, 567 windows, max z 35.12, 785s
