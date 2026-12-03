@@ -27,3 +27,6 @@ tile 4629: 64479 stars, 550 windows, max z 6.07, 380s
 tile 4885: 72060 stars, 572 windows, max z 3.52, 287s
 tile 12009: 259299 stars, 600 windows, max z 7.76, 300s
 tile 11960: 289590 stars, 626 windows, max z 12.75, 441s
+tile 11655: 422860 stars, 634 windows, max z 18.40, 341s
+tile 11582: 466164 stars, 633 windows, max z 21.94, 284s
+tile 11505: 493842 stars, 630 windows, max z 25.77, 474s
