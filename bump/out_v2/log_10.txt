@@ -1,7 +1,5 @@
 job 10: 88 tiles
-tile 3778: 46067 stars, 576 windows, max z 11.56, 506s
 tile 3651 ERROR window shape cannot be larger than input array shape
-tile 3779: 44468 stars, 584 windows, max z 10.87, 506s
 tile 2893 ERROR window shape cannot be larger than input array shape
 tile 2894 ERROR Shape of passed values is (0, 1), indices imply (0, 4)
 tile 3021 ERROR window shape cannot be larger than input array shape
@@ -10,33 +8,9 @@ tile 3149 ERROR window shape cannot be larger than input array shape
 tile 3150 ERROR window shape cannot be larger than input array shape
 tile 3277 ERROR window shape cannot be larger than input array shape
 tile 3278 ERROR window shape cannot be larger than input array shape
-tile 8414: 65344 stars, 576 windows, max z 3.45, 588s
-tile 8158: 69660 stars, 575 windows, max z 2.95, 655s
-tile 11300: 92180 stars, 653 windows, max z 3.94, 590s
-tile 11209: 88225 stars, 655 windows, max z 3.90, 639s
-tile 11114: 88287 stars, 651 windows, max z 3.25, 682s
-tile 3557: 76431 stars, 595 windows, max z 5.05, 672s
-tile 3429: 76486 stars, 579 windows, max z 3.58, 657s
-tile 3813: 82013 stars, 585 windows, max z 3.83, 572s
-tile 3685: 85909 stars, 542 windows, max z 4.08, 564s
-tile 3556: 52412 stars, 360 windows, max z 4.65, 364s
-tile 11303: 136700 stars, 611 windows, max z 12.48, 596s
-tile 11213: 167435 stars, 599 windows, max z 5.17, 701s
-tile 11118: 159497 stars, 587 windows, max z 4.98, 702s
-tile 4971: 72890 stars, 572 windows, max z 5.23, 709s
-tile 5227: 80146 stars, 572 windows, max z 3.86, 594s
-tile 5098: 79309 stars, 581 windows, max z 2.57, 636s
-tile 4970: 83291 stars, 572 windows, max z 3.65, 615s
-tile 5354: 84797 stars, 565 windows, max z 11.06, 595s
-tile 5226: 82939 stars, 572 windows, max z 3.39, 584s
-tile 5097: 89706 stars, 525 windows, max z 3.60, 550s
-tile 5353: 82750 stars, 572 windows, max z 5.94, 583s
-tile 12082: 153662 stars, 567 windows, max z 5.33, 667s
-tile 8304: 86709 stars, 587 windows, max z 4.11, 717s
-tile 8431: 92416 stars, 564 windows, max z 5.27, 594s
-tile 8303: 87965 stars, 559 windows, max z 4.02, 589s
-tile 8559: 85954 stars, 552 windows, max z 4.16, 523s
-tile 11832: 345250 stars, 582 windows, max z 20.94, 639s
-tile 11997: 342140 stars, 617 windows, max z 12.85, 625s
-tile 10488: 161980 stars, 659 windows, max z 6.11, 687s
-tile 10487: 175961 stars, 716 windows, max z 13.31, 725s
+tile 10495 ERROR window shape cannot be larger than input array shape
+tile 10613 ERROR window shape cannot be larger than input array shape
+tile 10727 ERROR window shape cannot be larger than input array shape
+tile 3348 ERROR window shape cannot be larger than input array shape
+tile 3092 ERROR window shape cannot be larger than input array shape
+tile 3221 ERROR window shape cannot be larger than input array shape
