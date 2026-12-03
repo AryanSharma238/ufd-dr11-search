@@ -1,0 +1,10 @@
+ctrl 6
+ctrl 26
+ctrl 46
+ctrl 66
+ctrl 86
+ctrl 106
+ctrl 126
+ctrl 146
+ctrl 166
+ctrl 186
