@@ -11,3 +11,7 @@ tile 9849 ERROR window shape cannot be larger than input array shape
 tile 9108: 241037 stars, 598 windows, max z 6.99, 793s
 tile 9235: 225700 stars, 572 windows, max z 13.77, 757s
 tile 9363: 196038 stars, 546 windows, max z 8.34, 599s
+tile 9364: 241018 stars, 567 windows, max z 6.70, 599s
+tile 2968 ERROR window shape cannot be larger than input array shape
+tile 2969 ERROR window shape cannot be larger than input array shape
+tile 3484: 87686 stars, 547 windows, max z 5.13, 686s
