@@ -85,3 +85,7 @@ tile 5051: 46580 stars, 572 windows, max z 9.40, 357s
 tile 5177: 49389 stars, 572 windows, max z 7.37, 297s
 tile 5178: 48059 stars, 572 windows, max z 7.34, 349s
 tile 5306: 47431 stars, 594 windows, max z 8.08, 288s
+tile 5307: 44401 stars, 572 windows, max z 6.70, 265s
+tile 5433: 47051 stars, 572 windows, max z 19.47, 274s
+tile 5567: 39274 stars, 572 windows, max z 4.25, 292s
+tile 5823: 38971 stars, 594 windows, max z 6.95, 265s
