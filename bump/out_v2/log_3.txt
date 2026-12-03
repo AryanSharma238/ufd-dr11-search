@@ -6,3 +6,8 @@ tile 4032 ERROR window shape cannot be larger than input array shape
 tile 4033 ERROR window shape cannot be larger than input array shape
 tile 4162 ERROR window shape cannot be larger than input array shape
 tile 11944: 234865 stars, 568 windows, max z 7.44, 595s
+tile 11889: 209196 stars, 598 windows, max z 18.00, 532s
+tile 9722 ERROR window shape cannot be larger than input array shape
+tile 4768: 141501 stars, 330 windows, max z 8.00, 303s
+tile 2977 ERROR window shape cannot be larger than input array shape
+tile 2978 ERROR window shape cannot be larger than input array shape
