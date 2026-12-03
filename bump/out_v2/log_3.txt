@@ -28,3 +28,4 @@ tile 5555: 81715 stars, 572 windows, max z 8.48, 489s
 tile 3512: 76344 stars, 595 windows, max z 9.33, 491s
 tile 3513: 73700 stars, 577 windows, max z 13.60, 535s
 tile 4029: 51555 stars, 576 windows, max z 14.36, 473s
+tile 4030: 46937 stars, 600 windows, max z 7.41, 532s
