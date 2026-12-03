@@ -33,14 +33,14 @@ def _z95(p, y):
     pw, pr = p[y == 1], p[y == 0]; k = int((pw > np.quantile(pr, 0.95)).sum()); mu = 0.05 * len(pw)
     return float(norm.isf(np.clip(poisson.sf(k - 1, mu), 1e-300, 1))) if k > mu else 0.0
 
-def window_z6(X, g, eg, win, side):
+def window_z6(X, g, eg, win, side, margin=0.3):
     """v6 depth-matched: keep only stars brighter than the shallower of the window/ring 10-sigma depths minus 0.3 mag,
     so a depth difference between window and ring cannot masquerade as a population difference."""
     def depth(ix):
         e = eg[ix]; m = g[ix]; ok = (e > 0.08) & (e < 0.12)
         return np.median(m[ok]) if ok.sum() >= 5 else np.nan
     dw, dr = depth(win), depth(side)
-    lim = np.nanmin([dw, dr]) - 0.3 if np.isfinite([dw, dr]).any() else 99
+    lim = np.nanmin([dw, dr]) - margin if np.isfinite([dw, dr]).any() else 99
     win = win[g[win] < lim]; side = side[g[side] < lim]
     n1, n0 = len(win), len(side)
     if n1 < 10 or n0 < 100: return 0.0
