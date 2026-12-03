@@ -60,3 +60,6 @@ tile 9762 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1
 tile 10279: 224669 stars, 569 windows, max z 4.23, 480s
 tile 10023: 234120 stars, 582 windows, max z 5.99, 579s
 tile 10403: 256325 stars, 604 windows, max z 9.83, 460s
+tile 10151: 261690 stars, 567 windows, max z 11.53, 526s
+tile 10278: 286122 stars, 599 windows, max z 11.65, 488s
+tile 10150: 309673 stars, 570 windows, max z 6.60, 473s
