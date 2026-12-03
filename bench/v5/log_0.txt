@@ -1,0 +1,8 @@
+ctrl 0
+ctrl 20
+ctrl 40
+ctrl 60
+ctrl 80
+ctrl 100
+ctrl 120
+ctrl 140
