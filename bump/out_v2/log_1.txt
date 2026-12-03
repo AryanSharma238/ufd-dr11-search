@@ -27,3 +27,5 @@ tile 3043 ERROR No objects to concatenate
 tile 3048 ERROR window shape cannot be larger than input array shape
 tile 12213: 150234 stars, 573 windows, max z 5.35, 521s
 tile 2931: 40692 stars, 593 windows, max z 9.38, 416s
+tile 10482: 182493 stars, 625 windows, max z 15.99, 570s
+tile 10601: 215657 stars, 639 windows, max z 6.04, 559s
