@@ -73,3 +73,6 @@ tile 7082: 75032 stars, 264 windows, max z 8.91, 149s
   ret = ret.dtype.type(ret / rcount)
 tile 6826 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
 tile 5679: 141809 stars, 594 windows, max z 8.88, 624s
+tile 5807: 146421 stars, 594 windows, max z 3.59, 485s
+tile 5551: 154029 stars, 574 windows, max z 5.39, 470s
+tile 6064: 121393 stars, 594 windows, max z 20.58, 480s
