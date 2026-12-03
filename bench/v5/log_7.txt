@@ -1,0 +1,3 @@
+ctrl 7
+ctrl 27
+ctrl 47
