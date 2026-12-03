@@ -41,3 +41,5 @@ tile 11828: 152971 stars, 575 windows, max z 4.54, 606s
 tile 5612: 69356 stars, 594 windows, max z 4.99, 689s
 tile 5484: 69174 stars, 594 windows, max z 4.94, 694s
 tile 5868: 74434 stars, 594 windows, max z 6.96, 589s
+tile 5740: 74949 stars, 594 windows, max z 3.58, 579s
+tile 5611: 77137 stars, 594 windows, max z 4.63, 596s
