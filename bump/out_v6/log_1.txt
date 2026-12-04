@@ -13,3 +13,5 @@ tile 3530: 41723 stars, 572 windows, max z 3.22, 411s
 tile 3659: 37726 stars, 586 windows, max z 3.63, 324s
 tile 5209: 30096 stars, 594 windows, max z 4.08, 481s
 tile 7519: 70008 stars, 572 windows, max z 3.84, 487s
+tile 11550: 112234 stars, 619 windows, max z 4.08, 556s
+tile 11471: 98577 stars, 641 windows, max z 4.40, 574s
