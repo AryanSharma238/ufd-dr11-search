@@ -5,3 +5,5 @@ tile 3217 ERROR window shape cannot be larger than input array shape
 tile 11960: 289590 stars, 626 windows, max z 12.60, 743s
 tile 11655: 422860 stars, 634 windows, max z 10.11, 637s
 tile 11582: 466164 stars, 633 windows, max z 18.91, 602s
+tile 11505: 493842 stars, 630 windows, max z 20.67, 725s
+tile 11424: 540099 stars, 635 windows, max z 17.37, 807s
