@@ -1,0 +1,7 @@
+positives ['Aquarius IV', 'Reticulum III']
+Aquarius IV
+Reticulum III
+ctrl 0
+ctrl 20
+ctrl 40
+ctrl 60
