@@ -6,3 +6,13 @@ tile 3266 ERROR window shape cannot be larger than input array shape
 tile 3021: 19882 stars, 348 windows, max z 2.93, 119s
 tile 3022 ERROR No objects to concatenate
 tile 3149: 47884 stars, 569 windows, max z 2.84, 210s
+tile 3150: 33624 stars, 357 windows, max z 2.74, 133s
+tile 3277: 47742 stars, 575 windows, max z 3.55, 213s
+tile 3278: 24868 stars, 330 windows, max z 2.93, 108s
+tile 5339: 20577 stars, 169 windows, max z 4.34, 123s
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job6.py:28: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 5083 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+tile 11470: 78754 stars, 665 windows, max z 13.73, 458s
