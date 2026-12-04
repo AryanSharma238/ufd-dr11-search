@@ -1,0 +1,8 @@
+job 15: 98 tiles
+tile 3152 ERROR No objects to concatenate
+tile 3023 ERROR No objects to concatenate
+tile 3151 ERROR No objects to concatenate
+tile 9954 ERROR window shape cannot be larger than input array shape
+tile 9955 ERROR window shape cannot be larger than input array shape
+tile 9587 ERROR window shape cannot be larger than input array shape
+tile 9869: 193338 stars, 580 windows, max z 6.02, 411s
