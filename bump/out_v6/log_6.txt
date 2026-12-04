@@ -2,3 +2,5 @@ job 6: 99 tiles
 tile 2882: 55930 stars, 583 windows, max z 2.68, 355s
 tile 2892: 52026 stars, 506 windows, max z 3.41, 312s
 tile 6619: 58161 stars, 572 windows, max z 3.45, 487s
+tile 6748: 59956 stars, 567 windows, max z 3.33, 536s
+tile 6876: 56577 stars, 594 windows, max z 4.02, 486s
