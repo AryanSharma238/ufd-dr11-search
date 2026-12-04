@@ -15,3 +15,6 @@ tile 6236: 60970 stars, 567 windows, max z 3.06, 410s
 tile 6108: 47308 stars, 540 windows, max z 3.57, 401s
 tile 8416: 88382 stars, 578 windows, max z 5.17, 385s
 tile 8545: 89752 stars, 552 windows, max z 3.45, 361s
+tile 8160: 85047 stars, 575 windows, max z 3.20, 382s
+tile 8289: 94214 stars, 581 windows, max z 4.01, 380s
+tile 8417: 106927 stars, 576 windows, max z 6.08, 403s
