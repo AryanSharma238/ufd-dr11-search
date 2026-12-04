@@ -44,3 +44,9 @@ tile 7537: 68379 stars, 572 windows, max z 5.68, 367s
 tile 7408: 70402 stars, 572 windows, max z 3.20, 370s
 tile 12214: 176223 stars, 603 windows, max z 9.62, 465s
 tile 12188: 188798 stars, 583 windows, max z 7.01, 448s
+tile 10828: 282919 stars, 695 windows, max z 14.16, 502s
+tile 10934: 244685 stars, 481 windows, max z 9.83, 398s
+tile 10494 ERROR window shape cannot be larger than input array shape
+tile 10611: 21274 stars, 24 windows, max z 1.98, 52s
+tile 10612 ERROR window shape cannot be larger than input array shape
+tile 10725: 60217 stars, 72 windows, max z 3.63, 69s
