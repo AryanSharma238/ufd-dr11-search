@@ -10,3 +10,5 @@ tile 8418: 132389 stars, 584 windows, max z 4.26, 484s
 tile 8547: 84660 stars, 676 windows, max z 5.00, 407s
 tile 8291: 131941 stars, 575 windows, max z 2.79, 492s
 tile 8419: 64078 stars, 376 windows, max z 6.95, 256s
+tile 8548: 107235 stars, 601 windows, max z 3.52, 340s
+tile 10086: 154831 stars, 570 windows, max z 11.59, 509s
