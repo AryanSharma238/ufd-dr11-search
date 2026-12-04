@@ -1,0 +1,25 @@
+ctrl 19
+ctrl 39
+ctrl 59
+ctrl 79
+ctrl 99
+ctrl 119
+ctrl 139
+ctrl 159
+ctrl 179
+ctrl 199
+ctrl 219
+ctrl 239
+ctrl 259
+ctrl 279
+ctrl 299
+19 D 306
+39 D 331
+59 D 601
+79 D 16
+99 D 97
+119 D 152
+139 D 646
+159 D 192
+179 D 301
+199 D 496
