@@ -50,3 +50,15 @@ tile 5536: 271548 stars, 594 windows, max z 10.78, 471s
 tile 5792: 309273 stars, 594 windows, max z 14.48, 337s
 tile 3616: 122601 stars, 479 windows, max z 9.71, 274s
 tile 3489: 85765 stars, 312 windows, max z 10.00, 154s
+tile 3872: 75718 stars, 675 windows, max z 8.67, 151s
+tile 3745: 27110 stars, 255 windows, max z 3.60, 37s
+tile 3617: 479 stars, 117 windows, max z 0.00, 57s
+tile 3490: 44539 stars, 108 windows, max z 5.66, 134s
+tile 3873 ERROR Shape of passed values is (0, 1), indices imply (0, 4)
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job6.py:28: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 3746 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+tile 10752: 287624 stars, 633 windows, max z 3.78, 348s
+tile 10639: 312617 stars, 631 windows, max z 7.54, 429s
