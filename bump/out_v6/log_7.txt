@@ -7,3 +7,5 @@ tile 9440: 75764 stars, 572 windows, max z 3.11, 441s
 tile 9184: 75941 stars, 572 windows, max z 3.24, 441s
 tile 9313: 80185 stars, 588 windows, max z 3.43, 434s
 tile 9441: 74395 stars, 594 windows, max z 6.39, 443s
+tile 9057: 82815 stars, 585 windows, max z 3.36, 438s
+tile 9185: 82881 stars, 580 windows, max z 3.33, 517s
