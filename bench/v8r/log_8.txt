@@ -1,0 +1,7 @@
+positives ['Phoenix II', 'Sextans II']
+Phoenix II
+Sextans II
+ctrl 8
+ctrl 28
+ctrl 48
+ctrl 68
