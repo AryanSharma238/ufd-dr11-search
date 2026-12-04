@@ -2,3 +2,8 @@ job 0: 93 tiles
 tile 10128: 334204 stars, 565 windows, max z 12.87, 503s
 tile 10255: 319392 stars, 539 windows, max z 9.55, 265s
 tile 10380: 339809 stars, 581 windows, max z 12.84, 242s
+tile 10256: 294697 stars, 475 windows, max z 15.54, 192s
+tile 10381: 227400 stars, 575 windows, max z 17.24, 165s
+tile 8978: 162090 stars, 575 windows, max z 7.97, 266s
+tile 11959: 325103 stars, 567 windows, max z 10.99, 333s
+tile 11906: 359030 stars, 609 windows, max z 9.45, 411s
