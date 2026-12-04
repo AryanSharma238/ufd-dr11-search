@@ -3,3 +3,24 @@ tile 3914 ERROR window shape cannot be larger than input array shape
 tile 3915: 39003 stars, 600 windows, max z 5.23, 294s
 tile 4041: 40866 stars, 575 windows, max z 8.19, 260s
 tile 4042: 39148 stars, 552 windows, max z 4.69, 319s
+tile 4170: 39000 stars, 575 windows, max z 5.78, 255s
+tile 4171: 39606 stars, 571 windows, max z 4.81, 243s
+tile 4297: 40696 stars, 555 windows, max z 4.91, 232s
+tile 4298: 39330 stars, 575 windows, max z 6.07, 241s
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job6.py:28: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 3796 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job6.py:28: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 3669 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job6.py:28: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 3540 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+tile 3413 ERROR No objects to concatenate
+tile 3043 ERROR No objects to concatenate
