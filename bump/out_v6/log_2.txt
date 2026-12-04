@@ -38,3 +38,8 @@ tile 6382: 62226 stars, 594 windows, max z 9.77, 238s
 tile 6254: 63939 stars, 594 windows, max z 5.34, 270s
 tile 6125: 67175 stars, 594 windows, max z 5.27, 258s
 tile 6510: 67853 stars, 594 windows, max z 4.21, 238s
+tile 6381: 71210 stars, 594 windows, max z 4.83, 227s
+tile 6253: 75074 stars, 594 windows, max z 3.80, 227s
+tile 6509: 76951 stars, 594 windows, max z 3.17, 224s
+tile 12083: 181371 stars, 573 windows, max z 8.59, 298s
+tile 12041: 197346 stars, 568 windows, max z 4.51, 327s
