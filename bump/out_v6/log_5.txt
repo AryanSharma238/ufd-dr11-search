@@ -11,3 +11,6 @@ tile 12163: 220985 stars, 580 windows, max z 12.42, 443s
 tile 12129: 279841 stars, 555 windows, max z 11.02, 388s
 tile 12050: 364102 stars, 571 windows, max z 13.53, 743s
 tile 11957: 437833 stars, 587 windows, max z 11.47, 540s
+tile 3475 ERROR window shape cannot be larger than input array shape
+tile 3602: 49199 stars, 576 windows, max z 7.53, 349s
+tile 3603: 52212 stars, 595 windows, max z 5.00, 419s
