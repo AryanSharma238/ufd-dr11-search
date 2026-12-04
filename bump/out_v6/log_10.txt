@@ -6,3 +6,8 @@ tile 11727: 203365 stars, 703 windows, max z 21.77, 375s
 tile 10400: 458571 stars, 638 windows, max z 11.55, 363s
 tile 10148: 514578 stars, 569 windows, max z 12.07, 752s
 tile 10275: 529796 stars, 608 windows, max z 16.91, 363s
+tile 10399: 545478 stars, 660 windows, max z 14.59, 294s
+tile 10019: 232270 stars, 272 windows, max z 16.78, 330s
+tile 10147: 527437 stars, 481 windows, max z 19.51, 349s
+tile 10274: 609230 stars, 609 windows, max z 15.74, 311s
+tile 10018: 77385 stars, 40 windows, max z 24.32, 21s
