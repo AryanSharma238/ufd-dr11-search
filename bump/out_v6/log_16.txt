@@ -23,3 +23,5 @@ tile 10463 ERROR window shape cannot be larger than input array shape
 tile 10698: 138662 stars, 612 windows, max z 13.61, 579s
 tile 10583: 132063 stars, 631 windows, max z 4.78, 646s
 tile 10464: 153783 stars, 602 windows, max z 7.47, 685s
+tile 4457: 87025 stars, 575 windows, max z 3.58, 643s
+tile 4713: 87965 stars, 572 windows, max z 4.19, 534s
