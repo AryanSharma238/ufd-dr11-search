@@ -69,3 +69,7 @@ tile 5149: 168061 stars, 593 windows, max z 5.62, 298s
 tile 5022: 160905 stars, 572 windows, max z 5.33, 446s
 tile 5405: 176888 stars, 594 windows, max z 8.96, 322s
 tile 5278: 174301 stars, 589 windows, max z 7.18, 295s
+tile 5150: 182956 stars, 572 windows, max z 9.41, 359s
+tile 5406 ERROR window shape cannot be larger than input array shape
+tile 11853: 199187 stars, 706 windows, max z 7.16, 302s
+tile 11792: 217649 stars, 706 windows, max z 14.50, 340s
