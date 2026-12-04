@@ -24,3 +24,6 @@ tile 3434: 66821 stars, 576 windows, max z 6.71, 416s
 tile 3818: 62882 stars, 552 windows, max z 10.59, 388s
 tile 3690: 65170 stars, 576 windows, max z 8.41, 387s
 tile 3561: 69505 stars, 600 windows, max z 7.97, 395s
+tile 3817: 74121 stars, 577 windows, max z 9.06, 394s
+tile 11394: 280638 stars, 467 windows, max z 15.99, 478s
+tile 7280: 72697 stars, 572 windows, max z 2.56, 538s
