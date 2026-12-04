@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/runner/work/ufd-dr11-search/ufd-dr11-search/vet/cmd.py", line 6, in <module>
+    ps = [sweep.tile_stars(int(c.tile), noi=n, gmax=24.5, tile_of=tiles.tile_of) for n in (False, True)]
+                               ^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/generic.py", line 6434, in __getattr__
+    return object.__getattribute__(self, name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Series' object has no attribute 'tile'
