@@ -48,3 +48,5 @@ tile 10719: 170331 stars, 424 windows, max z 22.42, 292s
 tile 10495: 190373 stars, 594 windows, max z 4.19, 272s
 tile 10496: 217872 stars, 580 windows, max z 8.84, 532s
 tile 10613: 74211 stars, 520 windows, max z 12.33, 177s
+tile 10614: 279465 stars, 570 windows, max z 5.68, 545s
+tile 10727: 251184 stars, 521 windows, max z 13.64, 400s
