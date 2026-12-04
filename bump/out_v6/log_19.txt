@@ -24,3 +24,6 @@ tile 11887: 139375 stars, 581 windows, max z 7.93, 535s
 tile 11942: 134280 stars, 593 windows, max z 4.42, 570s
 tile 7662: 99427 stars, 598 windows, max z 3.71, 599s
 tile 7918: 110876 stars, 575 windows, max z 3.25, 468s
+tile 7790: 113211 stars, 596 windows, max z 2.81, 544s
+tile 7661: 108044 stars, 598 windows, max z 3.41, 501s
+tile 8046: 129356 stars, 575 windows, max z 3.54, 477s
