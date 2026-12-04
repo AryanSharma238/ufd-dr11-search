@@ -46,3 +46,26 @@ tile 5803 ERROR window shape cannot be larger than input array shape
 tile 5930: 196280 stars, 528 windows, max z 12.32, 229s
 tile 5547: 146387 stars, 391 windows, max z 9.48, 220s
 tile 5674: 191419 stars, 414 windows, max z 6.54, 279s
+tile 5802: 43321 stars, 42 windows, max z 4.91, 35s
+tile 5546: 188612 stars, 272 windows, max z 11.95, 128s
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job6.py:28: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 5673 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+tile 4784: 131032 stars, 552 windows, max z 8.90, 250s
+tile 4911: 84325 stars, 336 windows, max z 5.85, 135s
+tile 4528: 115744 stars, 414 windows, max z 30.10, 222s
+tile 4655 ERROR Shape of passed values is (0, 1), indices imply (0, 4)
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job6.py:28: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 4783 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job6.py:28: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 4527 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+tile 3381 ERROR window shape cannot be larger than input array shape
+tile 3380: 87204 stars, 360 windows, max z 9.82, 152s
