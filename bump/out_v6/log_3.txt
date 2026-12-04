@@ -27,3 +27,8 @@ tile 12185: 96297 stars, 574 windows, max z 8.83, 257s
 tile 12212: 105581 stars, 580 windows, max z 4.60, 296s
 tile 7148: 108468 stars, 572 windows, max z 4.44, 361s
 tile 7404: 121317 stars, 572 windows, max z 3.83, 250s
+tile 7276: 122819 stars, 572 windows, max z 6.39, 284s
+tile 7147: 124206 stars, 572 windows, max z 7.86, 275s
+tile 7532: 139985 stars, 572 windows, max z 4.05, 259s
+tile 7403: 140246 stars, 572 windows, max z 4.31, 231s
+tile 5613: 62681 stars, 567 windows, max z 3.92, 241s
