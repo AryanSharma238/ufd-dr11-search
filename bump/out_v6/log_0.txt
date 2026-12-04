@@ -7,3 +7,7 @@ tile 10381: 227400 stars, 575 windows, max z 17.24, 165s
 tile 8978: 162090 stars, 575 windows, max z 7.97, 266s
 tile 11959: 325103 stars, 567 windows, max z 10.99, 333s
 tile 11906: 359030 stars, 609 windows, max z 9.45, 411s
+tile 2968: 64188 stars, 594 windows, max z 2.78, 154s
+tile 2969: 63803 stars, 594 windows, max z 3.36, 148s
+tile 3484: 87686 stars, 547 windows, max z 3.82, 445s
+tile 3611: 93126 stars, 600 windows, max z 3.97, 301s
