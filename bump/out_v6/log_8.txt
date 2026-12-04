@@ -38,3 +38,7 @@ tile 7920: 84608 stars, 574 windows, max z 3.20, 372s
 tile 12269: 142627 stars, 657 windows, max z 3.40, 464s
 tile 9596: 86473 stars, 588 windows, max z 4.23, 489s
 tile 9724: 89476 stars, 566 windows, max z 4.25, 478s
+tile 9723: 90511 stars, 564 windows, max z 3.39, 393s
+tile 9852: 100249 stars, 580 windows, max z 3.56, 398s
+tile 10835: 239944 stars, 373 windows, max z 13.01, 294s
+tile 10836: 181218 stars, 336 windows, max z 14.39, 307s
