@@ -1,0 +1,7 @@
+positives ['Hydra II', 'Pictor I']
+Hydra II
+Pictor I
+ctrl 3
+ctrl 23
+ctrl 43
+ctrl 63
