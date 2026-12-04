@@ -30,3 +30,4 @@ tile 4456: 74877 stars, 572 windows, max z 3.31, 532s
 tile 4840: 78407 stars, 572 windows, max z 2.94, 525s
 tile 4712: 79590 stars, 572 windows, max z 8.41, 516s
 tile 12155: 117412 stars, 596 windows, max z 3.21, 613s
+tile 12039: 149326 stars, 577 windows, max z 10.17, 659s
