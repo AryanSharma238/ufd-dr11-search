@@ -15,3 +15,5 @@ tile 9572 ERROR window shape cannot be larger than input array shape
 tile 11302: 121342 stars, 596 windows, max z 2.80, 515s
 tile 11211: 110777 stars, 621 windows, max z 6.12, 511s
 tile 11116: 112370 stars, 618 windows, max z 7.71, 505s
+tile 11212: 142769 stars, 607 windows, max z 5.66, 557s
+tile 11117: 127827 stars, 603 windows, max z 10.72, 577s
