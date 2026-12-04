@@ -1,0 +1,3 @@
+job 0: 93 tiles
+tile 5440: 36476 stars, 572 windows, max z 5.53, 534s
+tile 5441: 40412 stars, 572 windows, max z 5.11, 437s
