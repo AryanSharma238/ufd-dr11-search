@@ -28,3 +28,8 @@ tile 2916 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1
 tile 5095: 103268 stars, 572 windows, max z 3.46, 329s
 tile 4967: 96810 stars, 550 windows, max z 3.84, 305s
 tile 5351: 97207 stars, 441 windows, max z 3.70, 186s
+tile 2921: 72240 stars, 581 windows, max z 4.90, 186s
+tile 2920 ERROR window shape cannot be larger than input array shape
+tile 7660: 131192 stars, 598 windows, max z 3.85, 368s
+tile 7916: 139357 stars, 486 windows, max z 3.08, 211s
+tile 7788: 88094 stars, 380 windows, max z 3.22, 206s
