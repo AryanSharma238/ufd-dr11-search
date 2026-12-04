@@ -39,3 +39,5 @@ tile 8558: 112517 stars, 484 windows, max z 3.31, 504s
 tile 8429: 70113 stars, 440 windows, max z 3.67, 336s
 tile 2927: 48386 stars, 592 windows, max z 9.75, 472s
 tile 2931: 40692 stars, 593 windows, max z 6.61, 519s
+tile 3058: 46414 stars, 581 windows, max z 5.06, 455s
+tile 10482: 182493 stars, 625 windows, max z 13.47, 687s
