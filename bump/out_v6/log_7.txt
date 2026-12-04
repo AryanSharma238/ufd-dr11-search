@@ -42,3 +42,7 @@ tile 8432: 84900 stars, 583 windows, max z 3.22, 442s
 tile 8436: 73129 stars, 555 windows, max z 3.10, 433s
 tile 8565: 72609 stars, 576 windows, max z 4.01, 449s
 tile 9980: 112277 stars, 563 windows, max z 3.43, 565s
+tile 9979: 82087 stars, 561 windows, max z 3.89, 394s
+tile 10108: 103000 stars, 589 windows, max z 3.77, 555s
+tile 10236: 27113 stars, 716 windows, max z 4.68, 136s
+tile 10235: 101985 stars, 526 windows, max z 16.71, 387s
