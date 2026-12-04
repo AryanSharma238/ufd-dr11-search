@@ -1,0 +1,5 @@
+job 17: 76 tiles
+tile 3913 ERROR window shape cannot be larger than input array shape
+tile 4040: 43280 stars, 575 windows, max z 8.55, 429s
+tile 4169: 42697 stars, 575 windows, max z 7.53, 348s
+tile 3410 ERROR No objects to concatenate
