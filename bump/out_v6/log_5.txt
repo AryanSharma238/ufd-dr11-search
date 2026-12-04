@@ -24,3 +24,6 @@ tile 10209: 75321 stars, 614 windows, max z 4.32, 364s
 tile 9953: 73058 stars, 576 windows, max z 7.86, 433s
 tile 10082: 70749 stars, 589 windows, max z 3.59, 567s
 tile 11016: 98075 stars, 638 windows, max z 4.79, 375s
+tile 10913: 92024 stars, 639 windows, max z 10.72, 363s
+tile 11017: 111936 stars, 619 windows, max z 4.35, 384s
+tile 10914: 108123 stars, 616 windows, max z 3.45, 514s
