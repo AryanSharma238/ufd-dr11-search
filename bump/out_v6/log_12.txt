@@ -54,3 +54,7 @@ tile 9365: 322871 stars, 567 windows, max z 5.94, 258s
 tile 9492: 269360 stars, 562 windows, max z 7.96, 235s
 tile 12259: 123535 stars, 691 windows, max z 7.21, 288s
 tile 12010: 237856 stars, 633 windows, max z 6.31, 241s
+tile 11961: 254534 stars, 654 windows, max z 10.96, 286s
+tile 11908: 259397 stars, 665 windows, max z 12.49, 317s
+tile 4254: 161633 stars, 575 windows, max z 3.40, 285s
+tile 4126: 160947 stars, 575 windows, max z 3.46, 334s
