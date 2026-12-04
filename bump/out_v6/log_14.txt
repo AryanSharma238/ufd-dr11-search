@@ -45,3 +45,18 @@ tile 8742 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1
   ret = ret.dtype.type(ret / rcount)
 tile 8870 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
 tile 5291: 39126 stars, 276 windows, max z 12.69, 80s
+tile 5418: 157655 stars, 405 windows, max z 16.05, 251s
+tile 5035 ERROR Shape of passed values is (0, 1), indices imply (0, 4)
+tile 4272 ERROR Shape of passed values is (0, 1), indices imply (0, 4)
+tile 4399: 5900 stars, 6 windows, max z 0.95, 4s
+tile 4016 ERROR No objects to concatenate
+tile 4143 ERROR No objects to concatenate
+tile 4271 ERROR No objects to concatenate
+tile 4015 ERROR No objects to concatenate
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job6.py:28: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 2997 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+tile 5308: 43617 stars, 572 windows, max z 3.35, 388s
+tile 5435: 45744 stars, 594 windows, max z 4.74, 371s
