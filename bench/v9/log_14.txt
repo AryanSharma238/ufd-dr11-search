@@ -1,0 +1,13 @@
+ctrl 14
+ctrl 34
+ctrl 54
+ctrl 74
+ctrl 94
+ctrl 114
+ctrl 134
+ctrl 154
+ctrl 174
+ctrl 194
+ctrl 214
+ctrl 234
+ctrl 254
