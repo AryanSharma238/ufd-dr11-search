@@ -1,0 +1,17 @@
+name: vet-cmd
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  vet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q -r requirements.lock fitsio healpy astropy matplotlib
+      - env: { SWEEP_DIR: /tmp/sweeps, SWEEP_KEEP: "3" }
+        run: |
+          python vet/cmd.py > vet/log.txt 2>&1 || true
+          git config user.name vet-bot; git config user.email actions@users.noreply.github.com
+          git checkout -q -b vetcmd/${{ github.run_id }}; git add -f vet; git commit -qm vet; git push -qf origin vetcmd/${{ github.run_id }}
