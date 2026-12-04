@@ -19,3 +19,6 @@ tile 10340: 135074 stars, 614 windows, max z 14.91, 436s
 tile 10213: 134727 stars, 586 windows, max z 8.27, 434s
 tile 9957: 151058 stars, 584 windows, max z 7.38, 513s
 tile 2919: 88945 stars, 593 windows, max z 4.41, 327s
+tile 2918: 86351 stars, 525 windows, max z 4.38, 283s
+tile 11627: 128073 stars, 607 windows, max z 12.75, 472s
+tile 11628: 171786 stars, 571 windows, max z 4.61, 479s
