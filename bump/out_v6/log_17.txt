@@ -24,3 +24,6 @@ tile 7084: 196301 stars, 584 windows, max z 3.27, 396s
 tile 6700: 174642 stars, 594 windows, max z 6.12, 509s
 tile 6828: 206036 stars, 567 windows, max z 4.42, 565s
 tile 6955: 220610 stars, 572 windows, max z 4.62, 465s
+tile 5041: 120594 stars, 572 windows, max z 8.12, 421s
+tile 5168: 125113 stars, 572 windows, max z 3.88, 385s
+tile 5042: 109096 stars, 572 windows, max z 4.29, 470s
