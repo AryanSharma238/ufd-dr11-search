@@ -9,3 +9,6 @@ tile 9869: 193338 stars, 580 windows, max z 6.02, 411s
 tile 9742: 198690 stars, 567 windows, max z 4.82, 524s
 tile 9870: 211730 stars, 580 windows, max z 4.49, 411s
 tile 12131: 252446 stars, 556 windows, max z 15.75, 387s
+tile 12094: 267912 stars, 588 windows, max z 18.31, 456s
+tile 4372: 57270 stars, 575 windows, max z 4.38, 359s
+tile 11849: 385672 stars, 610 windows, max z 12.85, 406s
