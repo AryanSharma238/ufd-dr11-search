@@ -9,3 +9,6 @@ tile 9313: 80185 stars, 588 windows, max z 3.43, 434s
 tile 9441: 74395 stars, 594 windows, max z 6.39, 443s
 tile 9057: 82815 stars, 585 windows, max z 3.36, 438s
 tile 9185: 82881 stars, 580 windows, max z 3.33, 517s
+tile 9314: 81327 stars, 591 windows, max z 7.91, 418s
+tile 9058: 71682 stars, 540 windows, max z 2.82, 400s
+tile 10339: 110170 stars, 623 windows, max z 3.58, 441s
