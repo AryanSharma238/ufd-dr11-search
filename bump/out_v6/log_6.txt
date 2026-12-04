@@ -6,3 +6,6 @@ tile 6748: 59956 stars, 567 windows, max z 3.33, 536s
 tile 6876: 56577 stars, 594 windows, max z 4.02, 486s
 tile 7004: 39972 stars, 644 windows, max z 7.16, 408s
 tile 8928: 81001 stars, 569 windows, max z 3.24, 523s
+tile 8672: 78126 stars, 596 windows, max z 2.71, 521s
+tile 8801: 88585 stars, 552 windows, max z 3.20, 509s
+tile 8929: 89631 stars, 546 windows, max z 2.88, 517s
