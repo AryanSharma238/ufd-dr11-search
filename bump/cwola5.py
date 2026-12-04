@@ -55,3 +55,25 @@ def window_z7(X, win, side):
     if n0 > 4000: side = np.random.default_rng(0).choice(side, 4000, replace=False)
     Xa = np.r_[X[win], X[side]]; Xa = Xa[:, np.isfinite(Xa).any(0)]; y = np.r_[np.ones(len(win)), np.zeros(len(side))]
     return _z95(_cv_scores(Xa, y, (0, 1, 2, 3)), y)
+
+def _depth_cut(g, eg, win, side, margin=0.3):
+    def depth(ix):
+        e = eg[ix]; m = g[ix]; ok = (e > 0.08) & (e < 0.12)
+        return np.median(m[ok]) if ok.sum() >= 5 else np.nan
+    dw, dr = depth(win), depth(side)
+    lim = np.nanmin([dw, dr]) - margin if np.isfinite([dw, dr]).any() else 99
+    return win[g[win] < lim], side[g[side] < lim]
+
+def window_z9(X, g, eg, win, side):
+    """v9: depth-matched; returns (z_ranksum, z_tail) using every window star's out-of-fold rank among ring scores."""
+    from scipy.stats import gamma
+    win, side = _depth_cut(g, eg, win, side)
+    if len(win) < 10 or len(side) < 100: return 0.0, 0.0
+    if len(side) > 4000: side = np.random.default_rng(0).choice(side, 4000, replace=False)
+    Xa = np.r_[X[win], X[side]]; Xa = Xa[:, np.isfinite(Xa).any(0)]; y = np.r_[np.ones(len(win)), np.zeros(len(side))]
+    p = _cv_scores(Xa, y, (0,)); pr = np.sort(p[y == 0]); pw = p[y == 1]; n = len(pw)
+    u = (np.searchsorted(pr, pw, side="left") + np.searchsorted(pr, pw, side="right")) / (2 * len(pr))
+    zr = (u.mean() - 0.5) / np.sqrt(1 / (12 * n))
+    T = -np.log(np.clip(1 - u, 1 / (2 * len(pr)), 1)).sum()
+    zt = float(norm.isf(np.clip(gamma.sf(T, n), 1e-300, 1)))
+    return float(max(zr, 0)), float(max(zt, 0))
