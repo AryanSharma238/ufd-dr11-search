@@ -13,3 +13,6 @@ tile 2973: 93161 stars, 593 windows, max z 2.78, 300s
 tile 2974: 102860 stars, 594 windows, max z 3.22, 303s
 tile 10398: 638365 stars, 700 windows, max z 21.98, 595s
 tile 10146: 721140 stars, 532 windows, max z 28.34, 694s
+tile 10273: 762704 stars, 605 windows, max z 24.78, 577s
+tile 10397: 697941 stars, 705 windows, max z 33.40, 499s
+tile 10017: 22434 stars, 12 windows, max z 5.57, 131s
