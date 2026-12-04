@@ -34,3 +34,6 @@ tile 6506: 111215 stars, 546 windows, max z 3.25, 269s
 tile 6377: 120814 stars, 546 windows, max z 3.05, 268s
 tile 2924: 55370 stars, 594 windows, max z 3.88, 177s
 tile 11630: 269330 stars, 573 windows, max z 17.28, 309s
+tile 3057: 47639 stars, 580 windows, max z 4.01, 311s
+tile 11996: 289333 stars, 580 windows, max z 7.17, 304s
+tile 11946: 339404 stars, 586 windows, max z 15.29, 315s
