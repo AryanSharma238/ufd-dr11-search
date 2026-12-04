@@ -1,0 +1,33 @@
+real dwarfs 23, controls 61, thresholds from 268 held-out calibration patches (5% FAR)
+count      dwarfs found 21/23   controls flagged 6/61
+isochrone  dwarfs found 21/23   controls flagged 6/61
+bump       dwarfs found 11/23   controls flagged 3/61
+bump6      dwarfs found 16/23   controls flagged 4/61
+bump6 vs bump: 5-0 (p=0.0625)
+bump6 vs isochrone: 0-5 (p=0.0625)
+bump6 vs count: 0-5 (p=0.0625)
+
+per dwarf (Y=found):
+  Horologium I           count=Y isochrone=Y bump=Y bump6=Y
+  DELVE 2                count=Y isochrone=Y bump=. bump6=Y
+  Fornax                 count=Y isochrone=Y bump=Y bump6=Y
+  Tucana IV              count=Y isochrone=Y bump=Y bump6=Y
+  Bootes III             count=. isochrone=. bump=. bump6=.
+  Segue 2                count=Y isochrone=Y bump=Y bump6=Y
+  Leo V                  count=Y isochrone=Y bump=. bump6=Y
+  Coma Berenices         count=Y isochrone=Y bump=Y bump6=Y
+  Virgo III              count=Y isochrone=Y bump=. bump6=.
+  Columba I              count=Y isochrone=Y bump=. bump6=Y
+  Phoenix III            count=Y isochrone=Y bump=. bump6=.
+  Reticulum II           count=Y isochrone=Y bump=Y bump6=Y
+  Hydra II               count=Y isochrone=Y bump=Y bump6=Y
+  Pictor I               count=. isochrone=. bump=. bump6=.
+  Leo IV                 count=Y isochrone=Y bump=. bump6=Y
+  Phoenix II             count=Y isochrone=Y bump=. bump6=Y
+  Sextans II             count=Y isochrone=Y bump=. bump6=.
+  Grus I                 count=Y isochrone=Y bump=. bump6=.
+  Grus II                count=Y isochrone=Y bump=Y bump6=Y
+  Horologium II          count=Y isochrone=Y bump=Y bump6=Y
+  Aquarius IV            count=Y isochrone=Y bump=. bump6=.
+  Reticulum III          count=Y isochrone=Y bump=Y bump6=Y
+  Tucana V               count=Y isochrone=Y bump=Y bump6=Y

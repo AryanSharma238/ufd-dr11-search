@@ -1,0 +1,7 @@
+positives ['Phoenix III', 'Reticulum II']
+Phoenix III
+Reticulum II
+ctrl 7
+ctrl 27
+ctrl 47
+ctrl 67
