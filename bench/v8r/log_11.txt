@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/runner/work/ufd-dr11-search/ufd-dr11-search/bench/bench8.py", line 169, in <module>
+    P = [dict(kind="real", name=r["name"], file=r["file"], ra=r.ra, dec=r.dec) for _, r in K.iterrows()
+                                                                                           ^
+NameError: name 'K' is not defined. Did you mean: 'KT'?
