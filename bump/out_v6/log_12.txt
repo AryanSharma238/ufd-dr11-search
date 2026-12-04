@@ -58,3 +58,7 @@ tile 11961: 254534 stars, 654 windows, max z 10.96, 286s
 tile 11908: 259397 stars, 665 windows, max z 12.49, 317s
 tile 4254: 161633 stars, 575 windows, max z 3.40, 285s
 tile 4126: 160947 stars, 575 windows, max z 3.46, 334s
+tile 4382: 185399 stars, 578 windows, max z 4.16, 317s
+tile 3997: 125274 stars, 600 windows, max z 4.80, 254s
+tile 3998: 136008 stars, 600 windows, max z 4.79, 296s
+tile 4125: 138916 stars, 575 windows, max z 3.73, 307s
