@@ -26,3 +26,7 @@ tile 10520: 503463 stars, 663 windows, max z 23.28, 254s
 tile 10967: 188203 stars, 606 windows, max z 4.58, 384s
 tile 10862: 209761 stars, 607 windows, max z 4.40, 387s
 tile 8107: 174879 stars, 575 windows, max z 4.14, 308s
+tile 7851: 178525 stars, 575 windows, max z 5.54, 354s
+tile 8106: 203886 stars, 550 windows, max z 5.22, 278s
+tile 7722: 184081 stars, 572 windows, max z 9.53, 408s
+tile 7977: 224440 stars, 575 windows, max z 4.15, 285s
