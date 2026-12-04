@@ -46,3 +46,6 @@ tile 12083: 181371 stars, 573 windows, max z 8.59, 537s
 tile 12041: 197346 stars, 568 windows, max z 4.51, 556s
 tile 9589: 104565 stars, 588 windows, max z 6.21, 585s
 tile 9717: 113103 stars, 583 windows, max z 9.10, 586s
+tile 9716: 125755 stars, 560 windows, max z 6.24, 497s
+tile 9845: 150653 stars, 580 windows, max z 9.11, 497s
+tile 9338: 73350 stars, 592 windows, max z 6.79, 466s
