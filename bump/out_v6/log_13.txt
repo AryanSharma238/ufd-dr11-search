@@ -39,3 +39,10 @@ tile 9383: 692277 stars, 572 windows, max z 27.30, 316s
 tile 9510: 707094 stars, 581 windows, max z 29.23, 262s
 tile 9127: 275072 stars, 304 windows, max z 9.88, 271s
 tile 9254: 515217 stars, 381 windows, max z 15.31, 261s
+tile 9382: 972106 stars, 550 windows, max z 17.85, 251s
+tile 9126 ERROR Shape of passed values is (0, 1), indices imply (0, 4)
+tile 6059: 163675 stars, 418 windows, max z 5.91, 212s
+tile 5803 ERROR window shape cannot be larger than input array shape
+tile 5930: 196280 stars, 528 windows, max z 12.32, 229s
+tile 5547: 146387 stars, 391 windows, max z 9.48, 220s
+tile 5674: 191419 stars, 414 windows, max z 6.54, 279s
