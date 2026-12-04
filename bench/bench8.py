@@ -81,6 +81,7 @@ def scores(d, ra0, dec0):
 kn = pd.read_csv(ROOT + "/run2/known_objects.csv", encoding="utf-8-sig"); kn = kn.rename(columns={kn.columns[0]: "Name"})
 KT = BallTree(np.radians(np.c_[kn.dec, kn.ra]), metric="haversine")
 files = json.load(open(ROOT + "/run2/dr11/todo.json"))
+K = pd.read_csv(ROOT + "/bump/known_tiles.csv"); K["file"] = K.file.map(lambda p: type(files[0])(os.path.basename(p).split(".")[0]))
 if "JOB" in os.environ:   # each worker uses tiles from 2 sweep cells only (few downloads)
     _J, _NJ = int(os.environ["JOB"]), int(os.environ["NJ"]); _by = {}
     for _t in files: _by.setdefault(sweep.cells(_t)[0], []).append(_t)
