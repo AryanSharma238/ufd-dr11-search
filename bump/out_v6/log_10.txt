@@ -11,3 +11,9 @@ tile 3406: 42478 stars, 577 windows, max z 2.93, 177s
 tile 5851: 55469 stars, 594 windows, max z 3.51, 287s
 tile 5980: 54433 stars, 572 windows, max z 3.45, 273s
 tile 5595: 39706 stars, 486 windows, max z 2.95, 225s
+tile 5724: 50894 stars, 462 windows, max z 3.67, 222s
+tile 5852: 37496 stars, 408 windows, max z 3.33, 192s
+tile 5468: 11689 stars, 65 windows, max z 2.88, 70s
+tile 5596: 11361 stars, 56 windows, max z 2.34, 110s
+tile 7904: 72801 stars, 598 windows, max z 3.97, 302s
+tile 8033: 87352 stars, 575 windows, max z 3.19, 276s
