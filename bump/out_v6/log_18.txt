@@ -70,3 +70,9 @@ tile 5152: 156633 stars, 340 windows, max z 23.86, 152s
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
   ret = ret.dtype.type(ret / rcount)
 tile 5025 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+tile 11511: 191105 stars, 626 windows, max z 6.63, 362s
+tile 11430: 184452 stars, 632 windows, max z 3.31, 338s
+tile 11660: 182340 stars, 638 windows, max z 11.07, 241s
+tile 2982 ERROR No objects to concatenate
+tile 6444: 199802 stars, 594 windows, max z 6.57, 277s
+tile 6572: 162841 stars, 567 windows, max z 4.72, 234s
