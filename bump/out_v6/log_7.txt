@@ -4,3 +4,6 @@ tile 4932: 36081 stars, 580 windows, max z 4.63, 451s
 tile 2892: 52026 stars, 506 windows, max z 3.41, 243s
 tile 7132: 62406 stars, 572 windows, max z 4.01, 519s
 tile 9440: 75764 stars, 572 windows, max z 3.11, 441s
+tile 9184: 75941 stars, 572 windows, max z 3.24, 441s
+tile 9313: 80185 stars, 588 windows, max z 3.43, 434s
+tile 9441: 74395 stars, 594 windows, max z 6.39, 443s
