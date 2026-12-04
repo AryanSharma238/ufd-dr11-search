@@ -27,3 +27,6 @@ tile 9766: 385389 stars, 549 windows, max z 17.99, 473s
 tile 9638: 507011 stars, 591 windows, max z 11.83, 398s
 tile 6315 ERROR Shape of passed values is (0, 1), indices imply (0, 4)
 tile 6186: 53422 stars, 143 windows, max z 5.22, 645s
+tile 5296: 137771 stars, 573 windows, max z 3.54, 419s
+tile 5423: 147435 stars, 572 windows, max z 3.12, 377s
+tile 5040: 146698 stars, 572 windows, max z 5.05, 565s
