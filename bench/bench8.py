@@ -144,9 +144,9 @@ CLASSES = {  # age Gyr, Z, stellar mass Msun, distance kpc, half-light pc
  "extreme":      dict(age=(11, 13), Z=(0.0001, 0.0003), mass=(3e2, 1.5e3), dist=(80, 150), rh=(80, 150)),
 }
 
-def run_part(label, positives, n_ctrl, sh=0, nsh=1):
+def run_part(label, positives, n_ctrl, sh=0, nsh=1, ctrl_shard=None):
     global rng
-    os.makedirs(OUT, exist_ok=True); fn = f"{OUT}/{label['part']}_{sh}.csv"
+    os.makedirs(OUT, exist_ok=True); fn = f"{OUT}/{label['part']}_{ctrl_shard[0] if ctrl_shard else sh}.csv"
     rows = pd.read_csv(fn).to_dict("records") if os.path.exists(fn) else []
     done = {r["name"] for r in rows}
     for p in positives[sh::nsh]:
@@ -154,7 +154,7 @@ def run_part(label, positives, n_ctrl, sh=0, nsh=1):
         d = get(p["file"]); d = pd.concat([d, p["fake"]], ignore_index=True) if p.get("fake") is not None else d
         rows.append(dict(label, kind=p["kind"], name=p["name"], ra=p["ra"], dec=p["dec"], truth=1, **scores(d, p["ra"], p["dec"])))
         pd.DataFrame(rows).to_csv(fn, index=False); print(rows[-1]["name"], flush=True)
-    for j in range(sh, n_ctrl, nsh):
+    for j in (range(ctrl_shard[0], n_ctrl, ctrl_shard[1]) if ctrl_shard else range(sh, n_ctrl, nsh)):
         if f"ctrl{j}" in done: continue
         rng = np.random.default_rng((5551 + 1000003 * len(label["part"]) + 7919 * j) % 2**32)
         f, ra, dec = random_control()
@@ -167,9 +167,11 @@ if __name__ == "__main__":
     if part == "calib":
         run_part({"part": "calib"}, [], 300, int(sys.argv[2]), int(sys.argv[3])); sys.exit(0)
     elif part == "real":
-        P = [dict(kind="real", name=r["name"], file=r["file"], ra=r.ra, dec=r.dec) for _, r in K.iterrows()
-             if ((np.abs(get(r.file).ra - r.ra) < .05) & (np.abs(get(r.file).dec - r.dec) < .05)).sum() >= 3]
-        run_part({"part": "real"}, P, 100 - len(P), int(sys.argv[2]), int(sys.argv[3])); sys.exit(0)
+        sh_, nsh_ = int(sys.argv[2]), int(sys.argv[3])
+        P = [dict(kind="real", name=r["name"], file=r["file"], ra=r.ra, dec=r.dec) for _, r in K.iloc[sh_::nsh_].iterrows()]
+        P = [p for p in P if ((np.abs(get(p["file"]).ra - p["ra"]) < .05) & (np.abs(get(p["file"]).dec - p["dec"]) < .05)).sum() >= 3]
+        print("positives", [p["name"] for p in P], flush=True)
+        run_part({"part": "real"}, P, 100 - len(K), 0, 1, ctrl_shard=(sh_, nsh_)); sys.exit(0)
     elif part.startswith("grid"):
         sh, nsh, N = int(sys.argv[2]), int(sys.argv[3]), int(sys.argv[4])
         os.makedirs(OUT, exist_ok=True); fn = f"{OUT}/grid_{sh}.csv"; rows = pd.read_csv(fn).to_dict("records") if os.path.exists(fn) else []
