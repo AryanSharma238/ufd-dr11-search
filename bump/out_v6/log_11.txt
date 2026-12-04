@@ -9,3 +9,6 @@ tile 5083 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1
 tile 4893: 143795 stars, 598 windows, max z 10.98, 320s
 tile 4766: 179254 stars, 572 windows, max z 7.68, 308s
 tile 4638: 202831 stars, 598 windows, max z 6.06, 435s
+tile 4894: 197638 stars, 563 windows, max z 4.92, 320s
+tile 11586: 207130 stars, 665 windows, max z 6.51, 346s
+tile 11509: 234824 stars, 661 windows, max z 6.52, 371s
