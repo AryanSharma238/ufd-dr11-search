@@ -36,3 +36,6 @@ tile 8430: 117227 stars, 552 windows, max z 3.57, 564s
 tile 8302: 120965 stars, 480 windows, max z 4.43, 543s
 tile 8173: 143135 stars, 575 windows, max z 3.13, 607s
 tile 8558: 112517 stars, 484 windows, max z 3.31, 504s
+tile 8429: 70113 stars, 440 windows, max z 3.67, 336s
+tile 2927: 48386 stars, 592 windows, max z 9.75, 472s
+tile 2931: 40692 stars, 593 windows, max z 6.61, 519s
