@@ -60,3 +60,5 @@ tile 4015 ERROR No objects to concatenate
 tile 2997 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
 tile 5308: 43617 stars, 572 windows, max z 3.35, 388s
 tile 5435: 45744 stars, 594 windows, max z 4.74, 371s
+tile 5436: 43167 stars, 572 windows, max z 4.71, 361s
+tile 5179: 40979 stars, 567 windows, max z 4.92, 365s
