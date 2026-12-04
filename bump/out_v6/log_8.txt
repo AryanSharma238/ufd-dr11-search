@@ -47,3 +47,6 @@ tile 9740: 162160 stars, 581 windows, max z 8.80, 517s
 tile 9868: 178571 stars, 573 windows, max z 4.05, 415s
 tile 9873: 271496 stars, 568 windows, max z 12.99, 413s
 tile 9874: 265463 stars, 580 windows, max z 12.26, 415s
+tile 12220: 146451 stars, 600 windows, max z 7.22, 472s
+tile 4375: 74963 stars, 575 windows, max z 4.52, 399s
+tile 3483: 89984 stars, 567 windows, max z 6.61, 466s
