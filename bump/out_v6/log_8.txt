@@ -30,3 +30,6 @@ tile 11943: 201623 stars, 592 windows, max z 14.11, 484s
 tile 7794: 68628 stars, 596 windows, max z 3.51, 494s
 tile 7665: 69866 stars, 572 windows, max z 3.06, 484s
 tile 8050: 76307 stars, 575 windows, max z 3.43, 384s
+tile 7921: 79312 stars, 575 windows, max z 4.00, 370s
+tile 7793: 76514 stars, 586 windows, max z 3.28, 392s
+tile 7664: 75988 stars, 598 windows, max z 2.91, 382s
