@@ -1,0 +1,4 @@
+job 0: 93 tiles
+tile 10128: 334204 stars, 565 windows, max z 12.87, 503s
+tile 10255: 319392 stars, 539 windows, max z 9.55, 265s
+tile 10380: 339809 stars, 581 windows, max z 12.84, 242s
