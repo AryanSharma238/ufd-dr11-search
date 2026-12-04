@@ -1,0 +1,2 @@
+job 6: 99 tiles
+tile 8725: 204786 stars, 600 windows, max z 4.13, 796s
