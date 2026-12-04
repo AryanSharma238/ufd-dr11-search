@@ -1,0 +1,9 @@
+{'i': 0, 'ra': 262.1129650759151, 'dec': 16.544904952620836, 'inner_excess_density': np.float64(6.248), 'outer_excess_density': np.float64(6.06), 'bg': 7.757}
+{'i': 1, 'ra': 264.94026807985244, 'dec': 25.188125849204177, 'inner_excess_density': np.float64(6.967), 'outer_excess_density': np.float64(2.393), 'bg': 5.341}
+{'i': 2, 'ra': 242.65355611283863, 'dec': 26.6601179637594, 'inner_excess_density': np.float64(1.64), 'outer_excess_density': np.float64(2.631), 'bg': 2.887}
+{'i': 3, 'ra': 321.1018712509642, 'dec': 9.006227081532023, 'inner_excess_density': np.float64(4.894), 'outer_excess_density': np.float64(2.772), 'bg': 6.282}
+{'i': 4, 'ra': 31.85310621778754, 'dec': 21.245805221056145, 'inner_excess_density': np.float64(2.592), 'outer_excess_density': np.float64(1.649), 'bg': 1.935}
+{'i': 5, 'ra': 263.7222041126797, 'dec': 27.87962207020531, 'inner_excess_density': np.float64(3.636), 'outer_excess_density': np.float64(1.938), 'bg': 4.569}
+{'i': 6, 'ra': 7.863748344597687, 'dec': 22.66715643286233, 'inner_excess_density': np.float64(1.287), 'outer_excess_density': np.float64(1.711), 'bg': 2.533}
+{'i': 7, 'ra': 40.400528530212, 'dec': 13.74584661590525, 'inner_excess_density': np.float64(1.58), 'outer_excess_density': np.float64(1.108), 'bg': 2.947}
+{'i': 8, 'ra': 242.3718726017456, 'dec': 26.526511349721183, 'inner_excess_density': np.float64(2.464), 'outer_excess_density': np.float64(0.861), 'bg': 4.185}
