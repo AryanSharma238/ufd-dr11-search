@@ -35,3 +35,6 @@ tile 5613: 62681 stars, 567 windows, max z 3.92, 497s
 tile 5998: 61395 stars, 594 windows, max z 6.59, 493s
 tile 5485: 61314 stars, 572 windows, max z 3.55, 472s
 tile 5869: 63665 stars, 594 windows, max z 7.80, 490s
+tile 5741: 68044 stars, 594 windows, max z 3.54, 487s
+tile 5997: 73653 stars, 546 windows, max z 4.61, 462s
+tile 11831: 290097 stars, 586 windows, max z 11.21, 626s
