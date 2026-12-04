@@ -48,3 +48,6 @@ tile 10379: 318104 stars, 550 windows, max z 7.67, 374s
 tile 12241: 145208 stars, 592 windows, max z 5.84, 402s
 tile 4501: 60407 stars, 598 windows, max z 10.41, 454s
 tile 4628: 59098 stars, 598 windows, max z 3.75, 379s
+tile 4629: 64479 stars, 550 windows, max z 6.26, 420s
+tile 4885: 72060 stars, 572 windows, max z 2.56, 364s
+tile 12009: 259299 stars, 600 windows, max z 7.85, 394s
