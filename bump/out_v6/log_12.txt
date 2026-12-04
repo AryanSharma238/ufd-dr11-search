@@ -14,3 +14,7 @@ tile 3813: 82013 stars, 585 windows, max z 3.09, 218s
 tile 3685: 85909 stars, 542 windows, max z 4.68, 211s
 tile 3556: 52412 stars, 360 windows, max z 4.26, 143s
 tile 11303: 136700 stars, 611 windows, max z 9.99, 249s
+tile 11213: 167435 stars, 599 windows, max z 4.99, 376s
+tile 11118: 159497 stars, 587 windows, max z 4.52, 354s
+tile 4971: 72890 stars, 572 windows, max z 3.90, 381s
+tile 5227: 80146 stars, 572 windows, max z 3.81, 240s
