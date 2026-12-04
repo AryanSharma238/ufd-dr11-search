@@ -66,3 +66,7 @@ tile 4253: 135941 stars, 575 windows, max z 4.06, 229s
 tile 4381: 152569 stars, 575 windows, max z 6.14, 231s
 tile 11343: 273043 stars, 658 windows, max z 8.13, 260s
 tile 11254: 290807 stars, 677 windows, max z 9.37, 418s
+tile 11161: 330041 stars, 655 windows, max z 12.60, 438s
+tile 11342: 325491 stars, 689 windows, max z 14.72, 281s
+tile 11253: 363986 stars, 719 windows, max z 23.34, 271s
+tile 11160: 410426 stars, 687 windows, max z 18.57, 232s
