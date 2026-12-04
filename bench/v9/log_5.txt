@@ -1,0 +1,22 @@
+ctrl 5
+ctrl 25
+ctrl 45
+ctrl 65
+ctrl 85
+ctrl 105
+ctrl 125
+ctrl 145
+ctrl 165
+ctrl 185
+ctrl 205
+ctrl 225
+ctrl 245
+ctrl 265
+ctrl 285
+5 B 706
+25 B 296
+45 B 216
+65 B 490
+85 B 457
+105 B 46
+125 B 339
