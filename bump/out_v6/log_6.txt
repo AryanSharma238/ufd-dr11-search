@@ -29,3 +29,5 @@ tile 7408: 70402 stars, 572 windows, max z 3.20, 477s
 tile 9975: 95395 stars, 400 windows, max z 4.04, 496s
 tile 9974: 148417 stars, 565 windows, max z 7.37, 594s
 tile 10103: 170179 stars, 554 windows, max z 5.92, 660s
+tile 10231: 191755 stars, 574 windows, max z 10.07, 584s
+tile 10102: 169609 stars, 576 windows, max z 3.43, 603s
