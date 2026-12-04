@@ -1,0 +1,19 @@
+ctrl 18
+ctrl 38
+ctrl 58
+ctrl 78
+ctrl 98
+ctrl 118
+ctrl 138
+ctrl 158
+ctrl 178
+ctrl 198
+ctrl 218
+ctrl 238
+ctrl 258
+ctrl 278
+ctrl 298
+18 C 61
+38 C 277
+58 C 221
+78 C 420
