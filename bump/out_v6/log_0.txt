@@ -11,3 +11,6 @@ tile 2968: 64188 stars, 594 windows, max z 2.78, 154s
 tile 2969: 63803 stars, 594 windows, max z 3.36, 148s
 tile 3484: 87686 stars, 547 windows, max z 3.82, 445s
 tile 3611: 93126 stars, 600 windows, max z 3.97, 301s
+tile 3612: 101070 stars, 576 windows, max z 5.86, 320s
+tile 3740: 101923 stars, 576 windows, max z 8.79, 281s
+tile 10748: 582864 stars, 724 windows, max z 16.77, 442s
