@@ -30,3 +30,18 @@ tile 7851: 178525 stars, 575 windows, max z 5.54, 354s
 tile 8106: 203886 stars, 550 windows, max z 5.22, 278s
 tile 7722: 184081 stars, 572 windows, max z 9.53, 408s
 tile 7977: 224440 stars, 575 windows, max z 4.15, 285s
+tile 7721: 239003 stars, 575 windows, max z 37.05, 273s
+tile 3886 ERROR No objects to concatenate
+tile 3630 ERROR No objects to concatenate
+tile 3758 ERROR No objects to concatenate
+tile 3885 ERROR No objects to concatenate
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job6.py:28: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 2996 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+tile 2995 ERROR No objects to concatenate
+tile 4026: 57947 stars, 576 windows, max z 9.79, 256s
+tile 4153: 63291 stars, 600 windows, max z 3.84, 240s
+tile 4154: 57063 stars, 600 windows, max z 6.78, 312s
+tile 4282: 59668 stars, 575 windows, max z 3.97, 244s
