@@ -12,3 +12,6 @@ tile 8291: 131941 stars, 575 windows, max z 2.79, 492s
 tile 8419: 64078 stars, 376 windows, max z 6.95, 256s
 tile 8548: 107235 stars, 601 windows, max z 3.52, 340s
 tile 10086: 154831 stars, 570 windows, max z 11.59, 509s
+tile 10341: 164665 stars, 606 windows, max z 7.12, 466s
+tile 10214: 159573 stars, 566 windows, max z 4.66, 447s
+tile 3945: 82105 stars, 593 windows, max z 5.96, 569s
