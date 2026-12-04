@@ -18,3 +18,7 @@ tile 12054: 256672 stars, 619 windows, max z 14.15, 294s
 tile 11851: 261706 stars, 668 windows, max z 9.28, 272s
 tile 11790: 279113 stars, 651 windows, max z 31.63, 313s
 tile 11725: 249314 stars, 456 windows, max z 18.38, 309s
+tile 3870: 144554 stars, 576 windows, max z 3.38, 285s
+tile 3485: 105607 stars, 550 windows, max z 3.07, 248s
+tile 3613: 120041 stars, 572 windows, max z 3.29, 237s
+tile 3741: 115609 stars, 576 windows, max z 3.42, 235s
