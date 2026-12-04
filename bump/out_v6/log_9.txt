@@ -41,3 +41,6 @@ tile 7409: 59195 stars, 572 windows, max z 4.12, 400s
 tile 7281: 60382 stars, 572 windows, max z 3.18, 388s
 tile 7152: 65183 stars, 572 windows, max z 8.68, 371s
 tile 7537: 68379 stars, 572 windows, max z 5.68, 367s
+tile 7408: 70402 stars, 572 windows, max z 3.20, 370s
+tile 12214: 176223 stars, 603 windows, max z 9.62, 465s
+tile 12188: 188798 stars, 583 windows, max z 7.01, 448s
