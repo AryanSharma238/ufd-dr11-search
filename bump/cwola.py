@@ -24,7 +24,9 @@ def window_z(X, win, side, q=0.95, seed=0):
         clf.fit(Xa[tr], y[tr], sample_weight=w[tr]); p[te] = clf.predict_proba(Xa[te])[:, 1]
     thr = np.quantile(p[y == 0], q); k = int((p[y == 1] > thr).sum()); mu = (1-q)*n1
     return float(norm.isf(np.clip(poisson.sf(k-1, mu), 1e-300, 1))) if k > mu else 0.0, n1
-def scan(ra, dec, X, step=3/60, rw=2.5/60, r0=5/60, r1=15/60, centres=None):
+def scan(ra, dec, X, step=3/60, rw=2.5/60, r0=5/60, r1=15/60, centres=None, g=None, eg=None):
+    if g is not None:
+        from cwola5 import window_z6
     T = BallTree(np.radians(np.c_[dec, ra]), metric="haversine")
     if centres is None:
         d0, d1 = np.quantile(dec, [.02, .98]); a0, a1 = np.quantile(ra, [.02, .98])
@@ -34,7 +36,9 @@ def scan(ra, dec, X, step=3/60, rw=2.5/60, r0=5/60, r1=15/60, centres=None):
         c = np.radians([[dd, a]])
         win = T.query_radius(c, np.radians(rw))[0]
         ring = np.setdiff1d(T.query_radius(c, np.radians(r1))[0], T.query_radius(c, np.radians(r0))[0])
-        z, n = window_z(X, win, ring); out.append((a, dd, z, n))
+        if g is not None: z, n = window_z6(X, g, eg, win, ring), len(win)
+        else: z, n = window_z(X, win, ring)
+        out.append((a, dd, z, n))
     return np.array(out)
 if __name__ == "__main__":
     ra, dec, X = load(sys.argv[1]); R = scan(ra, dec, X)
