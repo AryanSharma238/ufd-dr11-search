@@ -1,0 +1,8 @@
+job 11: 97 tiles
+tile 3010: 54009 stars, 572 windows, max z 2.95, 230s
+tile 3011: 48893 stars, 608 windows, max z 3.75, 269s
+tile 3139: 50575 stars, 580 windows, max z 5.46, 248s
+tile 3266 ERROR window shape cannot be larger than input array shape
+tile 3021: 19882 stars, 348 windows, max z 2.93, 119s
+tile 3022 ERROR No objects to concatenate
+tile 3149: 47884 stars, 569 windows, max z 2.84, 210s
