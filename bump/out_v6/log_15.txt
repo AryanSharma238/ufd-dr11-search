@@ -40,3 +40,7 @@ tile 9714: 139936 stars, 504 windows, max z 10.09, 404s
 tile 9843: 108775 stars, 350 windows, max z 7.48, 259s
 tile 11997: 342140 stars, 617 windows, max z 10.19, 462s
 tile 10488: 161980 stars, 659 windows, max z 7.85, 547s
+tile 10487: 175961 stars, 716 windows, max z 11.12, 560s
+tile 10606: 98965 stars, 782 windows, max z 7.66, 341s
+tile 10605: 179881 stars, 700 windows, max z 19.18, 524s
+tile 10720: 79987 stars, 724 windows, max z 13.87, 148s
