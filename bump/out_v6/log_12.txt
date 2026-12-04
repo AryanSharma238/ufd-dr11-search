@@ -5,3 +5,7 @@ tile 2893: 43367 stars, 484 windows, max z 4.04, 115s
 tile 2894 ERROR Shape of passed values is (0, 1), indices imply (0, 4)
 tile 8414: 65344 stars, 576 windows, max z 3.76, 266s
 tile 8158: 69660 stars, 575 windows, max z 2.88, 309s
+tile 11300: 92180 stars, 653 windows, max z 4.91, 242s
+tile 11209: 88225 stars, 655 windows, max z 3.44, 330s
+tile 11114: 88287 stars, 651 windows, max z 3.56, 345s
+tile 3557: 76431 stars, 595 windows, max z 3.04, 309s
