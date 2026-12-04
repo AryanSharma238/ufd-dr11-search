@@ -45,3 +45,8 @@ tile 9972: 165970 stars, 559 windows, max z 12.40, 253s
 tile 10229: 188013 stars, 552 windows, max z 5.64, 239s
 tile 9595: 81141 stars, 566 windows, max z 7.98, 332s
 tile 9594: 80986 stars, 588 windows, max z 5.72, 250s
+tile 9722: 89514 stars, 588 windows, max z 9.39, 318s
+tile 9851: 76183 stars, 453 windows, max z 6.78, 191s
+tile 9721: 98860 stars, 572 windows, max z 6.35, 237s
+tile 9850: 88995 stars, 513 windows, max z 11.32, 198s
+tile 9987: 71828 stars, 583 windows, max z 6.98, 323s
