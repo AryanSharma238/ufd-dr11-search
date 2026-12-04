@@ -20,3 +20,8 @@ tile 6187 ERROR Shape of passed values is (0, 1), indices imply (0, 4)
 tile 3127: 93120 stars, 572 windows, max z 3.03, 249s
 tile 3254: 101315 stars, 590 windows, max z 3.40, 193s
 tile 3126: 84812 stars, 414 windows, max z 3.94, 125s
+tile 3383: 84761 stars, 575 windows, max z 8.77, 278s
+tile 3260 ERROR window shape cannot be larger than input array shape
+tile 3387 ERROR window shape cannot be larger than input array shape
+tile 3388: 60211 stars, 575 windows, max z 6.17, 248s
+tile 3132: 63799 stars, 586 windows, max z 4.26, 197s
