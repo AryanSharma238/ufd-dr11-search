@@ -23,3 +23,6 @@ tile 2994 ERROR No objects to concatenate
 tile 2993 ERROR No objects to concatenate
 tile 4280: 66252 stars, 575 windows, max z 5.03, 449s
 tile 4025: 60595 stars, 600 windows, max z 4.66, 535s
+tile 4152: 61509 stars, 597 windows, max z 7.05, 547s
+tile 4281: 63428 stars, 575 windows, max z 6.19, 451s
+tile 4670: 44319 stars, 598 windows, max z 4.36, 519s
