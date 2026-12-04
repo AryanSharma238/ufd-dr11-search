@@ -24,3 +24,6 @@ tile 12253: 121005 stars, 594 windows, max z 3.13, 438s
 tile 7275: 129397 stars, 506 windows, max z 4.56, 425s
 tile 7146: 66581 stars, 294 windows, max z 7.18, 268s
 tile 4716: 57993 stars, 598 windows, max z 3.62, 405s
+tile 4587: 60691 stars, 598 windows, max z 4.17, 389s
+tile 4843: 64638 stars, 572 windows, max z 3.63, 367s
+tile 11943: 201623 stars, 592 windows, max z 14.11, 484s
