@@ -1,0 +1,7 @@
+positives ['Leo V', 'Coma Berenices']
+Leo V
+Coma Berenices
+ctrl 2
+ctrl 22
+ctrl 42
+ctrl 62
