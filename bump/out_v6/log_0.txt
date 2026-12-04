@@ -34,3 +34,7 @@ tile 4002 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1
 tile 11067: 208612 stars, 609 windows, max z 3.19, 259s
 tile 10966: 234341 stars, 618 windows, max z 7.60, 337s
 tile 10861: 256737 stars, 613 windows, max z 5.80, 398s
+tile 11066: 257807 stars, 635 windows, max z 4.03, 258s
+tile 10965: 271582 stars, 637 windows, max z 8.41, 263s
+tile 10860: 315045 stars, 634 windows, max z 7.96, 225s
+tile 9641: 292031 stars, 567 windows, max z 31.05, 452s
