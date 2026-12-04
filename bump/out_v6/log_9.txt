@@ -38,3 +38,6 @@ tile 4331: 59336 stars, 587 windows, max z 6.11, 383s
 tile 11830: 232131 stars, 580 windows, max z 3.76, 430s
 tile 11701: 267431 stars, 587 windows, max z 26.41, 472s
 tile 7409: 59195 stars, 572 windows, max z 4.12, 400s
+tile 7281: 60382 stars, 572 windows, max z 3.18, 388s
+tile 7152: 65183 stars, 572 windows, max z 8.68, 371s
+tile 7537: 68379 stars, 572 windows, max z 5.68, 367s
