@@ -80,3 +80,7 @@ tile 6188: 142634 stars, 594 windows, max z 5.04, 356s
 tile 6316: 139915 stars, 462 windows, max z 7.81, 454s
 tile 6187 ERROR Shape of passed values is (0, 1), indices imply (0, 4)
 tile 4913: 122603 stars, 572 windows, max z 3.90, 265s
+tile 4530: 122337 stars, 598 windows, max z 3.94, 318s
+tile 4657: 129868 stars, 598 windows, max z 3.27, 374s
+tile 4785: 131801 stars, 572 windows, max z 4.54, 250s
+tile 4912: 137917 stars, 572 windows, max z 4.10, 233s
