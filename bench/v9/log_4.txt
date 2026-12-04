@@ -6,3 +6,11 @@ ctrl 84
 ctrl 104
 ctrl 124
 ctrl 144
+ctrl 164
+ctrl 184
+ctrl 204
+ctrl 224
+ctrl 244
+ctrl 264
+ctrl 284
+4 A 67
