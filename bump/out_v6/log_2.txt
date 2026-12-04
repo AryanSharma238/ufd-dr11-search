@@ -4,3 +4,10 @@ tile 4417 ERROR window shape cannot be larger than input array shape
 tile 4544: 39456 stars, 572 windows, max z 8.02, 192s
 tile 4545 ERROR window shape cannot be larger than input array shape
 tile 4671: 40325 stars, 598 windows, max z 7.16, 331s
+tile 4672: 40747 stars, 598 windows, max z 8.30, 212s
+tile 4673: 39857 stars, 572 windows, max z 7.28, 196s
+tile 4800: 40104 stars, 572 windows, max z 5.06, 193s
+tile 4927: 40219 stars, 572 windows, max z 3.80, 187s
+tile 4418: 37975 stars, 598 windows, max z 4.13, 291s
+tile 3785: 40829 stars, 587 windows, max z 2.62, 137s
+tile 3786 ERROR window shape cannot be larger than input array shape
