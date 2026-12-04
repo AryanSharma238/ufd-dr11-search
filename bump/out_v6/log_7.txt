@@ -3,3 +3,5 @@ tile 2961: 46779 stars, 563 windows, max z 3.31, 360s
 tile 2962: 51982 stars, 564 windows, max z 3.31, 405s
 tile 3217 ERROR window shape cannot be larger than input array shape
 tile 11960: 289590 stars, 626 windows, max z 12.60, 743s
+tile 11655: 422860 stars, 634 windows, max z 10.11, 637s
+tile 11582: 466164 stars, 633 windows, max z 18.91, 602s
