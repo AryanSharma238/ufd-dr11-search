@@ -11,3 +11,6 @@ tile 4804: 37989 stars, 572 windows, max z 6.00, 325s
 tile 4432 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
 tile 4559: 5571 stars, 258 windows, max z 3.17, 62s
 tile 8030: 68760 stars, 575 windows, max z 4.07, 403s
+tile 7645: 59669 stars, 564 windows, max z 3.34, 376s
+tile 7774: 58405 stars, 575 windows, max z 3.98, 426s
+tile 7902: 69246 stars, 575 windows, max z 3.24, 388s
