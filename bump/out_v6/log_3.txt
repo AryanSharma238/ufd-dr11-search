@@ -41,3 +41,7 @@ tile 11994: 199305 stars, 579 windows, max z 3.92, 250s
 tile 11944: 234865 stars, 568 windows, max z 4.90, 344s
 tile 11889: 209196 stars, 598 windows, max z 14.52, 324s
 tile 9973: 170205 stars, 573 windows, max z 8.84, 336s
+tile 9972: 165970 stars, 559 windows, max z 12.40, 253s
+tile 10229: 188013 stars, 552 windows, max z 5.64, 239s
+tile 9595: 81141 stars, 566 windows, max z 7.98, 332s
+tile 9594: 80986 stars, 588 windows, max z 5.72, 250s
