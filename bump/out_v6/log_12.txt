@@ -30,3 +30,4 @@ tile 6186: 53422 stars, 143 windows, max z 5.22, 645s
 tile 5296: 137771 stars, 573 windows, max z 3.54, 419s
 tile 5423: 147435 stars, 572 windows, max z 3.12, 377s
 tile 5040: 146698 stars, 572 windows, max z 5.05, 565s
+tile 5167: 145607 stars, 572 windows, max z 9.04, 735s
