@@ -7,3 +7,5 @@ tile 3783: 45324 stars, 584 windows, max z 8.25, 505s
 tile 4433 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
 tile 6237: 65014 stars, 567 windows, max z 5.46, 508s
 tile 9698 ERROR window shape cannot be larger than input array shape
+tile 9827: 78075 stars, 599 windows, max z 4.89, 367s
+tile 9571: 92259 stars, 580 windows, max z 7.12, 508s
