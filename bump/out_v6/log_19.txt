@@ -1,0 +1,6 @@
+job 19: 86 tiles
+tile 2888: 102297 stars, 504 windows, max z 8.97, 264s
+tile 3282 ERROR No objects to concatenate
+tile 3283 ERROR No objects to concatenate
+tile 3156 ERROR No objects to concatenate
+tile 9183: 67196 stars, 572 windows, max z 3.33, 607s
