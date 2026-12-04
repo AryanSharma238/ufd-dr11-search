@@ -17,3 +17,6 @@ tile 5853 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1
 tile 9442: 73037 stars, 594 windows, max z 7.62, 355s
 tile 9186: 101593 stars, 572 windows, max z 7.68, 380s
 tile 9315: 108553 stars, 594 windows, max z 7.81, 377s
+tile 9443: 119398 stars, 567 windows, max z 7.28, 378s
+tile 9059: 110607 stars, 592 windows, max z 8.90, 380s
+tile 9187: 129769 stars, 572 windows, max z 14.78, 459s
