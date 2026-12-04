@@ -22,3 +22,6 @@ tile 11654: 492385 stars, 615 windows, max z 14.04, 433s
 tile 11581: 527373 stars, 620 windows, max z 24.84, 386s
 tile 11504: 563397 stars, 595 windows, max z 26.97, 735s
 tile 11423: 518967 stars, 490 windows, max z 19.16, 474s
+tile 11852: 234522 stars, 629 windows, max z 18.02, 396s
+tile 11791: 102379 stars, 248 windows, max z 11.41, 311s
+tile 11726: 76452 stars, 823 windows, max z 9.60, 376s
