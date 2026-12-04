@@ -6,3 +6,6 @@ tile 3151 ERROR No objects to concatenate
 tile 7005: 54876 stars, 594 windows, max z 3.28, 386s
 tile 6749: 54303 stars, 440 windows, max z 2.85, 314s
 tile 6877: 9411 stars, 513 windows, max z 5.79, 52s
+tile 10337: 83073 stars, 662 windows, max z 3.62, 398s
+tile 10210: 81697 stars, 601 windows, max z 3.41, 388s
+tile 9954 ERROR window shape cannot be larger than input array shape
