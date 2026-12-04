@@ -34,3 +34,8 @@ tile 10962: 476242 stars, 682 windows, max z 27.87, 274s
 tile 10857: 505358 stars, 729 windows, max z 19.24, 250s
 tile 4003 ERROR Shape of passed values is (0, 1), indices imply (0, 4)
 tile 9511: 569011 stars, 580 windows, max z 16.14, 321s
+tile 9255: 486917 stars, 568 windows, max z 19.82, 442s
+tile 9383: 692277 stars, 572 windows, max z 27.30, 316s
+tile 9510: 707094 stars, 581 windows, max z 29.23, 262s
+tile 9127: 275072 stars, 304 windows, max z 9.88, 271s
+tile 9254: 515217 stars, 381 windows, max z 15.31, 261s
