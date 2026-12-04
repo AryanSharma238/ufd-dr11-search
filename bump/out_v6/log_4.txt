@@ -20,3 +20,5 @@ tile 6106: 58071 stars, 567 windows, max z 3.57, 523s
 tile 6235: 64049 stars, 594 windows, max z 5.44, 534s
 tile 10578: 74815 stars, 688 windows, max z 3.17, 576s
 tile 10459: 75218 stars, 687 windows, max z 3.75, 532s
+tile 11301: 102785 stars, 640 windows, max z 3.11, 446s
+tile 11210: 101728 stars, 642 windows, max z 3.78, 531s
