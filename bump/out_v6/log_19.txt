@@ -20,3 +20,5 @@ tile 3540 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1
 tile 3413 ERROR No objects to concatenate
 tile 8543: 68104 stars, 576 windows, max z 3.57, 460s
 tile 8287: 74533 stars, 581 windows, max z 3.94, 456s
+tile 8415: 75534 stars, 552 windows, max z 3.10, 451s
+tile 8544: 80043 stars, 576 windows, max z 3.29, 452s
