@@ -33,3 +33,8 @@ tile 2920 ERROR window shape cannot be larger than input array shape
 tile 7660: 131192 stars, 598 windows, max z 3.85, 368s
 tile 7916: 139357 stars, 486 windows, max z 3.08, 211s
 tile 7788: 88094 stars, 380 windows, max z 3.22, 206s
+tile 6126: 61750 stars, 567 windows, max z 4.69, 387s
+tile 6382: 62226 stars, 594 windows, max z 9.77, 238s
+tile 6254: 63939 stars, 594 windows, max z 5.34, 270s
+tile 6125: 67175 stars, 594 windows, max z 5.27, 258s
+tile 6510: 67853 stars, 594 windows, max z 4.21, 238s
