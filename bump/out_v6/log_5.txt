@@ -38,3 +38,6 @@ tile 3814: 74242 stars, 576 windows, max z 3.70, 366s
 tile 3686: 69748 stars, 576 windows, max z 2.93, 345s
 tile 11886: 121765 stars, 600 windows, max z 7.68, 440s
 tile 11941: 121735 stars, 579 windows, max z 3.45, 445s
+tile 11992: 127207 stars, 596 windows, max z 4.71, 402s
+tile 6124: 76757 stars, 594 windows, max z 4.80, 491s
+tile 6380: 83498 stars, 594 windows, max z 2.83, 391s
