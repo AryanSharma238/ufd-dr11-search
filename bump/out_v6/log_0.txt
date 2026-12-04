@@ -32,3 +32,5 @@ tile 12254: 138983 stars, 604 windows, max z 4.21, 515s
 tile 3058: 46414 stars, 581 windows, max z 5.06, 440s
 tile 4472: 40692 stars, 598 windows, max z 3.35, 456s
 tile 9985: 116182 stars, 576 windows, max z 12.47, 574s
+tile 9984: 89532 stars, 552 windows, max z 6.01, 453s
+tile 10114: 130415 stars, 566 windows, max z 13.71, 552s
