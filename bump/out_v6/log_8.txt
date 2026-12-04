@@ -8,3 +8,6 @@ tile 4676: 40159 stars, 572 windows, max z 3.88, 331s
 tile 4803: 37785 stars, 598 windows, max z 5.86, 334s
 tile 4557: 38151 stars, 598 windows, max z 5.78, 391s
 tile 4558: 42795 stars, 593 windows, max z 7.26, 431s
+tile 6619: 58161 stars, 572 windows, max z 3.45, 385s
+tile 6748: 59956 stars, 567 windows, max z 3.33, 424s
+tile 6876: 56577 stars, 594 windows, max z 4.02, 384s
