@@ -44,3 +44,5 @@ tile 6765: 86667 stars, 567 windows, max z 4.07, 446s
 tile 7021: 93918 stars, 572 windows, max z 3.52, 454s
 tile 12083: 181371 stars, 573 windows, max z 8.59, 537s
 tile 12041: 197346 stars, 568 windows, max z 4.51, 556s
+tile 9589: 104565 stars, 588 windows, max z 6.21, 585s
+tile 9717: 113103 stars, 583 windows, max z 9.10, 586s
