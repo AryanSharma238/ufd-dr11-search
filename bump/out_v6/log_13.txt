@@ -1,0 +1,4 @@
+job 13: 112 tiles
+tile 4421: 38806 stars, 576 windows, max z 8.00, 417s
+tile 4548: 39280 stars, 572 windows, max z 6.18, 362s
+tile 4549: 37866 stars, 598 windows, max z 4.03, 406s
