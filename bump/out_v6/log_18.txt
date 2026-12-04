@@ -62,3 +62,11 @@ tile 12195: 165033 stars, 598 windows, max z 10.75, 292s
 tile 3864: 71808 stars, 576 windows, max z 5.33, 251s
 tile 4764: 128219 stars, 494 windows, max z 7.40, 300s
 tile 11341: 406743 stars, 691 windows, max z 14.40, 283s
+tile 11252: 446326 stars, 717 windows, max z 16.21, 438s
+tile 11159: 492343 stars, 712 windows, max z 18.65, 466s
+tile 5152: 156633 stars, 340 windows, max z 23.86, 152s
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job6.py:28: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 5025 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
