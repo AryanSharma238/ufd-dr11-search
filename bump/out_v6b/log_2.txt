@@ -53,3 +53,5 @@ tile 7660: 1040063 stars, 756 windows, max z 4.29, 620s
 tile 7916: 816813 stars, 755 windows, max z 3.02, 552s
 tile 7788: 710803 stars, 754 windows, max z 3.36, 401s
 tile 6126: 544888 stars, 756 windows, max z 5.86, 619s
+tile 6382: 566441 stars, 754 windows, max z 8.75, 566s
+tile 6254: 588261 stars, 756 windows, max z 11.18, 529s
