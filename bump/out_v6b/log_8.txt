@@ -6,3 +6,5 @@ tile 8363: 1489508 stars, 758 windows, max z 9.37, 610s
 tile 8490: 1637931 stars, 760 windows, max z 21.35, 584s
 tile 8618: 1857793 stars, 760 windows, max z 20.03, 596s
 tile 8234: 1660489 stars, 753 windows, max z 10.56, 570s
+tile 8362: 1843561 stars, 758 windows, max z 6.59, 632s
+tile 8489: 2073391 stars, 760 windows, max z 6.15, 580s
