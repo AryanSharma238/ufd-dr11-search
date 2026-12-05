@@ -8,3 +8,4 @@ tile 4501: 555463 stars, 754 windows, max z 8.64, 630s
 tile 4628: 543058 stars, 756 windows, max z 3.59, 557s
 tile 4629: 594774 stars, 756 windows, max z 6.19, 545s
 tile 4885: 617921 stars, 755 windows, max z 5.34, 591s
+tile 12009: 2475243 stars, 754 windows, max z 9.05, 811s
