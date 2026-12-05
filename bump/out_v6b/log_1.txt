@@ -1,0 +1,2 @@
+job 1: 94 tiles
+tile 5056: 344516 stars, 756 windows, max z 6.06, 726s
