@@ -82,3 +82,5 @@ tile 4712: 757260 stars, 756 windows, max z 8.52, 753s
 tile 12155: 1088334 stars, 772 windows, max z 7.49, 1007s
 tile 12039: 1248578 stars, 776 windows, max z 9.00, 979s
 tile 8174: 978980 stars, 753 windows, max z 4.76, 903s
+tile 8430: 934481 stars, 760 windows, max z 3.76, 850s
+tile 8302: 950348 stars, 758 windows, max z 6.64, 762s
