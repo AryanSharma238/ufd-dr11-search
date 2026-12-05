@@ -1,2 +1,4 @@
 job 5: 113 tiles
 tile 11886: 1191710 stars, 752 windows, max z 9.64, 715s
+tile 11941: 1140673 stars, 751 windows, max z 4.28, 604s
+tile 11992: 1188672 stars, 749 windows, max z 7.23, 637s
