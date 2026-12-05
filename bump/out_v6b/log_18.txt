@@ -7,3 +7,4 @@ tile 10243: 1004715 stars, 753 windows, max z 9.82, 718s
 tile 10242: 906999 stars, 752 windows, max z 4.11, 538s
 tile 10369: 1192821 stars, 752 windows, max z 12.77, 642s
 tile 10368: 838251 stars, 751 windows, max z 8.88, 393s
+tile 9993: 1457705 stars, 754 windows, max z 16.39, 984s
