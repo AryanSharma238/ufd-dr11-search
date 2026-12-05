@@ -14,7 +14,7 @@ EXTRA = ["RA", "DEC", "TYPE", "FLUX_G", "FLUX_R", "FLUX_I", "FLUX_IVAR_G", "FLUX
 def box(ra, dec, h=0.6):
     cd = np.cos(np.radians(dec)); out = []
     names = {sweep.fname(int(5 * np.floor((a % 360) / 5)), int(5 * np.floor(d / 5)))
-             for a in (ra - h / cd, ra, ra + h / cd) for d in (dec - h, dec, dec + h)}
+             for a in np.linspace(ra - h / cd, ra + h / cd, 2 + int(2 * h / cd / 2.5)) for d in (dec - h, dec, dec + h)}   # dense RA sampling (near-pole fix)
     for nm in names:
         p = sweep._ensure(nm)
         if p is None: continue
@@ -43,8 +43,11 @@ def test(d):
     for rw in (2, 3, 4, 8):
         zb.append(window_z6(X, s.g.values, s.eg.values, np.where(s.rad < rw)[0], np.where((s.rad > 2 * rw) & (s.rad < 4 * rw))[0]))
     o["z_bump6_full"] = float(max(zb))
+    ebv = -2.5 * np.log10(d.MW_TRANSMISSION_G.clip(1e-3)) / 3.214   # SFD E(B-V) from the survey's own extinction column
+    o["ebv_win"] = float(np.nanmedian(ebv[W])); o["ebv_ring"] = float(np.nanmedian(ebv[R])); o["debv"] = o["ebv_win"] - o["ebv_ring"]
+    o["ring_coverage"] = float(np.histogram(np.degrees(np.arctan2(d.y[R], d.x[R])), np.arange(-180, 181, 30))[0].clip(0, 1).mean())
     o["G1"] = o["z_star"] > 3; o["G2"] = o["z_gal"] < max(3, o["z_star"]); o["G3"] = (abs(o["ddepth_mag"]) < 0.15) & (abs(o["dnobs"]) <= 1)
-    o["G4"] = o["z_bright"] > 2; o["G5"] = o["z_bump6_full"] > 4; o["PASS"] = all(o[k] for k in ("G1", "G2", "G3", "G4", "G5"))
+    o["G4"] = o["z_bright"] > 2; o["G5"] = o["z_bump6_full"] > 4; o["G6"] = (abs(o["debv"]) < 0.02) & (o["ring_coverage"] > 0.99); o["PASS"] = all(o[k] for k in ("G1", "G2", "G3", "G4", "G5", "G6"))
     return o
 if __name__ == "__main__":
     C = pd.read_csv(sys.argv[1]); rows = []

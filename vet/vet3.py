@@ -21,4 +21,5 @@ for name, ra, dec in T:
     ax[1].errorbar(0.5 * (rb[1:] + rb[:-1]), cnt / ar, np.sqrt(cnt) / ar, fmt="o"); ax[1].axhline(bg, ls="--", c="k"); ax[1].set(xlabel="arcmin", ylabel="stars/arcmin^2", title="radial profile")
     k = s.rad < 15; ax[2].scatter(s.x[k], s.y[k], s=1, c="k"); ax[2].scatter(w.x, w.y, s=2, c="r"); ax[2].set_aspect(1); ax[2].set(title=f"{ra:.3f} {dec:.3f}")
     fig.tight_layout(); fig.savefig(f"vet/v3_{name}.png", dpi=80); plt.close(fig)
+    o = vet2.test(d); print(name, {k: o[k] for k in ("z_star", "debv", "ebv_win", "ebv_ring", "ring_coverage", "G6", "PASS")}, flush=True)
     print(name, "window", len(w), "expected", round(len(g) / A, 1), "| DM scan (dm, n, exp, z):", best, flush=True)
