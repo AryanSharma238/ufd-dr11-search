@@ -10,3 +10,6 @@ tile 3278: 157534 stars, 755 windows, max z 3.92, 128s
 tile 5339: 195835 stars, 756 windows, max z 3.02, 229s
 tile 5083: 63878 stars, 756 windows, max z 0.00, 30s
 tile 11470: 1053456 stars, 755 windows, max z 12.00, 486s
+tile 11387: 892310 stars, 756 windows, max z 9.51, 455s
+tile 4069: 499575 stars, 753 windows, max z 3.75, 341s
+tile 3941: 410884 stars, 758 windows, max z 3.84, 246s
