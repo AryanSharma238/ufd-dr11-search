@@ -4,3 +4,4 @@ tile 4558: 320059 stars, 756 windows, max z 8.14, 660s
 tile 6363: 540024 stars, 754 windows, max z 5.91, 767s
 tile 6492: 526225 stars, 754 windows, max z 3.29, 705s
 tile 6107: 518045 stars, 756 windows, max z 3.33, 712s
+tile 6236: 535168 stars, 756 windows, max z 4.36, 699s
