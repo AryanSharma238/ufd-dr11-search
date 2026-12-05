@@ -1,0 +1,2 @@
+job 8: 90 tiles
+tile 10859: 3277320 stars, 756 windows, max z 27.26, 939s
