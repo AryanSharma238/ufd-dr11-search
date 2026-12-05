@@ -19,3 +19,6 @@ tile 9762: 77385 stars, 756 windows, max z 0.00, 188s
 tile 10279: 2108195 stars, 755 windows, max z 4.98, 512s
 tile 10023: 2132064 stars, 754 windows, max z 6.72, 516s
 tile 10403: 2304269 stars, 750 windows, max z 8.29, 440s
+tile 10151: 2301649 stars, 754 windows, max z 10.75, 353s
+tile 10278: 2559779 stars, 754 windows, max z 15.06, 347s
+tile 10150: 2830947 stars, 754 windows, max z 7.20, 464s
