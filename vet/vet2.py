@@ -48,6 +48,7 @@ def test(d):
     return o
 if __name__ == "__main__":
     C = pd.read_csv(sys.argv[1]); rows = []
+    if len(sys.argv) > 4: C = C.iloc[int(sys.argv[3])::int(sys.argv[4])]
     for _, c in C.iterrows():
         try: rows.append(dict(name=c["name"], ra=c.ra, dec=c.dec, **test(box(c.ra, c.dec))))
         except Exception as e: rows.append(dict(name=c["name"], ra=c.ra, dec=c.dec, error=repr(e)))

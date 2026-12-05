@@ -4,6 +4,7 @@ permissions: { contents: write }
 jobs:
   vet:
     runs-on: ubuntu-latest
+    strategy: {fail-fast: false, matrix: {job: [0,1,2,3,4,5,6,7,8,9]}}
     timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
@@ -12,6 +13,6 @@ jobs:
       - run: pip install -q numpy pandas scipy scikit-learn==1.9.1 healpy fitsio
       - env: { SWEEP_DIR: /tmp/sweeps, SWEEP_KEEP: "6" }
         run: |
-          python vet/vet2.py vet/vet2_input.csv vet/vet2_results.csv > vet/vet2_log.txt 2>&1 || true
+          python vet/vet2.py vet/vet2_input.csv vet/vet2_results_${{ matrix.job }}.csv ${{ matrix.job }} 10 > vet/vet2_log_${{ matrix.job }}.txt 2>&1 || true
           git config user.name vet-bot; git config user.email actions@users.noreply.github.com
-          git checkout -q -b vet2/${{ github.run_id }}; git add -f vet; git commit -qm vet2; git push -qf origin vet2/${{ github.run_id }}
+          git checkout -q -b vet2/${{ github.run_id }}-${{ matrix.job }}; git add -f vet; git commit -qm vet2; git push -qf origin vet2/${{ github.run_id }}-${{ matrix.job }}
