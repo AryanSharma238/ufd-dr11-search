@@ -2,3 +2,5 @@ job 12: 94 tiles
 tile 11300: 851903 stars, 755 windows, max z 4.10, 731s
 tile 11209: 822720 stars, 753 windows, max z 4.70, 652s
 tile 11114: 784069 stars, 753 windows, max z 6.83, 626s
+tile 3557: 630571 stars, 761 windows, max z 3.54, 550s
+tile 3429: 556841 stars, 762 windows, max z 3.70, 537s
