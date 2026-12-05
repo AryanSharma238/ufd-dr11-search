@@ -1,2 +1,3 @@
 job 10: 88 tiles
 tile 11997: 2838553 stars, 754 windows, max z 10.60, 975s
+tile 10488: 1186723 stars, 753 windows, max z 7.85, 958s
