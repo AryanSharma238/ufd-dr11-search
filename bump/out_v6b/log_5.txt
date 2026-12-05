@@ -19,3 +19,6 @@ tile 10082: 679420 stars, 754 windows, max z 3.70, 349s
 tile 11016: 872961 stars, 753 windows, max z 4.30, 483s
 tile 10913: 877512 stars, 753 windows, max z 9.16, 391s
 tile 11017: 1032505 stars, 756 windows, max z 3.32, 415s
+tile 10914: 1007305 stars, 756 windows, max z 3.62, 387s
+tile 10807: 1000933 stars, 753 windows, max z 9.48, 440s
+tile 3559: 723330 stars, 761 windows, max z 3.52, 434s
