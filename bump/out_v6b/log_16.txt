@@ -71,3 +71,4 @@ tile 10697: 1132457 stars, 754 windows, max z 12.72, 981s
 tile 10582: 1159752 stars, 752 windows, max z 9.42, 864s
 tile 10463: 1203994 stars, 752 windows, max z 10.65, 821s
 tile 10698: 1348505 stars, 753 windows, max z 12.16, 875s
+tile 10583: 1359665 stars, 751 windows, max z 3.91, 838s
