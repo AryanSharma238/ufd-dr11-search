@@ -6,3 +6,4 @@ tile 4163: 357120 stars, 753 windows, max z 3.86, 525s
 tile 3789: 361735 stars, 760 windows, max z 3.84, 546s
 tile 5339: 195835 stars, 756 windows, max z 3.02, 372s
 tile 5083: 63878 stars, 756 windows, max z 0.00, 37s
+tile 11470: 1053456 stars, 755 windows, max z 12.00, 844s
