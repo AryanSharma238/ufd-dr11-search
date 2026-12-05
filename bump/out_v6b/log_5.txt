@@ -14,3 +14,5 @@ tile 12163: 2155410 stars, 772 windows, max z 14.06, 735s
 tile 12129: 2569147 stars, 753 windows, max z 37.05, 659s
 tile 12050: 3059301 stars, 776 windows, max z 16.10, 704s
 tile 11957: 3391197 stars, 756 windows, max z 14.31, 697s
+tile 3858: 446258 stars, 760 windows, max z 5.70, 585s
+tile 3475: 447067 stars, 762 windows, max z 4.31, 499s
