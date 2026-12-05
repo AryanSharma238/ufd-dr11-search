@@ -7,3 +7,7 @@ tile 3357: 978797 stars, 755 windows, max z 10.04, 411s
 tile 3358: 1101020 stars, 755 windows, max z 9.69, 436s
 tile 10749: 4391501 stars, 749 windows, max z 19.94, 822s
 tile 10636: 4791883 stars, 753 windows, max z 13.59, 545s
+tile 10519: 5288024 stars, 752 windows, max z 24.68, 555s
+tile 10518: 4975320 stars, 753 windows, max z 23.67, 579s
+tile 3618: 58800 stars, 761 windows, max z 0.00, 52s
+tile 3491: 58321 stars, 762 windows, max z 0.00, 14s
