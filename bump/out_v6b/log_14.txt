@@ -58,3 +58,10 @@ Traceback (most recent call last):
     raise ValueError(
 ValueError: Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
 tile 8999: 2135754 stars, 755 windows, max z 8.62, 814s
+tile 8743: 1275502 stars, 761 windows, max z 11.86, 332s
+tile 8871: 1053030 stars, 762 windows, max z 6.91, 177s
+tile 8998: 1165852 stars, 755 windows, max z 0.00, 174s
+tile 8742: 151640 stars, 761 windows, max z 0.00, 208s
+tile 8870: 57230 stars, 762 windows, max z 0.00, 207s
+tile 5291: 528742 stars, 756 windows, max z 5.89, 152s
+tile 5418: 908655 stars, 756 windows, max z 16.78, 266s
