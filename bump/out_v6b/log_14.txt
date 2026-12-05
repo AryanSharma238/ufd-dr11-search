@@ -2,3 +2,6 @@ job 14: 95 tiles
 tile 3101: 888656 stars, 754 windows, max z 5.09, 353s
 tile 3102: 994928 stars, 754 windows, max z 3.41, 306s
 tile 3229: 885510 stars, 752 windows, max z 4.21, 365s
+tile 3230: 993327 stars, 752 windows, max z 7.18, 346s
+tile 3357: 978797 stars, 755 windows, max z 10.04, 411s
+tile 3358: 1101020 stars, 755 windows, max z 9.69, 436s
