@@ -50,3 +50,6 @@ tile 12130: 2447479 stars, 754 windows, max z 13.46, 510s
 tile 12092: 2933402 stars, 755 windows, max z 15.21, 623s
 tile 3474: 432445 stars, 762 windows, max z 4.26, 401s
 tile 3730: 436421 stars, 760 windows, max z 5.17, 355s
+tile 3857: 435362 stars, 760 windows, max z 5.12, 340s
+tile 11848: 3452029 stars, 741 windows, max z 12.17, 554s
+tile 2966: 494400 stars, 757 windows, max z 3.33, 252s
