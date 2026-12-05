@@ -1,0 +1,4 @@
+job 10: 88 tiles
+tile 3651: 415590 stars, 760 windows, max z 4.96, 641s
+tile 3021: 246494 stars, 754 windows, max z 3.25, 245s
+tile 3022: 79754 stars, 754 windows, max z 0.00, 8s
