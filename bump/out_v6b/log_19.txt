@@ -77,3 +77,4 @@ tile 3177: 633107 stars, 752 windows, max z 9.90, 756s
 tile 3048: 644620 stars, 754 windows, max z 10.80, 683s
 tile 3304: 668465 stars, 755 windows, max z 5.16, 720s
 tile 3176: 705888 stars, 752 windows, max z 2.91, 717s
+tile 11475: 1902160 stars, 750 windows, max z 12.12, 981s
