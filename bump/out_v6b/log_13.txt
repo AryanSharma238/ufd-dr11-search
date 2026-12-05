@@ -27,3 +27,5 @@ tile 6749: 369290 stars, 756 windows, max z 3.39, 635s
 tile 6877: 331681 stars, 756 windows, max z 3.73, 145s
 tile 10337: 704543 stars, 751 windows, max z 6.90, 819s
 tile 10210: 688166 stars, 752 windows, max z 3.68, 734s
+tile 9954: 687587 stars, 754 windows, max z 4.93, 668s
+tile 10083: 714744 stars, 754 windows, max z 6.19, 701s
