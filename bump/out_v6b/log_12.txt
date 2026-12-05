@@ -1,0 +1,2 @@
+job 12: 94 tiles
+tile 11300: 851903 stars, 755 windows, max z 4.10, 731s
