@@ -1,0 +1,29 @@
+name: dbg-v6b
+on:
+  workflow_dispatch: {}
+permissions: {contents: write, actions: write}
+concurrency: {group: bump, cancel-in-progress: true}
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    strategy:
+      fail-fast: false
+      matrix: {job: [0]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q numpy pandas scipy scikit-learn healpy fitsio
+      - name: Scan (pushes partial results every 20 min)
+        env: {SWEEP_DIR: /tmp/sweeps, SWEEP_KEEP: "9", OMP_NUM_THREADS: "4"}
+        run: |
+          git config user.name "bump-bot"; git config user.email "actions@users.noreply.github.com"
+          B=dbg/${{ github.run_id }}-${{ matrix.job }}; git checkout -q -b $B
+          python bump/scan_job6.py 0 1 run2/dr11/dbg.json bump/dbg > /tmp/log.txt 2>&1 &
+          P=$!
+          while kill -0 $P 2>/dev/null; do
+            sleep 1200; cp /tmp/log.txt bump/dbg/log_${{ matrix.job }}.txt
+            git add -f bump/dbg; git commit -qm partial || true; git push -qf origin $B || true
+          done
+          cp /tmp/log.txt bump/dbg/log_${{ matrix.job }}.txt; git add -f bump/dbg; git commit -qm final || true; git push -qf origin $B

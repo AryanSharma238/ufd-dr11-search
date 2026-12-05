@@ -21,7 +21,11 @@ for t in mine:
     try:
         import healpy as hp
         nb = [int(x) for x in hp.get_all_neighbours(32, int(t)) if x >= 0]          # v6b: pad with the 8 neighbour tiles so every ring is complete
-        parts = [sweep.tile_stars(tt, noi=n, gmax=24.5, tile_of=tiles.tile_of) for tt in [t] + nb for n in (False, True)]
+        parts = []
+        for tt in [t] + nb:
+            for n in (False, True):
+                try: parts.append(sweep.tile_stars(tt, noi=n, gmax=24.5, tile_of=tiles.tile_of))
+                except Exception as e: print(f"  tile {t}: neighbour {tt} noi={n} skipped: {e!r}", flush=True)
         d = pd.concat([p for p in parts if p is not None], ignore_index=True)
         d = d[(d.g < 24.5) & (d.r < 24.5)]
         d = d[(d.maskbits.astype(int) & (2 | 2048)) == 0]   # v2: drop BRIGHT (bit 1) and MEDIUM (bit 11) bright-star zones
@@ -38,4 +42,4 @@ for t in mine:
         pd.DataFrame(R, columns=["ra", "dec", "z", "n_window"]).assign(tile=t, ra=lambda x: x.ra % 360).to_csv(f, index=False)
         print(f"tile {t}: {len(d)} stars, {len(R)} windows, max z {R[:,2].max() if len(R) else 0:.2f}, {time.time()-t0:.0f}s", flush=True)
     except Exception as e:
-        print(f"tile {t} ERROR {e}", flush=True)
+        import traceback; print(f"tile {t} ERROR {e}", flush=True); traceback.print_exc(); sys.stdout.flush()
