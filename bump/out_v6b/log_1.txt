@@ -7,3 +7,4 @@ job 1: 94 tiles
   tile 5056: neighbour 5183 noi=True skipped: URLError(TimeoutError('timed out'))
   tile 5056: neighbour 4928 noi=False skipped: URLError(TimeoutError('timed out'))
   tile 5056: neighbour 4928 noi=True skipped: URLError(TimeoutError('timed out'))
+  tile 5056: neighbour 4800 noi=False skipped: URLError(TimeoutError('timed out'))
