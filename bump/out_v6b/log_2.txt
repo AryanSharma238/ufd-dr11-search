@@ -1,3 +1,5 @@
 job 2: 103 tiles
 tile 9988: 1128505 stars, 754 windows, max z 7.46, 988s
 tile 9989: 1215255 stars, 754 windows, max z 9.88, 874s
+tile 10117: 1332682 stars, 754 windows, max z 11.03, 853s
+tile 10244: 1277970 stars, 753 windows, max z 14.92, 882s
