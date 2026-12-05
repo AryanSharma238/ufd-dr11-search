@@ -1,3 +1,6 @@
 job 0: 93 tiles
 tile 8799: 607692 stars, 762 windows, max z 3.27, 580s
 tile 8927: 638358 stars, 755 windows, max z 3.43, 457s
+tile 8671: 657703 stars, 761 windows, max z 3.86, 434s
+tile 8800: 693923 stars, 762 windows, max z 4.01, 436s
+tile 3428: 208712 stars, 762 windows, max z 3.28, 140s
