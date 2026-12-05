@@ -5,3 +5,6 @@ tile 4803: 339996 stars, 755 windows, max z 4.22, 495s
 tile 4557: 361364 stars, 756 windows, max z 6.72, 585s
 tile 4558: 320059 stars, 756 windows, max z 8.14, 518s
 tile 6619: 516321 stars, 755 windows, max z 3.21, 598s
+tile 6748: 496200 stars, 756 windows, max z 6.92, 528s
+tile 6876: 449739 stars, 756 windows, max z 3.65, 539s
+tile 7004: 486399 stars, 756 windows, max z 4.96, 452s
