@@ -13,3 +13,6 @@ tile 5723: 420581 stars, 754 windows, max z 4.28, 331s
 tile 5467: 337710 stars, 756 windows, max z 3.84, 307s
 tile 10081: 628815 stars, 754 windows, max z 3.84, 487s
 tile 10336: 655350 stars, 751 windows, max z 5.46, 414s
+tile 10209: 641904 stars, 753 windows, max z 5.54, 356s
+tile 9953: 660202 stars, 754 windows, max z 6.26, 386s
+tile 10082: 679420 stars, 754 windows, max z 3.70, 349s
