@@ -8,3 +8,4 @@ tile 9574: 1567117 stars, 753 windows, max z 12.78, 932s
 tile 3433: 645043 stars, 762 windows, max z 5.89, 767s
 tile 3689: 685528 stars, 760 windows, max z 6.08, 765s
 tile 3560: 711519 stars, 761 windows, max z 4.48, 778s
+tile 3432: 732666 stars, 762 windows, max z 3.55, 799s
