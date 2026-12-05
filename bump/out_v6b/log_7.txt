@@ -9,3 +9,5 @@ tile 12005: 2919057 stars, 757 windows, max z 20.63, 987s
 tile 2961: 395351 stars, 757 windows, max z 3.29, 546s
 tile 2962: 394724 stars, 757 windows, max z 4.16, 488s
 tile 3088: 410436 stars, 754 windows, max z 3.37, 491s
+tile 3089: 425222 stars, 754 windows, max z 3.01, 479s
+tile 3217: 420971 stars, 752 windows, max z 3.63, 564s
