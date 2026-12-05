@@ -9,3 +9,10 @@ tile 3740: 914805 stars, 760 windows, max z 6.79, 396s
 tile 10748: 5075490 stars, 747 windows, max z 14.08, 894s
 tile 10635: 5077719 stars, 751 windows, max z 22.43, 562s
 tile 10747: 3780389 stars, 754 windows, max z 29.37, 472s
+tile 10634: 3398858 stars, 754 windows, max z 37.05, 323s
+tile 4128: 1011518 stars, 753 windows, max z 7.73, 514s
+tile 4001: 568261 stars, 758 windows, max z 5.51, 247s
+tile 4384: 959373 stars, 755 windows, max z 7.33, 244s
+tile 4257: 582349 stars, 753 windows, max z 4.07, 120s
+tile 4129: 334425 stars, 753 windows, max z 0.00, 18s
+tile 4002: 94014 stars, 758 windows, max z 0.00, 19s
