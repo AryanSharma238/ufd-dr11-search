@@ -30,3 +30,5 @@ tile 11426: 3512207 stars, 752 windows, max z 19.57, 822s
 tile 5664: 2762568 stars, 755 windows, max z 15.14, 649s
 tile 11729: 1539554 stars, 751 windows, max z 20.30, 725s
 tile 7463: 29483 stars, 755 windows, max z 0.00, 307s
+tile 6956: 1639883 stars, 756 windows, max z 9.69, 792s
+tile 7084: 1741172 stars, 756 windows, max z 3.47, 730s
