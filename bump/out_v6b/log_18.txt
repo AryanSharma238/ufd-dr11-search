@@ -18,3 +18,4 @@ tile 7406: 807133 stars, 755 windows, max z 3.31, 832s
 tile 7278: 826874 stars, 755 windows, max z 4.24, 793s
 tile 7149: 848950 stars, 756 windows, max z 5.63, 857s
 tile 7534: 902322 stars, 756 windows, max z 4.30, 826s
+tile 7405: 927034 stars, 755 windows, max z 3.61, 816s
