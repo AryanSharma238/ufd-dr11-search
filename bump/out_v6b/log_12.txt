@@ -14,3 +14,5 @@ tile 4382: 1637660 stars, 755 windows, max z 5.27, 693s
 tile 3997: 1123148 stars, 758 windows, max z 3.58, 710s
 tile 3998: 1289838 stars, 758 windows, max z 6.74, 669s
 tile 4125: 1259671 stars, 753 windows, max z 3.60, 676s
+tile 4253: 1222380 stars, 753 windows, max z 3.91, 648s
+tile 4381: 1399571 stars, 755 windows, max z 12.26, 665s
