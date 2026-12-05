@@ -72,3 +72,6 @@ tile 8307: 702192 stars, 758 windows, max z 3.60, 365s
 tile 8178: 682099 stars, 753 windows, max z 3.62, 338s
 tile 8563: 737429 stars, 760 windows, max z 3.73, 335s
 tile 8434: 726097 stars, 760 windows, max z 4.63, 327s
+tile 10002: 2892810 stars, 754 windows, max z 18.63, 624s
+tile 10131: 3345179 stars, 754 windows, max z 16.45, 397s
+tile 10258: 3384216 stars, 753 windows, max z 32.92, 368s
