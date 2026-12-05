@@ -18,3 +18,4 @@ tile 5534: 1733676 stars, 756 windows, max z 9.40, 702s
 tile 5917: 1825422 stars, 754 windows, max z 15.72, 651s
 tile 12012: 1617005 stars, 745 windows, max z 8.37, 774s
 tile 11963: 1714085 stars, 747 windows, max z 9.04, 723s
+tile 10751: 3073659 stars, 753 windows, max z 16.10, 1001s
