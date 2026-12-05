@@ -1,0 +1,29 @@
+name: vet-iso
+on: {workflow_dispatch: {}}
+permissions: {contents: write}
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy: {fail-fast: false, matrix: {job: [0]}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q -r requirements.lock ugali==1.9.0 six scikit-learn==1.9.1 fitsio healpy
+      - id: iso
+        uses: actions/cache@v4
+        with: {path: /tmp/parsec, key: parsec-bressan2012-8cb69e9d}
+      - if: steps.iso.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p /tmp/parsec && cd /tmp/parsec
+          curl -sSL -o iso.tgz https://github.com/DarkEnergySurvey/ugali/releases/download/v1.9.0/ugali-des-bressan2012.tar.gz
+          echo "8cb69e9d497fd82bee5112b40206aeb2ce00796ef8a3e79e31595da91f124325  iso.tgz" | sha256sum -c
+          tar -xzf iso.tgz && rm iso.tgz
+      - name: Run calibration + fakes (saves every 20 min)
+      - name: Score survivors
+        env: {UGALIDIR: /tmp/parsec, SWEEP: "1", SWEEP_DIR: /tmp/sweeps, SWEEP_KEEP: "3", OUT: /tmp/iso_out}
+        run: |
+          python vet/iso.py > vet/iso_log.txt 2>&1 || true
+          git config user.name vet-bot; git config user.email actions@users.noreply.github.com
+          git checkout -q -b vetiso/${{ github.run_id }}; git add -f vet; git commit -qm iso; git push -qf origin vetiso/${{ github.run_id }}
