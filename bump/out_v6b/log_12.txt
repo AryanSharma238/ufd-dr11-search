@@ -3,3 +3,4 @@ tile 9109: 2529858 stars, 752 windows, max z 14.15, 940s
 tile 9236: 2449486 stars, 754 windows, max z 6.65, 726s
 tile 9237: 2949389 stars, 754 windows, max z 15.29, 682s
 tile 9365: 2780160 stars, 757 windows, max z 6.28, 779s
+tile 9492: 2315727 stars, 755 windows, max z 13.36, 745s
