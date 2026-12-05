@@ -17,3 +17,5 @@ tile 3742: 129976 stars, 576 windows, max z 9.77, 606s
 tile 3869: 128154 stars, 576 windows, max z 3.47, 586s
 tile 3614: 132482 stars, 576 windows, max z 5.42, 647s
 tile 11064: 333947 stars, 697 windows, max z 27.07, 642s
+tile 10963: 362663 stars, 673 windows, max z 37.05, 729s
+tile 10858: 449754 stars, 673 windows, max z 21.10, 801s
