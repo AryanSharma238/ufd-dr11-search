@@ -21,3 +21,5 @@ tile 11963: 1714085 stars, 747 windows, max z 9.04, 723s
 tile 10751: 3073659 stars, 753 windows, max z 16.10, 1001s
 tile 10638: 3369569 stars, 755 windows, max z 15.16, 834s
 tile 10521: 3713247 stars, 752 windows, max z 10.07, 815s
+tile 10750: 3654830 stars, 755 windows, max z 20.17, 1093s
+tile 10637: 4071443 stars, 751 windows, max z 15.16, 932s
