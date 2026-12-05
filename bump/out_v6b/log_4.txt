@@ -1,0 +1,3 @@
+job 4: 117 tiles
+tile 3532: 381695 stars, 761 windows, max z 3.49, 524s
+tile 3660: 363035 stars, 760 windows, max z 3.80, 514s
