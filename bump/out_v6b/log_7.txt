@@ -14,3 +14,5 @@ tile 8417: 912044 stars, 760 windows, max z 5.64, 841s
 tile 8546: 949086 stars, 760 windows, max z 3.25, 848s
 tile 8161: 833558 stars, 753 windows, max z 7.47, 790s
 tile 8290: 950705 stars, 758 windows, max z 3.82, 786s
+tile 9444: 1301265 stars, 755 windows, max z 11.05, 936s
+tile 9188: 1416016 stars, 754 windows, max z 5.05, 892s
