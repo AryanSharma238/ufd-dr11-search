@@ -5,3 +5,6 @@ tile 10254: 2691757 stars, 752 windows, max z 18.39, 668s
 tile 10379: 2717068 stars, 750 windows, max z 11.34, 672s
 tile 12241: 1293542 stars, 754 windows, max z 7.38, 925s
 tile 4501: 555463 stars, 754 windows, max z 8.64, 630s
+tile 4628: 543058 stars, 756 windows, max z 3.59, 557s
+tile 4629: 594774 stars, 756 windows, max z 6.19, 545s
+tile 4885: 617921 stars, 755 windows, max z 5.34, 591s
