@@ -61,3 +61,8 @@ tile 11163: 2083016 stars, 757 windows, max z 6.33, 498s
 tile 10024: 1765781 stars, 754 windows, max z 4.36, 658s
 tile 10404: 1919380 stars, 752 windows, max z 6.93, 476s
 tile 10152: 1908940 stars, 754 windows, max z 6.37, 470s
+tile 5932: 1144284 stars, 754 windows, max z 4.25, 545s
+tile 6060: 971917 stars, 756 windows, max z 6.28, 330s
+tile 5676: 935434 stars, 755 windows, max z 6.91, 381s
+tile 5804: 1087660 stars, 754 windows, max z 6.69, 208s
+tile 5931: 1005101 stars, 754 windows, max z 3.43, 79s
