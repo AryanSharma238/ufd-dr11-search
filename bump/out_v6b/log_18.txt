@@ -21,3 +21,5 @@ tile 3412 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1
   ret = ret.dtype.type(ret / rcount)
 tile 3538 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
 tile 9568: 613130 stars, 753 windows, max z 3.71, 599s
+tile 8930: 947917 stars, 755 windows, max z 3.80, 616s
+tile 8674: 1029501 stars, 761 windows, max z 3.96, 590s
