@@ -19,3 +19,5 @@ tile 3475: 447067 stars, 762 windows, max z 4.31, 499s
 tile 3476: 470760 stars, 762 windows, max z 4.84, 536s
 tile 3602: 441649 stars, 761 windows, max z 7.25, 563s
 tile 3603: 460979 stars, 761 windows, max z 4.27, 497s
+tile 3731: 454142 stars, 760 windows, max z 4.83, 509s
+tile 3732: 479666 stars, 760 windows, max z 5.94, 516s
