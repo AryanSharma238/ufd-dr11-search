@@ -1,0 +1,5 @@
+job 12: 94 tiles
+tile 2883: 453153 stars, 757 windows, max z 4.76, 304s
+tile 2884: 440064 stars, 757 windows, max z 3.89, 266s
+tile 2893: 228573 stars, 757 windows, max z 3.71, 246s
+tile 2894: 101831 stars, 757 windows, max z 2.15, 17s
