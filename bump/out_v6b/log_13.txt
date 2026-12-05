@@ -33,3 +33,4 @@ tile 10937: 1893352 stars, 754 windows, max z 11.85, 766s
 tile 12271: 1240035 stars, 758 windows, max z 4.05, 1127s
 tile 12006: 3425893 stars, 754 windows, max z 22.40, 896s
 tile 11956: 2719695 stars, 758 windows, max z 13.64, 825s
+tile 9108: 2080414 stars, 752 windows, max z 5.38, 964s
