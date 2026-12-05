@@ -5,3 +5,6 @@ tile 3520: 434525 stars, 761 windows, max z 2.97, 313s
 tile 3521: 431904 stars, 761 windows, max z 4.54, 398s
 tile 3648: 421688 stars, 760 windows, max z 3.41, 356s
 tile 3649: 419661 stars, 760 windows, max z 4.17, 371s
+tile 3776: 410779 stars, 760 windows, max z 4.17, 333s
+tile 3903: 418924 stars, 760 windows, max z 4.41, 374s
+tile 3394: 454071 stars, 762 windows, max z 8.25, 488s
