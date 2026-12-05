@@ -1,0 +1,2 @@
+job 11: 97 tiles
+tile 4637: 1469709 stars, 756 windows, max z 5.71, 732s
