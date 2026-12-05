@@ -32,3 +32,5 @@ tile 9718: 700176 stars, 756 windows, max z 3.40, 443s
 tile 9847: 757092 stars, 755 windows, max z 2.48, 142s
 tile 9846: 1020812 stars, 755 windows, max z 3.89, 549s
 tile 9725: 777647 stars, 756 windows, max z 4.55, 621s
+tile 9854: 830022 stars, 755 windows, max z 3.85, 555s
+tile 9853: 835107 stars, 755 windows, max z 3.95, 539s
