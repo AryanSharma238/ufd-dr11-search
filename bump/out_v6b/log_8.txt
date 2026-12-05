@@ -16,3 +16,5 @@ tile 8673: 893896 stars, 761 windows, max z 8.48, 544s
 tile 8802: 919410 stars, 762 windows, max z 3.46, 544s
 tile 9700: 1162939 stars, 756 windows, max z 37.05, 452s
 tile 9829: 1222007 stars, 755 windows, max z 6.93, 445s
+tile 12253: 1056434 stars, 754 windows, max z 3.61, 867s
+tile 7275: 753527 stars, 755 windows, max z 7.70, 586s
