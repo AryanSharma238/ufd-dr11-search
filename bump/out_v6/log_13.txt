@@ -69,3 +69,13 @@ tile 4783 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1
 tile 4527 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
 tile 3381 ERROR window shape cannot be larger than input array shape
 tile 3380: 87204 stars, 360 windows, max z 9.82, 152s
+tile 3253: 14639 stars, 195 windows, max z 2.12, 49s
+tile 3125: 37764 stars, 198 windows, max z 3.55, 112s
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job6.py:28: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 3124 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+tile 5564: 45616 stars, 594 windows, max z 3.76, 329s
+tile 5691: 46999 stars, 576 windows, max z 5.00, 243s
+tile 5692: 42098 stars, 594 windows, max z 11.70, 302s
