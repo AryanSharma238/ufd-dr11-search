@@ -14,3 +14,4 @@ tile 3613: 1058589 stars, 761 windows, max z 3.53, 717s
 tile 3741: 1039421 stars, 760 windows, max z 3.54, 685s
 tile 3486: 1083679 stars, 762 windows, max z 9.03, 731s
 tile 3742: 1174420 stars, 760 windows, max z 10.21, 748s
+tile 3869: 1150299 stars, 760 windows, max z 2.84, 715s
