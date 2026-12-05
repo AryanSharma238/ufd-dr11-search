@@ -11,3 +11,50 @@ tile 10519: 5288024 stars, 752 windows, max z 24.68, 555s
 tile 10518: 4975320 stars, 753 windows, max z 23.67, 579s
 tile 3618: 58800 stars, 761 windows, max z 0.00, 52s
 tile 3491: 58321 stars, 762 windows, max z 0.00, 14s
+tile 3874: 29520 stars, 760 windows, max z 0.00, 50s
+tile 3747: 25 stars, 760 windows, max z 0.00, 5s
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job6.py:34: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 3619 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+Traceback (most recent call last):
+  File "/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job6.py", line 41, in <module>
+    R = scan(ra_u, d.dec.values, X, step=4/60, rw=3/60, r0=6/60, r1=15/60, centres=grid, g=d.g.values, eg=d.eg.values)  # v6 depth-matched
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/cwola.py", line 30, in scan
+    T = BallTree(np.radians(np.c_[dec, ra]), metric="haversine")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "sklearn/neighbors/_binary_tree.pxi", line 892, in sklearn.neighbors._ball_tree.BinaryTree64.__init__
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/utils/validation.py", line 1113, in check_array
+    raise ValueError(
+ValueError: Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+tile 3492 ERROR No objects to concatenate
+Traceback (most recent call last):
+  File "/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job6.py", line 29, in <module>
+    d = pd.concat([p for p in parts if p is not None], ignore_index=True)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/reshape/concat.py", line 426, in concat
+    objs, keys, ndims = _clean_keys_and_objs(objs, keys)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/reshape/concat.py", line 842, in _clean_keys_and_objs
+    raise ValueError("No objects to concatenate")
+ValueError: No objects to concatenate
+tile 3875: 165129 stars, 760 windows, max z 0.00, 15s
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job6.py:34: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 3748 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+Traceback (most recent call last):
+  File "/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job6.py", line 41, in <module>
+    R = scan(ra_u, d.dec.values, X, step=4/60, rw=3/60, r0=6/60, r1=15/60, centres=grid, g=d.g.values, eg=d.eg.values)  # v6 depth-matched
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/cwola.py", line 30, in scan
+    T = BallTree(np.radians(np.c_[dec, ra]), metric="haversine")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "sklearn/neighbors/_binary_tree.pxi", line 892, in sklearn.neighbors._ball_tree.BinaryTree64.__init__
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/utils/validation.py", line 1113, in check_array
+    raise ValueError(
+ValueError: Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+tile 8999: 2135754 stars, 755 windows, max z 8.62, 814s
