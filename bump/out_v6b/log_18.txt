@@ -78,3 +78,5 @@ tile 10258: 3384216 stars, 753 windows, max z 32.92, 368s
 tile 12195: 1460153 stars, 755 windows, max z 9.89, 534s
 tile 3864: 658236 stars, 760 windows, max z 7.14, 408s
 tile 4764: 1202457 stars, 756 windows, max z 8.11, 467s
+tile 11341: 3792199 stars, 749 windows, max z 19.86, 576s
+tile 11252: 4145542 stars, 751 windows, max z 15.02, 431s
