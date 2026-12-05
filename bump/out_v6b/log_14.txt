@@ -3,3 +3,6 @@ tile 4292: 345759 stars, 755 windows, max z 5.28, 352s
 tile 3407: 76192 stars, 762 windows, max z 1.88, 38s
 tile 7517: 521367 stars, 756 windows, max z 4.09, 381s
 tile 7261: 530825 stars, 755 windows, max z 4.86, 333s
+tile 7389: 539814 stars, 755 windows, max z 3.57, 307s
+tile 7518: 545517 stars, 756 windows, max z 3.57, 329s
+tile 7133: 417709 stars, 756 windows, max z 3.79, 315s
