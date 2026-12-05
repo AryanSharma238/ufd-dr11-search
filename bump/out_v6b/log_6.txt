@@ -19,3 +19,7 @@ tile 3046: 702203 stars, 754 windows, max z 3.99, 326s
 tile 3302: 659467 stars, 755 windows, max z 3.78, 318s
 tile 3174: 631064 stars, 752 windows, max z 3.34, 312s
 tile 11765: 1359398 stars, 754 windows, max z 4.27, 442s
+tile 11698: 1344163 stars, 754 windows, max z 3.89, 385s
+tile 11828: 1348036 stars, 748 windows, max z 4.15, 384s
+tile 5612: 620152 stars, 755 windows, max z 2.96, 374s
+tile 5484: 635940 stars, 756 windows, max z 3.83, 353s
