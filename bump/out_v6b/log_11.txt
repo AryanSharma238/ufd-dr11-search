@@ -1,0 +1,7 @@
+job 11: 97 tiles
+tile 3139: 465433 stars, 752 windows, max z 3.54, 308s
+tile 3266: 462432 stars, 755 windows, max z 4.34, 286s
+tile 3021: 246494 stars, 754 windows, max z 3.25, 155s
+tile 3022: 79754 stars, 754 windows, max z 0.00, 6s
+tile 3149: 382121 stars, 752 windows, max z 2.60, 225s
+tile 3150: 217858 stars, 752 windows, max z 4.02, 166s
