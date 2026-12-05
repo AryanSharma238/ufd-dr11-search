@@ -5,3 +5,4 @@ tile 10726: 1475524 stars, 753 windows, max z 37.05, 297s
 tile 7308: 589205 stars, 755 windows, max z 6.26, 645s
 tile 9232: 1281997 stars, 754 windows, max z 3.99, 776s
 tile 12165: 1801203 stars, 758 windows, max z 10.74, 844s
+tile 12132: 1993269 stars, 762 windows, max z 10.39, 744s
