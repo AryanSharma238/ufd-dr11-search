@@ -79,3 +79,4 @@ tile 3124 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1
 tile 5564: 45616 stars, 594 windows, max z 3.76, 329s
 tile 5691: 46999 stars, 576 windows, max z 5.00, 243s
 tile 5692: 42098 stars, 594 windows, max z 11.70, 302s
+tile 5820: 42017 stars, 572 windows, max z 10.82, 218s
