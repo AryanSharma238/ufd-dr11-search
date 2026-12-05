@@ -8,3 +8,5 @@ tile 6619: 516321 stars, 755 windows, max z 3.21, 598s
 tile 6748: 496200 stars, 756 windows, max z 6.92, 528s
 tile 6876: 449739 stars, 756 windows, max z 3.65, 539s
 tile 7004: 486399 stars, 756 windows, max z 4.96, 452s
+tile 8928: 719644 stars, 755 windows, max z 3.58, 638s
+tile 8672: 753278 stars, 761 windows, max z 4.04, 551s
