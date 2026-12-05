@@ -1,0 +1,4 @@
+job 5: 113 tiles
+tile 3136: 488202 stars, 752 windows, max z 3.92, 368s
+tile 3264: 467051 stars, 755 windows, max z 3.14, 313s
+tile 3391: 471936 stars, 755 windows, max z 4.54, 331s
