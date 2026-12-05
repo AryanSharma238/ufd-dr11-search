@@ -1,0 +1,2 @@
+job 3: 119 tiles
+tile 11886: 1191710 stars, 752 windows, max z 9.64, 930s
