@@ -46,3 +46,6 @@ tile 8032: 642622 stars, 753 windows, max z 3.81, 538s
 tile 2916: 7829 stars, 757 windows, max z 0.00, 23s
 tile 5095: 690322 stars, 756 windows, max z 4.30, 619s
 tile 4967: 593091 stars, 755 windows, max z 3.26, 540s
+tile 5351: 566863 stars, 756 windows, max z 3.38, 504s
+tile 2921: 544598 stars, 757 windows, max z 4.41, 421s
+tile 2920: 604563 stars, 757 windows, max z 5.05, 360s
