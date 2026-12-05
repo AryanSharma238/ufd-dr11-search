@@ -11,3 +11,5 @@ tile 9075: 778798 stars, 752 windows, max z 4.23, 718s
 tile 9203: 696505 stars, 754 windows, max z 3.50, 580s
 tile 9332: 685449 stars, 757 windows, max z 2.71, 258s
 tile 9202: 937537 stars, 754 windows, max z 9.62, 707s
+tile 9331: 939660 stars, 757 windows, max z 4.12, 660s
+tile 9459: 926333 stars, 755 windows, max z 6.82, 676s
