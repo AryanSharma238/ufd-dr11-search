@@ -2,3 +2,7 @@ job 3: 103 tiles
 tile 4160: 399069 stars, 753 windows, max z 4.31, 412s
 tile 4288: 382996 stars, 755 windows, max z 4.96, 301s
 tile 3905: 402675 stars, 758 windows, max z 5.29, 333s
+tile 3906: 394103 stars, 758 windows, max z 5.65, 327s
+tile 4032: 403480 stars, 753 windows, max z 3.63, 260s
+tile 4033: 387253 stars, 753 windows, max z 4.86, 268s
+tile 4161: 385391 stars, 753 windows, max z 4.46, 328s
