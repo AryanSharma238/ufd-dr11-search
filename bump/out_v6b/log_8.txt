@@ -84,3 +84,5 @@ tile 3123: 150944 stars, 754 windows, max z 2.54, 27s
 tile 3122: 19755 stars, 754 windows, max z 0.00, 5s
 tile 4794: 463541 stars, 756 windows, max z 5.12, 566s
 tile 4921: 450495 stars, 755 windows, max z 7.30, 496s
+tile 4922: 441635 stars, 755 windows, max z 5.33, 512s
+tile 4539: 464816 stars, 754 windows, max z 5.62, 493s
