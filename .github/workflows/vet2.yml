@@ -1,0 +1,17 @@
+name: vet2-full-data
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  vet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q numpy pandas scipy scikit-learn==1.9.1 healpy fitsio
+      - env: { SWEEP_DIR: /tmp/sweeps, SWEEP_KEEP: "6" }
+        run: |
+          python vet/vet2.py vet/vet2_input.csv vet/vet2_results.csv > vet/vet2_log.txt 2>&1 || true
+          git config user.name vet-bot; git config user.email actions@users.noreply.github.com
+          git checkout -q -b vet2/${{ github.run_id }}; git add -f vet; git commit -qm vet2; git push -qf origin vet2/${{ github.run_id }}
