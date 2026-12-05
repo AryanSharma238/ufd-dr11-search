@@ -13,3 +13,6 @@ tile 11585: 2266695 stars, 767 windows, max z 11.76, 644s
 tile 11508: 2628687 stars, 766 windows, max z 12.80, 606s
 tile 11427: 2861388 stars, 768 windows, max z 12.80, 666s
 tile 9892: 2391474 stars, 755 windows, max z 14.36, 1131s
+tile 9636: 1270047 stars, 753 windows, max z 0.00, 487s
+tile 9763: 927064 stars, 756 windows, max z 0.00, 382s
+tile 9891: 1138744 stars, 755 windows, max z 0.00, 276s
