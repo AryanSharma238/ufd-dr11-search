@@ -36,3 +36,5 @@ tile 5864: 664675 stars, 754 windows, max z 5.07, 616s
 tile 5736: 513202 stars, 754 windows, max z 2.74, 471s
 tile 3049: 596579 stars, 754 windows, max z 6.33, 620s
 tile 3305: 609917 stars, 755 windows, max z 7.27, 575s
+tile 11307: 1436906 stars, 754 windows, max z 15.72, 607s
+tile 10481: 1813269 stars, 747 windows, max z 7.26, 743s
