@@ -1,0 +1,4 @@
+job 0: 93 tiles
+tile 11906: 3338750 stars, 752 windows, max z 8.87, 581s
+tile 2968: 523785 stars, 757 windows, max z 3.52, 267s
+tile 2969: 551978 stars, 757 windows, max z 3.37, 205s
