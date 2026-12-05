@@ -1,3 +1,5 @@
 job 8: 90 tiles
 tile 4675: 349299 stars, 756 windows, max z 5.09, 552s
 tile 4676: 343849 stars, 756 windows, max z 4.30, 521s
+tile 4803: 339996 stars, 755 windows, max z 4.22, 495s
+tile 4557: 361364 stars, 756 windows, max z 6.72, 585s
