@@ -2,3 +2,5 @@ job 0: 101 tiles
 tile 3914: 360639 stars, 758 windows, max z 4.11, 635s
 tile 3915: 347844 stars, 758 windows, max z 4.93, 643s
 tile 4041: 365100 stars, 753 windows, max z 8.44, 658s
+tile 4042: 351870 stars, 753 windows, max z 6.66, 656s
+tile 4170: 356260 stars, 753 windows, max z 6.17, 647s
