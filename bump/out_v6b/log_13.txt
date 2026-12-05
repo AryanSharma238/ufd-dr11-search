@@ -1,0 +1,2 @@
+job 13: 112 tiles
+tile 8030: 580769 stars, 753 windows, max z 3.66, 650s
