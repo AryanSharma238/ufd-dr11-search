@@ -80,3 +80,7 @@ tile 3864: 658236 stars, 760 windows, max z 7.14, 408s
 tile 4764: 1202457 stars, 756 windows, max z 8.11, 467s
 tile 11341: 3792199 stars, 749 windows, max z 19.86, 576s
 tile 11252: 4145542 stars, 751 windows, max z 15.02, 431s
+tile 11159: 4530303 stars, 752 windows, max z 16.91, 474s
+tile 5152: 904438 stars, 756 windows, max z 10.47, 325s
+tile 5025: 257905 stars, 755 windows, max z 0.00, 32s
+tile 11511: 1614545 stars, 755 windows, max z 33.81, 461s
