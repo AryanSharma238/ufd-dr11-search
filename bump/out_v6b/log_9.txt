@@ -1,3 +1,5 @@
 job 9: 96 tiles
 tile 3917: 363616 stars, 758 windows, max z 3.35, 426s
 tile 3918: 356542 stars, 758 windows, max z 5.22, 405s
+tile 4045: 369890 stars, 753 windows, max z 6.96, 479s
+tile 6890: 823040 stars, 756 windows, max z 7.00, 597s
