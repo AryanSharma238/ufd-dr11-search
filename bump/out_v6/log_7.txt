@@ -57,3 +57,6 @@ tile 4143 ERROR No objects to concatenate
 tile 4271 ERROR No objects to concatenate
 tile 4015 ERROR No objects to concatenate
 tile 4407: 70429 stars, 577 windows, max z 6.67, 522s
+tile 4284: 51751 stars, 575 windows, max z 5.88, 510s
+tile 4411: 48344 stars, 562 windows, max z 3.69, 480s
+tile 4412: 52858 stars, 575 windows, max z 9.21, 488s
