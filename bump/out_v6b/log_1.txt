@@ -81,3 +81,5 @@ tile 3228: 793182 stars, 752 windows, max z 6.04, 368s
 tile 3355: 775894 stars, 755 windows, max z 6.23, 329s
 tile 3356: 858401 stars, 755 windows, max z 6.90, 341s
 tile 3100: 792578 stars, 754 windows, max z 3.50, 203s
+tile 5535: 1971715 stars, 756 windows, max z 12.04, 596s
+tile 5536: 2448519 stars, 756 windows, max z 7.36, 402s
