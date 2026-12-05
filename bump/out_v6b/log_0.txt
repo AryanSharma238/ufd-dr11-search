@@ -23,3 +23,83 @@ tile 11066: 2275918 stars, 753 windows, max z 12.10, 469s
 tile 10965: 2516869 stars, 753 windows, max z 9.57, 423s
 tile 10860: 2786098 stars, 753 windows, max z 11.63, 480s
 tile 9641: 2426502 stars, 753 windows, max z 35.73, 515s
+tile 9768: 2397745 stars, 756 windows, max z 10.26, 558s
+tile 9640: 3377480 stars, 753 windows, max z 12.01, 436s
+tile 5420: 374885 stars, 756 windows, max z 1.88, 80s
+tile 5292: 197017 stars, 756 windows, max z 0.00, 23s
+tile 5419: 563736 stars, 756 windows, max z 2.77, 59s
+tile 5036: 118 stars, 755 windows, max z 0.00, 11s
+tile 5163: 212932 stars, 756 windows, max z 0.00, 11s
+tile 3762: 200825 stars, 760 windows, max z 0.00, 55s
+tile 3889: 203592 stars, 760 windows, max z 0.00, 13s
+tile 3506: 41635 stars, 762 windows, max z 0.00, 5s
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job6.py:34: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 3633 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+Traceback (most recent call last):
+  File "/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job6.py", line 41, in <module>
+    R = scan(ra_u, d.dec.values, X, step=4/60, rw=3/60, r0=6/60, r1=15/60, centres=grid, g=d.g.values, eg=d.eg.values)  # v6 depth-matched
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/cwola.py", line 30, in scan
+    T = BallTree(np.radians(np.c_[dec, ra]), metric="haversine")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "sklearn/neighbors/_binary_tree.pxi", line 892, in sklearn.neighbors._ball_tree.BinaryTree64.__init__
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/utils/validation.py", line 1113, in check_array
+    raise ValueError(
+ValueError: Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job6.py:34: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 3761 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+Traceback (most recent call last):
+  File "/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job6.py", line 41, in <module>
+    R = scan(ra_u, d.dec.values, X, step=4/60, rw=3/60, r0=6/60, r1=15/60, centres=grid, g=d.g.values, eg=d.eg.values)  # v6 depth-matched
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/cwola.py", line 30, in scan
+    T = BallTree(np.radians(np.c_[dec, ra]), metric="haversine")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "sklearn/neighbors/_binary_tree.pxi", line 892, in sklearn.neighbors._ball_tree.BinaryTree64.__init__
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/utils/validation.py", line 1113, in check_array
+    raise ValueError(
+ValueError: Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job6.py:34: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 3888 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+Traceback (most recent call last):
+  File "/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job6.py", line 41, in <module>
+    R = scan(ra_u, d.dec.values, X, step=4/60, rw=3/60, r0=6/60, r1=15/60, centres=grid, g=d.g.values, eg=d.eg.values)  # v6 depth-matched
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/cwola.py", line 30, in scan
+    T = BallTree(np.radians(np.c_[dec, ra]), metric="haversine")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "sklearn/neighbors/_binary_tree.pxi", line 892, in sklearn.neighbors._ball_tree.BinaryTree64.__init__
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/utils/validation.py", line 1113, in check_array
+    raise ValueError(
+ValueError: Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+tile 3505 ERROR No objects to concatenate
+Traceback (most recent call last):
+  File "/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job6.py", line 29, in <module>
+    d = pd.concat([p for p in parts if p is not None], ignore_index=True)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/reshape/concat.py", line 426, in concat
+    objs, keys, ndims = _clean_keys_and_objs(objs, keys)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/reshape/concat.py", line 842, in _clean_keys_and_objs
+    raise ValueError("No objects to concatenate")
+ValueError: No objects to concatenate
+tile 3632 ERROR No objects to concatenate
+Traceback (most recent call last):
+  File "/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job6.py", line 29, in <module>
+    d = pd.concat([p for p in parts if p is not None], ignore_index=True)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/reshape/concat.py", line 426, in concat
+    objs, keys, ndims = _clean_keys_and_objs(objs, keys)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/reshape/concat.py", line 842, in _clean_keys_and_objs
+    raise ValueError("No objects to concatenate")
+ValueError: No objects to concatenate
