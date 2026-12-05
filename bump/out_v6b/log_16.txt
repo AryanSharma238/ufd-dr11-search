@@ -68,3 +68,5 @@ tile 10482: 1664673 stars, 751 windows, max z 12.52, 931s
 tile 10601: 1853040 stars, 752 windows, max z 6.30, 887s
 tile 10600: 1698358 stars, 750 windows, max z 7.21, 868s
 tile 10715: 1562312 stars, 753 windows, max z 13.55, 826s
+tile 10833: 1740988 stars, 753 windows, max z 9.27, 774s
+tile 10832: 1984280 stars, 756 windows, max z 25.03, 931s
