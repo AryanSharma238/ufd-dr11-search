@@ -4,3 +4,5 @@ tile 3915: 347844 stars, 758 windows, max z 4.93, 643s
 tile 4041: 365100 stars, 753 windows, max z 8.44, 658s
 tile 4042: 351870 stars, 753 windows, max z 6.66, 656s
 tile 4170: 356260 stars, 753 windows, max z 6.17, 647s
+tile 4171: 347685 stars, 753 windows, max z 6.05, 661s
+tile 4297: 357967 stars, 755 windows, max z 6.61, 650s
