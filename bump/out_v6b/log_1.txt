@@ -97,3 +97,5 @@ tile 10639: 2821144 stars, 752 windows, max z 13.57, 461s
 tile 10522: 3105577 stars, 752 windows, max z 9.25, 423s
 tile 9385: 2592797 stars, 757 windows, max z 37.05, 550s
 tile 9512: 3194515 stars, 755 windows, max z 20.49, 457s
+tile 9129: 2290638 stars, 752 windows, max z 11.41, 429s
+tile 9256: 2972864 stars, 754 windows, max z 8.86, 441s
