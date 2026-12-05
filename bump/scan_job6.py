@@ -1,4 +1,4 @@
-"""Blind CWoLa bump-hunt over DR11 tiles. Usage: scan_job.py JOB NJOBS TODO.json OUTDIR
+"""Blind CWoLa bump-hunt over DR11 tiles (v6b: neighbour-padded, complete rings). Usage: scan_job.py JOB NJOBS TODO.json OUTDIR
 Each tile: stars (PSF, g<24.5) from NERSC sweeps (main + no-i), window grid step 4', window r=3', ring 6-15'.
 Writes OUTDIR/<tile>.csv (ra,dec,z,n_window) as it goes; skips tiles already done."""
 import sys, os, json, time, numpy as np, pandas as pd
@@ -19,7 +19,9 @@ for t in mine:
     if os.path.exists(f): continue
     t0 = time.time()
     try:
-        parts = [sweep.tile_stars(t, noi=n, gmax=24.5, tile_of=tiles.tile_of) for n in (False, True)]
+        import healpy as hp
+        nb = [int(x) for x in hp.get_all_neighbours(32, int(t)) if x >= 0]          # v6b: pad with the 8 neighbour tiles so every ring is complete
+        parts = [sweep.tile_stars(tt, noi=n, gmax=24.5, tile_of=tiles.tile_of) for tt in [t] + nb for n in (False, True)]
         d = pd.concat([p for p in parts if p is not None], ignore_index=True)
         d = d[(d.g < 24.5) & (d.r < 24.5)]
         d = d[(d.maskbits.astype(int) & (2 | 2048)) == 0]   # v2: drop BRIGHT (bit 1) and MEDIUM (bit 11) bright-star zones
@@ -27,7 +29,12 @@ for t in mine:
         X = np.c_[d.g, d.g - d.r, d.r - ii]
         rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
         ra_u = ((d.ra.values - rc + 180) % 360) - 180 + rc                              # unwrap around tile centre
-        R = scan(ra_u, d.dec.values, X, step=4/60, rw=3/60, r0=6/60, r1=15/60, g=d.g.values, eg=d.eg.values)  # v6 depth-matched
+        d = d.reset_index(drop=True)
+        cc = tiles.center(int(t)); cd = np.cos(np.radians(cc[1])); grid = []
+        for dd in np.arange(cc[1] - 1.5, cc[1] + 1.5, 4/60):
+            for aa in np.arange(cc[0] - 1.5/cd, cc[0] + 1.5/cd, 4/60/np.cos(np.radians(dd))):
+                if tiles.tile_of(aa % 360, dd) == int(t): grid.append((((aa - rc + 180) % 360) - 180 + rc, dd))   # score only centres inside this tile
+        R = scan(ra_u, d.dec.values, X, step=4/60, rw=3/60, r0=6/60, r1=15/60, centres=grid, g=d.g.values, eg=d.eg.values)  # v6 depth-matched
         pd.DataFrame(R, columns=["ra", "dec", "z", "n_window"]).assign(tile=t, ra=lambda x: x.ra % 360).to_csv(f, index=False)
         print(f"tile {t}: {len(d)} stars, {len(R)} windows, max z {R[:,2].max() if len(R) else 0:.2f}, {time.time()-t0:.0f}s", flush=True)
     except Exception as e:
