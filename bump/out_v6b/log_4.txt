@@ -8,3 +8,5 @@ tile 3649: 419661 stars, 760 windows, max z 4.17, 371s
 tile 3776: 410779 stars, 760 windows, max z 4.17, 333s
 tile 3903: 418924 stars, 760 windows, max z 4.41, 374s
 tile 3394: 454071 stars, 762 windows, max z 8.25, 488s
+tile 4172: 349058 stars, 753 windows, max z 5.77, 588s
+tile 4299: 346279 stars, 755 windows, max z 5.61, 513s
