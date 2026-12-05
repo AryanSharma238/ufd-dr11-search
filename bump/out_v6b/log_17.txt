@@ -25,3 +25,5 @@ tile 9060: 1243077 stars, 752 windows, max z 6.98, 586s
 tile 11018: 1200141 stars, 755 windows, max z 8.14, 655s
 tile 10915: 1182516 stars, 755 windows, max z 3.86, 574s
 tile 10808: 1136710 stars, 757 windows, max z 6.56, 610s
+tile 4969: 730024 stars, 755 windows, max z 4.43, 562s
+tile 5225: 746002 stars, 756 windows, max z 2.95, 544s
