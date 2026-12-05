@@ -9,3 +9,5 @@ tile 12010: 2135985 stars, 756 windows, max z 5.40, 817s
 tile 11961: 2272476 stars, 759 windows, max z 10.03, 778s
 tile 11908: 2373855 stars, 754 windows, max z 12.22, 821s
 tile 4254: 1441426 stars, 753 windows, max z 4.54, 799s
+tile 4126: 1473757 stars, 753 windows, max z 4.07, 704s
+tile 4382: 1637660 stars, 755 windows, max z 5.27, 693s
