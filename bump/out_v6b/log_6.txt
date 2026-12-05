@@ -6,3 +6,6 @@ tile 5211: 186129 stars, 756 windows, max z 3.62, 278s
 tile 9696: 637693 stars, 756 windows, max z 3.41, 495s
 tile 9825: 652260 stars, 755 windows, max z 4.14, 358s
 tile 9569: 675003 stars, 753 windows, max z 3.07, 339s
+tile 9697: 668891 stars, 756 windows, max z 4.16, 327s
+tile 9826: 670257 stars, 755 windows, max z 11.95, 330s
+tile 9570: 696146 stars, 753 windows, max z 6.03, 321s
