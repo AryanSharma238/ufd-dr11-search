@@ -68,3 +68,16 @@ tile 9512: 413376 stars, 567 windows, max z 8.30, 305s
 tile 9129: 268809 stars, 550 windows, max z 12.77, 435s
 tile 9256: 293794 stars, 594 windows, max z 6.84, 510s
 tile 9384: 431005 stars, 594 windows, max z 11.89, 344s
+tile 9128: 318270 stars, 598 windows, max z 13.90, 353s
+tile 4908 ERROR No objects to concatenate
+tile 4652 ERROR No objects to concatenate
+tile 4780 ERROR No objects to concatenate
+tile 4907 ERROR No objects to concatenate
+tile 4524 ERROR No objects to concatenate
+tile 3377 ERROR No objects to concatenate
+tile 3250 ERROR No objects to concatenate
+tile 3249 ERROR No objects to concatenate
+tile 3121 ERROR No objects to concatenate
+tile 3120 ERROR No objects to concatenate
+tile 5049: 46062 stars, 621 windows, max z 6.24, 385s
+tile 5176: 50673 stars, 594 windows, max z 5.92, 369s
