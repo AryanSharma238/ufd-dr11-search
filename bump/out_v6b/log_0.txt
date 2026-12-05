@@ -1,0 +1,2 @@
+job 0: 101 tiles
+tile 3914: 360639 stars, 758 windows, max z 4.11, 635s
