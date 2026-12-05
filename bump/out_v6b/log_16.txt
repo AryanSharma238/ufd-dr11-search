@@ -38,3 +38,4 @@ tile 3049: 596579 stars, 754 windows, max z 6.33, 620s
 tile 3305: 609917 stars, 755 windows, max z 7.27, 575s
 tile 11307: 1436906 stars, 754 windows, max z 15.72, 607s
 tile 10481: 1813269 stars, 747 windows, max z 7.26, 743s
+tile 10480: 1536572 stars, 761 windows, max z 14.39, 685s
