@@ -16,3 +16,6 @@ tile 12050: 3059301 stars, 776 windows, max z 16.10, 704s
 tile 11957: 3391197 stars, 756 windows, max z 14.31, 697s
 tile 3858: 446258 stars, 760 windows, max z 5.70, 585s
 tile 3475: 447067 stars, 762 windows, max z 4.31, 499s
+tile 3476: 470760 stars, 762 windows, max z 4.84, 536s
+tile 3602: 441649 stars, 761 windows, max z 7.25, 563s
+tile 3603: 460979 stars, 761 windows, max z 4.27, 497s
