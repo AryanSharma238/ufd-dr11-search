@@ -1,3 +1,6 @@
 job 10: 106 tiles
 tile 5851: 445456 stars, 754 windows, max z 3.33, 550s
 tile 5980: 433438 stars, 756 windows, max z 3.95, 514s
+tile 5595: 326683 stars, 755 windows, max z 3.90, 476s
+tile 5724: 311596 stars, 754 windows, max z 3.36, 457s
+tile 5852: 271479 stars, 754 windows, max z 4.54, 392s
