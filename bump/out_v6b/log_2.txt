@@ -1,0 +1,2 @@
+job 2: 103 tiles
+tile 9074: 923197 stars, 752 windows, max z 8.01, 707s
