@@ -16,3 +16,5 @@ tile 3094: 521885 stars, 754 windows, max z 3.98, 552s
 tile 3095: 544700 stars, 754 windows, max z 3.41, 523s
 tile 3223: 535359 stars, 752 windows, max z 5.62, 551s
 tile 3350: 522239 stars, 755 windows, max z 5.00, 682s
+tile 12221: 1236748 stars, 756 windows, max z 7.75, 992s
+tile 12196: 1326607 stars, 754 windows, max z 7.30, 929s
