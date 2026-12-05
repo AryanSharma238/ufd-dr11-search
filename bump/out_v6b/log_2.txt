@@ -1,0 +1,3 @@
+job 2: 100 tiles
+tile 4417: 369242 stars, 754 windows, max z 4.39, 533s
+tile 4545: 357192 stars, 756 windows, max z 3.53, 467s
