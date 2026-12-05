@@ -7,3 +7,5 @@ tile 2918: 511013 stars, 757 windows, max z 4.14, 588s
 tile 12121: 1317543 stars, 754 windows, max z 5.89, 927s
 tile 12040: 1578234 stars, 756 windows, max z 3.86, 952s
 tile 8306: 718206 stars, 758 windows, max z 2.96, 800s
+tile 8177: 707730 stars, 753 windows, max z 3.77, 730s
+tile 8562: 742058 stars, 760 windows, max z 4.33, 810s
