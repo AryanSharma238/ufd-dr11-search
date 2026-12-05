@@ -1,3 +1,5 @@
 job 8: 90 tiles
 tile 9852: 833264 stars, 755 windows, max z 3.78, 531s
 tile 10835: 1575426 stars, 757 windows, max z 26.91, 550s
+tile 10836: 1891967 stars, 754 windows, max z 14.13, 350s
+tile 9739: 1374807 stars, 756 windows, max z 6.19, 659s
