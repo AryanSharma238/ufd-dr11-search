@@ -3,3 +3,4 @@ tile 9074: 923197 stars, 752 windows, max z 8.01, 707s
 tile 9073: 1014218 stars, 752 windows, max z 9.30, 845s
 tile 9201: 1084360 stars, 754 windows, max z 4.34, 837s
 tile 9330: 1101219 stars, 757 windows, max z 5.14, 863s
+tile 9329: 927813 stars, 757 windows, max z 4.73, 836s
