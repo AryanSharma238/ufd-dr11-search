@@ -16,3 +16,5 @@ tile 3300: 334416 stars, 755 windows, max z 3.15, 466s
 tile 11019: 1457814 stars, 752 windows, max z 5.89, 690s
 tile 10916: 1405501 stars, 753 windows, max z 12.72, 597s
 tile 10809: 1377321 stars, 754 windows, max z 23.22, 588s
+tile 4459: 585281 stars, 754 windows, max z 5.47, 618s
+tile 4715: 611242 stars, 756 windows, max z 3.21, 557s
