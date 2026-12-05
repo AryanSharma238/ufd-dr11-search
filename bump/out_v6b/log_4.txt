@@ -1,0 +1,3 @@
+job 4: 109 tiles
+tile 3650: 416635 stars, 760 windows, max z 9.55, 586s
+tile 3777: 408360 stars, 760 windows, max z 7.09, 534s
