@@ -69,3 +69,10 @@ tile 5931: 1005101 stars, 754 windows, max z 3.43, 79s
 tile 5548: 634581 stars, 756 windows, max z 5.67, 385s
 tile 5675: 1020205 stars, 755 windows, max z 4.26, 146s
 tile 4274: 931779 stars, 753 windows, max z 6.09, 483s
+tile 4401: 973437 stars, 755 windows, max z 4.24, 415s
+tile 4018: 577669 stars, 758 windows, max z 8.86, 236s
+tile 4145: 582675 stars, 753 windows, max z 4.61, 262s
+tile 4273: 608579 stars, 753 windows, max z 3.53, 207s
+tile 4400: 672608 stars, 755 windows, max z 6.18, 245s
+tile 4017: 197112 stars, 758 windows, max z 0.00, 14s
+tile 4144: 211147 stars, 753 windows, max z 0.00, 9s
