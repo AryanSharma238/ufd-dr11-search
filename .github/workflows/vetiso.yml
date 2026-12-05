@@ -20,7 +20,6 @@ jobs:
           curl -sSL -o iso.tgz https://github.com/DarkEnergySurvey/ugali/releases/download/v1.9.0/ugali-des-bressan2012.tar.gz
           echo "8cb69e9d497fd82bee5112b40206aeb2ce00796ef8a3e79e31595da91f124325  iso.tgz" | sha256sum -c
           tar -xzf iso.tgz && rm iso.tgz
-      - name: Run calibration + fakes (saves every 20 min)
       - name: Score survivors
         env: {UGALIDIR: /tmp/parsec, SWEEP: "1", SWEEP_DIR: /tmp/sweeps, SWEEP_KEEP: "3", OUT: /tmp/iso_out}
         run: |
