@@ -10,3 +10,5 @@ tile 6508: 823856 stars, 754 windows, max z 3.14, 549s
 tile 6379: 807463 stars, 754 windows, max z 3.78, 531s
 tile 3054: 421025 stars, 754 windows, max z 10.38, 632s
 tile 10939: 1386541 stars, 753 windows, max z 8.68, 500s
+tile 12163: 2155410 stars, 772 windows, max z 14.06, 735s
+tile 12129: 2569147 stars, 753 windows, max z 37.05, 659s
