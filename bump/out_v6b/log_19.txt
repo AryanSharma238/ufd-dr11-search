@@ -69,3 +69,5 @@ tile 7922: 608443 stars, 755 windows, max z 3.76, 519s
 tile 9080: 661117 stars, 752 windows, max z 3.81, 630s
 tile 9208: 683045 stars, 754 windows, max z 3.62, 524s
 tile 9337: 702614 stars, 757 windows, max z 8.67, 553s
+tile 9336: 722913 stars, 757 windows, max z 5.57, 526s
+tile 9464: 686042 stars, 755 windows, max z 4.97, 541s
