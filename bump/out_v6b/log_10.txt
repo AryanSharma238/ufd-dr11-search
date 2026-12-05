@@ -7,3 +7,5 @@ tile 3150: 217858 stars, 752 windows, max z 4.02, 298s
 tile 3277: 350308 stars, 755 windows, max z 3.14, 385s
 tile 3278: 157534 stars, 755 windows, max z 3.92, 233s
 tile 11300: 851903 stars, 755 windows, max z 4.10, 871s
+tile 11209: 822720 stars, 753 windows, max z 4.70, 809s
+tile 11114: 784069 stars, 753 windows, max z 6.83, 759s
