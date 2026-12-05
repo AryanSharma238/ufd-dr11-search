@@ -55,3 +55,6 @@ tile 7788: 710803 stars, 754 windows, max z 3.36, 401s
 tile 6126: 544888 stars, 756 windows, max z 5.86, 619s
 tile 6382: 566441 stars, 754 windows, max z 8.75, 566s
 tile 6254: 588261 stars, 756 windows, max z 11.18, 529s
+tile 6125: 614618 stars, 756 windows, max z 5.29, 572s
+tile 6510: 615695 stars, 754 windows, max z 3.29, 539s
+tile 6381: 644017 stars, 754 windows, max z 4.77, 522s
