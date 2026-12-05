@@ -16,3 +16,6 @@ tile 7408: 630329 stars, 755 windows, max z 4.10, 500s
 tile 12214: 1497992 stars, 770 windows, max z 7.73, 751s
 tile 12188: 1576480 stars, 755 windows, max z 6.86, 641s
 tile 10828: 2106208 stars, 754 windows, max z 12.39, 678s
+tile 10934: 1559376 stars, 754 windows, max z 12.63, 442s
+tile 10494: 1231145 stars, 753 windows, max z 15.79, 591s
+tile 10611: 1315319 stars, 752 windows, max z 8.96, 160s
