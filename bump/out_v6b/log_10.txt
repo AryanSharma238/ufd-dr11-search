@@ -18,3 +18,6 @@ tile 11827: 1212102 stars, 755 windows, max z 6.78, 623s
 tile 6251: 725322 stars, 756 windows, max z 2.97, 617s
 tile 6122: 700717 stars, 756 windows, max z 3.72, 530s
 tile 6507: 891977 stars, 754 windows, max z 3.56, 562s
+tile 6378: 814291 stars, 754 windows, max z 3.11, 434s
+tile 6250: 794362 stars, 756 windows, max z 3.59, 227s
+tile 6121: 811065 stars, 756 windows, max z 4.73, 487s
