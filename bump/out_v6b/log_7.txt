@@ -1,0 +1,2 @@
+job 7: 100 tiles
+tile 6890: 823040 stars, 756 windows, max z 7.00, 906s
