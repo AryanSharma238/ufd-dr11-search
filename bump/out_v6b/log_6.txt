@@ -61,3 +61,27 @@ Traceback (most recent call last):
   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/reshape/concat.py", line 842, in _clean_keys_and_objs
     raise ValueError("No objects to concatenate")
 ValueError: No objects to concatenate
+tile 9257: 2077417 stars, 754 windows, max z 5.88, 460s
+tile 5422: 1036670 stars, 756 windows, max z 3.33, 452s
+tile 5166: 541417 stars, 756 windows, max z 3.58, 188s
+tile 5294: 567166 stars, 756 windows, max z 2.37, 49s
+tile 5421: 556103 stars, 756 windows, max z 7.80, 113s
+tile 5038: 86110 stars, 755 windows, max z 0.00, 14s
+tile 5165: 94403 stars, 756 windows, max z 0.00, 15s
+tile 5293: 86713 stars, 756 windows, max z 0.00, 6s
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job6.py:34: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 5037 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+Traceback (most recent call last):
+  File "/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job6.py", line 41, in <module>
+    R = scan(ra_u, d.dec.values, X, step=4/60, rw=3/60, r0=6/60, r1=15/60, centres=grid, g=d.g.values, eg=d.eg.values)  # v6 depth-matched
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/cwola.py", line 30, in scan
+    T = BallTree(np.radians(np.c_[dec, ra]), metric="haversine")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "sklearn/neighbors/_binary_tree.pxi", line 892, in sklearn.neighbors._ball_tree.BinaryTree64.__init__
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/utils/validation.py", line 1113, in check_array
+    raise ValueError(
+ValueError: Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
