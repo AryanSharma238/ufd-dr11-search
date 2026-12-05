@@ -9,3 +9,6 @@ tile 10912: 737092 stars, 755 windows, max z 12.21, 578s
 tile 10805: 740935 stars, 756 windows, max z 9.44, 590s
 tile 10806: 871185 stars, 753 windows, max z 13.48, 598s
 tile 3045: 437262 stars, 754 windows, max z 4.69, 526s
+tile 3301: 583429 stars, 755 windows, max z 4.25, 535s
+tile 3173: 384635 stars, 752 windows, max z 3.66, 492s
+tile 3044: 183991 stars, 754 windows, max z 2.93, 54s
