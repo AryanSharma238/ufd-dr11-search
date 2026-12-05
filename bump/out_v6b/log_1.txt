@@ -72,3 +72,5 @@ tile 6893: 754558 stars, 756 windows, max z 3.33, 320s
 tile 6765: 763990 stars, 756 windows, max z 3.75, 344s
 tile 7021: 851029 stars, 756 windows, max z 3.82, 350s
 tile 9871: 2073671 stars, 755 windows, max z 6.32, 538s
+tile 9744: 1993228 stars, 756 windows, max z 9.04, 512s
+tile 9872: 2257265 stars, 755 windows, max z 10.48, 426s
