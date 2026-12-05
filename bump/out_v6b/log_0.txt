@@ -20,3 +20,5 @@ tile 7149: 848950 stars, 756 windows, max z 5.63, 469s
 tile 7534: 902322 stars, 756 windows, max z 4.30, 430s
 tile 7405: 927034 stars, 755 windows, max z 3.61, 418s
 tile 7277: 958992 stars, 755 windows, max z 4.95, 436s
+tile 7533: 1050858 stars, 756 windows, max z 4.24, 436s
+tile 12254: 1227620 stars, 756 windows, max z 3.93, 759s
