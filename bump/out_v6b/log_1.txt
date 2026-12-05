@@ -6,3 +6,4 @@ tile 11768: 2497966 stars, 754 windows, max z 11.27, 981s
 tile 12220: 1340503 stars, 770 windows, max z 9.11, 1097s
 tile 4375: 661685 stars, 755 windows, max z 4.40, 820s
 tile 3483: 765376 stars, 762 windows, max z 7.48, 903s
+tile 3610: 766781 stars, 761 windows, max z 6.67, 762s
