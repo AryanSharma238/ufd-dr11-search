@@ -1,0 +1,3 @@
+job 1: 102 tiles
+tile 5184: 342641 stars, 756 windows, max z 4.02, 620s
+tile 5312: 343962 stars, 756 windows, max z 4.96, 503s
