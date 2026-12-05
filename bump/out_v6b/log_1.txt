@@ -69,3 +69,6 @@ tile 6766: 670839 stars, 756 windows, max z 3.20, 318s
 tile 6637: 691024 stars, 755 windows, max z 4.13, 354s
 tile 7022: 740029 stars, 756 windows, max z 3.97, 340s
 tile 6893: 754558 stars, 756 windows, max z 3.33, 320s
+tile 6765: 763990 stars, 756 windows, max z 3.75, 344s
+tile 7021: 851029 stars, 756 windows, max z 3.82, 350s
+tile 9871: 2073671 stars, 755 windows, max z 6.32, 538s
