@@ -32,3 +32,5 @@ tile 10083: 714744 stars, 754 windows, max z 6.19, 701s
 tile 10338: 787447 stars, 752 windows, max z 7.91, 747s
 tile 10211: 757445 stars, 753 windows, max z 5.54, 652s
 tile 9955: 810654 stars, 754 windows, max z 5.28, 648s
+tile 10084: 867367 stars, 754 windows, max z 5.45, 796s
+tile 11625: 1152608 stars, 755 windows, max z 3.91, 935s
