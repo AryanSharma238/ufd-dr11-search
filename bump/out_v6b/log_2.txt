@@ -5,3 +5,4 @@ tile 10117: 1332682 stars, 754 windows, max z 11.03, 853s
 tile 10244: 1277970 stars, 753 windows, max z 14.92, 882s
 tile 10245: 1490553 stars, 753 windows, max z 8.35, 844s
 tile 10370: 1446419 stars, 751 windows, max z 9.05, 857s
+tile 10371: 1568288 stars, 751 windows, max z 7.45, 855s
