@@ -22,3 +22,7 @@ tile 10403: 2304269 stars, 750 windows, max z 8.29, 440s
 tile 10151: 2301649 stars, 754 windows, max z 10.75, 353s
 tile 10278: 2559779 stars, 754 windows, max z 15.06, 347s
 tile 10150: 2830947 stars, 754 windows, max z 7.20, 464s
+tile 7083: 1706576 stars, 756 windows, max z 4.20, 637s
+tile 6827: 1326214 stars, 756 windows, max z 5.11, 343s
+tile 6954: 1106804 stars, 756 windows, max z 6.40, 313s
+tile 7082: 904451 stars, 756 windows, max z 8.92, 204s
