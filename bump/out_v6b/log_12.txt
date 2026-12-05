@@ -15,3 +15,6 @@ tile 5227: 691049 stars, 756 windows, max z 3.73, 553s
 tile 5098: 717933 stars, 756 windows, max z 3.94, 520s
 tile 4970: 717262 stars, 755 windows, max z 3.34, 561s
 tile 5354: 708309 stars, 756 windows, max z 9.41, 533s
+tile 5226: 739277 stars, 756 windows, max z 3.50, 515s
+tile 5097: 720901 stars, 756 windows, max z 3.69, 532s
+tile 5353: 756441 stars, 756 windows, max z 3.19, 523s
