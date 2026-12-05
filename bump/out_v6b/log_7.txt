@@ -1,3 +1,5 @@
 job 7: 118 tiles
 tile 5059: 328490 stars, 756 windows, max z 3.16, 578s
 tile 4932: 335509 stars, 755 windows, max z 5.23, 548s
+tile 2892: 354640 stars, 757 windows, max z 3.18, 400s
+tile 7132: 506033 stars, 756 windows, max z 4.93, 612s
