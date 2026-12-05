@@ -2,3 +2,4 @@ job 5: 113 tiles
 tile 3265: 465590 stars, 755 windows, max z 4.20, 662s
 tile 9440: 657223 stars, 755 windows, max z 3.78, 826s
 tile 9184: 690864 stars, 754 windows, max z 3.19, 775s
+tile 9313: 701142 stars, 757 windows, max z 3.17, 708s
