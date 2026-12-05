@@ -10,7 +10,7 @@ import sys, os, numpy as np, pandas as pd, fitsio
 sys.path[:0] = ["run2/dr11", "bump"]; import sweep; from cwola5 import window_z6
 from scipy.stats import poisson, norm
 EXTRA = ["RA", "DEC", "TYPE", "FLUX_G", "FLUX_R", "FLUX_I", "FLUX_IVAR_G", "FLUX_IVAR_R", "MW_TRANSMISSION_G", "MW_TRANSMISSION_R",
-         "MASKBITS", "NOBS_G", "PSFDEPTH_G"]
+         "MASKBITS", "NOBS_G", "PSFDEPTH_G", "PMRA", "PMDEC", "PMRA_IVAR", "PMDEC_IVAR", "PARALLAX", "PARALLAX_IVAR", "GAIA_PHOT_G_MEAN_MAG"]
 def box(ra, dec, h=0.6):
     cd = np.cos(np.radians(dec)); out = []
     names = {sweep.fname(int(5 * np.floor((a % 360) / 5)), int(5 * np.floor(d / 5)))
