@@ -41,3 +41,5 @@ tile 6249: 553227 stars, 756 windows, max z 5.52, 748s
 tile 3562: 568979 stars, 761 windows, max z 3.21, 736s
 tile 3434: 587320 stars, 762 windows, max z 9.18, 726s
 tile 3818: 580017 stars, 760 windows, max z 11.87, 726s
+tile 3690: 605121 stars, 760 windows, max z 7.25, 681s
+tile 3561: 623849 stars, 761 windows, max z 8.43, 698s
