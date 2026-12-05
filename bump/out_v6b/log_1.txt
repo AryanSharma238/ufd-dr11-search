@@ -2,3 +2,4 @@ job 1: 94 tiles
 tile 5056: 344516 stars, 756 windows, max z 6.06, 726s
 tile 5185: 345385 stars, 756 windows, max z 5.06, 655s
 tile 5183: 342686 stars, 756 windows, max z 6.13, 672s
+tile 11768: 2497966 stars, 754 windows, max z 11.27, 981s
