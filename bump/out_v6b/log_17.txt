@@ -49,3 +49,5 @@ tile 10358: 1805212 stars, 755 windows, max z 11.40, 560s
 tile 9856: 827018 stars, 755 windows, max z 7.42, 627s
 tile 9855: 842851 stars, 755 windows, max z 7.84, 574s
 tile 9865: 1275146 stars, 755 windows, max z 3.55, 670s
+tile 12051: 3252260 stars, 756 windows, max z 13.74, 717s
+tile 11847: 2735533 stars, 757 windows, max z 16.26, 646s
