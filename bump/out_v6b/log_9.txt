@@ -27,3 +27,4 @@ tile 12186: 1175161 stars, 756 windows, max z 3.97, 1000s
 tile 8816: 798796 stars, 762 windows, max z 4.21, 797s
 tile 8687: 810078 stars, 761 windows, max z 3.66, 327s
 tile 8943: 599401 stars, 755 windows, max z 9.70, 805s
+tile 8815: 614776 stars, 762 windows, max z 3.55, 844s
