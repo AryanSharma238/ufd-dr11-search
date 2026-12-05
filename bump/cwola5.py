@@ -10,7 +10,7 @@ def window_z5(X, win, side, seeds=(0, 1, 2, 3), qs=(0.90, 0.95, 0.98)):
     n1, n0 = len(win), len(side)
     if n1 < 10 or n0 < 100: return 0.0
     if n0 > 4000: side = np.random.default_rng(0).choice(side, 4000, replace=False); n0 = 4000
-    Xa = np.r_[X[win], X[side]]; Xa = Xa[:, np.isfinite(Xa).any(0)]
+    Xa = np.r_[X[win], X[side]]; Xa = Xa[:, [len(np.unique(Xa[np.isfinite(Xa[:, k]), k])) >= 2 for k in range(Xa.shape[1])]]
     y = np.r_[np.ones(n1), np.zeros(n0)]; w = np.where(y == 1, n0 / n1, 1.0); p = np.zeros(len(y))
     for s in seeds:
         for tr, te in StratifiedKFold(3, shuffle=True, random_state=s).split(Xa, y):
@@ -34,6 +34,10 @@ def _z95(p, y):
     return float(norm.isf(np.clip(poisson.sf(k - 1, mu), 1e-300, 1))) if k > mu else 0.0
 
 def window_z6(X, g, eg, win, side, margin=0.3):
+    try: return _window_z6(X, g, eg, win, side, margin)
+    except ValueError: return 0.0
+
+def _window_z6(X, g, eg, win, side, margin=0.3):
     """v6 depth-matched: keep only stars brighter than the shallower of the window/ring 10-sigma depths minus 0.3 mag,
     so a depth difference between window and ring cannot masquerade as a population difference."""
     def depth(ix):
@@ -45,7 +49,7 @@ def window_z6(X, g, eg, win, side, margin=0.3):
     n1, n0 = len(win), len(side)
     if n1 < 10 or n0 < 100: return 0.0
     if n0 > 4000: side = np.random.default_rng(0).choice(side, 4000, replace=False)
-    Xa = np.r_[X[win], X[side]]; Xa = Xa[:, np.isfinite(Xa).any(0)]; y = np.r_[np.ones(len(win)), np.zeros(len(side))]
+    Xa = np.r_[X[win], X[side]]; Xa = Xa[:, [len(np.unique(Xa[np.isfinite(Xa[:, k]), k])) >= 2 for k in range(Xa.shape[1])]]; y = np.r_[np.ones(len(win)), np.zeros(len(side))]
     return _z95(_cv_scores(Xa, y, (0,)), y)
 
 def window_z7(X, win, side):
@@ -53,7 +57,7 @@ def window_z7(X, win, side):
     n1, n0 = len(win), len(side)
     if n1 < 10 or n0 < 100: return 0.0
     if n0 > 4000: side = np.random.default_rng(0).choice(side, 4000, replace=False)
-    Xa = np.r_[X[win], X[side]]; Xa = Xa[:, np.isfinite(Xa).any(0)]; y = np.r_[np.ones(len(win)), np.zeros(len(side))]
+    Xa = np.r_[X[win], X[side]]; Xa = Xa[:, [len(np.unique(Xa[np.isfinite(Xa[:, k]), k])) >= 2 for k in range(Xa.shape[1])]]; y = np.r_[np.ones(len(win)), np.zeros(len(side))]
     return _z95(_cv_scores(Xa, y, (0, 1, 2, 3)), y)
 
 def _depth_cut(g, eg, win, side, margin=0.3):
@@ -70,7 +74,7 @@ def window_z9(X, g, eg, win, side):
     win, side = _depth_cut(g, eg, win, side)
     if len(win) < 10 or len(side) < 100: return 0.0, 0.0
     if len(side) > 4000: side = np.random.default_rng(0).choice(side, 4000, replace=False)
-    Xa = np.r_[X[win], X[side]]; Xa = Xa[:, np.isfinite(Xa).any(0)]; y = np.r_[np.ones(len(win)), np.zeros(len(side))]
+    Xa = np.r_[X[win], X[side]]; Xa = Xa[:, [len(np.unique(Xa[np.isfinite(Xa[:, k]), k])) >= 2 for k in range(Xa.shape[1])]]; y = np.r_[np.ones(len(win)), np.zeros(len(side))]
     p = _cv_scores(Xa, y, (0,)); pr = np.sort(p[y == 0]); pw = p[y == 1]; n = len(pw)
     u = (np.searchsorted(pr, pw, side="left") + np.searchsorted(pr, pw, side="right")) / (2 * len(pr))
     zr = (u.mean() - 0.5) / np.sqrt(1 / (12 * n))
