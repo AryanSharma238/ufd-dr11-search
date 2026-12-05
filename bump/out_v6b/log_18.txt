@@ -117,3 +117,6 @@ tile 3254: 621058 stars, 752 windows, max z 3.84, 227s
 tile 3126: 586757 stars, 754 windows, max z 4.28, 185s
 tile 3383: 763391 stars, 755 windows, max z 9.23, 362s
 tile 3260: 567205 stars, 752 windows, max z 4.21, 342s
+tile 3387: 556773 stars, 755 windows, max z 5.80, 321s
+tile 3388: 545565 stars, 755 windows, max z 8.84, 312s
+tile 3132: 569113 stars, 754 windows, max z 3.24, 198s
