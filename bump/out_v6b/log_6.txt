@@ -53,3 +53,7 @@ tile 10499: 2481650 stars, 752 windows, max z 14.90, 605s
 tile 10616: 2673188 stars, 756 windows, max z 29.11, 399s
 tile 10617: 2411896 stars, 760 windows, max z 19.00, 399s
 tile 10730: 2403400 stars, 755 windows, max z 9.70, 375s
+tile 10503: 2946517 stars, 757 windows, max z 31.24, 584s
+tile 3090: 440284 stars, 754 windows, max z 3.10, 253s
+tile 3091: 455169 stars, 754 windows, max z 3.44, 193s
+tile 3219: 445814 stars, 752 windows, max z 3.14, 208s
