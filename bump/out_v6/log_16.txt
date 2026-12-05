@@ -32,3 +32,5 @@ tile 7024: 64508 stars, 594 windows, max z 3.31, 502s
 tile 6895: 63611 stars, 572 windows, max z 3.70, 476s
 tile 6767: 65440 stars, 572 windows, max z 2.96, 486s
 tile 7023: 69263 stars, 572 windows, max z 3.60, 469s
+tile 9076: 66256 stars, 535 windows, max z 15.75, 546s
+tile 9075: 97636 stars, 590 windows, max z 3.51, 531s
