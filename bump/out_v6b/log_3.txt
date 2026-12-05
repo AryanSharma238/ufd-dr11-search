@@ -3,3 +3,6 @@ tile 9987: 969236 stars, 754 windows, max z 6.43, 556s
 tile 9986: 900026 stars, 754 windows, max z 5.22, 590s
 tile 10116: 1087284 stars, 754 windows, max z 13.05, 597s
 tile 10115: 903009 stars, 754 windows, max z 3.47, 545s
+tile 10243: 1004715 stars, 753 windows, max z 9.82, 490s
+tile 10242: 906999 stars, 752 windows, max z 4.11, 363s
+tile 10369: 1192821 stars, 752 windows, max z 12.77, 440s
