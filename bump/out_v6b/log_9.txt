@@ -16,3 +16,5 @@ tile 5789: 1731236 stars, 754 windows, max z 4.05, 656s
 tile 5661: 1773999 stars, 755 windows, max z 6.23, 720s
 tile 5534: 1733676 stars, 756 windows, max z 9.40, 702s
 tile 5917: 1825422 stars, 754 windows, max z 15.72, 651s
+tile 12012: 1617005 stars, 745 windows, max z 8.37, 774s
+tile 11963: 1714085 stars, 747 windows, max z 9.04, 723s
