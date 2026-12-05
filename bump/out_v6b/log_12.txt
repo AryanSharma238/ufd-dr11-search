@@ -1,2 +1,4 @@
 job 12: 97 tiles
 tile 4804: 340742 stars, 755 windows, max z 4.52, 668s
+tile 7280: 645378 stars, 755 windows, max z 3.55, 682s
+tile 7151: 651289 stars, 756 windows, max z 3.14, 693s
