@@ -30,3 +30,5 @@ tile 8950: 619744 stars, 755 windows, max z 3.55, 531s
 tile 10829: 1959257 stars, 759 windows, max z 15.68, 641s
 tile 10936: 2049736 stars, 742 windows, max z 30.53, 586s
 tile 10935: 2065626 stars, 756 windows, max z 14.43, 598s
+tile 10837: 2686509 stars, 751 windows, max z 7.69, 757s
+tile 9997: 1985586 stars, 754 windows, max z 4.96, 739s
