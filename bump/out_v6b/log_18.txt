@@ -1,0 +1,23 @@
+job 18: 90 tiles
+tile 3784 ERROR window shape cannot be larger than input array shape
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job6.py:30: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 3668 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job6.py:30: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 3411 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job6.py:30: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 3412 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job6.py:30: RuntimeWarning: Mean of empty slice
+  rc = float(np.degrees(np.angle(np.exp(1j*np.radians(d.ra.values)).mean())))   # circular mean RA
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/_methods.py:142: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+tile 3538 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+tile 9568: 613130 stars, 753 windows, max z 3.71, 599s
