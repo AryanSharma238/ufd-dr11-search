@@ -6,3 +6,7 @@ tile 3906: 394103 stars, 758 windows, max z 5.65, 327s
 tile 4032: 403480 stars, 753 windows, max z 3.63, 260s
 tile 4033: 387253 stars, 753 windows, max z 4.86, 268s
 tile 4161: 385391 stars, 753 windows, max z 4.46, 328s
+tile 4162: 370363 stars, 753 windows, max z 4.01, 283s
+tile 4289: 368579 stars, 755 windows, max z 8.74, 347s
+tile 3904: 408457 stars, 758 windows, max z 6.01, 332s
+tile 4556: 349712 stars, 756 windows, max z 5.93, 400s
