@@ -1,0 +1,3 @@
+job 3: 103 tiles
+tile 9987: 969236 stars, 754 windows, max z 6.43, 556s
+tile 9986: 900026 stars, 754 windows, max z 5.22, 590s
