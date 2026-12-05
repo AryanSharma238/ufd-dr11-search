@@ -29,3 +29,5 @@ tile 3942: 686068 stars, 758 windows, max z 3.52, 530s
 tile 4198: 577456 stars, 753 windows, max z 3.48, 524s
 tile 12081: 1032932 stars, 754 windows, max z 4.37, 668s
 tile 12120: 1076023 stars, 753 windows, max z 10.92, 602s
+tile 6636: 796669 stars, 755 windows, max z 3.75, 601s
+tile 6892: 848549 stars, 756 windows, max z 4.05, 578s
