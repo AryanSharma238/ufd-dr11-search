@@ -85,3 +85,5 @@ ValueError: No objects to concatenate
 tile 2997: 64510 stars, 757 windows, max z 0.00, 40s
 tile 5308: 395220 stars, 756 windows, max z 6.01, 441s
 tile 5435: 398520 stars, 756 windows, max z 4.80, 372s
+tile 5436: 391431 stars, 756 windows, max z 7.93, 357s
+tile 5179: 406934 stars, 756 windows, max z 5.67, 364s
