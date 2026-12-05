@@ -20,3 +20,5 @@ tile 11627: 1271786 stars, 759 windows, max z 9.00, 950s
 tile 11628: 1575566 stars, 748 windows, max z 4.55, 901s
 tile 11553: 1530481 stars, 756 windows, max z 22.37, 918s
 tile 5100: 547850 stars, 756 windows, max z 3.48, 739s
+tile 4972: 569391 stars, 755 windows, max z 3.15, 736s
+tile 5356: 580168 stars, 756 windows, max z 3.51, 726s
