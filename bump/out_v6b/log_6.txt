@@ -13,3 +13,6 @@ tile 10696: 998475 stars, 753 windows, max z 4.55, 474s
 tile 10581: 1014368 stars, 752 windows, max z 12.47, 393s
 tile 10462: 1003156 stars, 752 windows, max z 8.51, 330s
 tile 3047: 735070 stars, 754 windows, max z 6.36, 385s
+tile 3303: 736737 stars, 755 windows, max z 3.96, 346s
+tile 3175: 727544 stars, 752 windows, max z 3.64, 330s
+tile 3046: 702203 stars, 754 windows, max z 3.99, 326s
