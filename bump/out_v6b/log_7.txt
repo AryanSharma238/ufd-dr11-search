@@ -2,3 +2,4 @@ job 7: 100 tiles
 tile 6890: 823040 stars, 756 windows, max z 7.00, 906s
 tile 6762: 698107 stars, 756 windows, max z 4.10, 787s
 tile 6633: 555798 stars, 755 windows, max z 8.53, 451s
+tile 4331: 549567 stars, 755 windows, max z 6.00, 778s
