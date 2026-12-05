@@ -24,3 +24,6 @@ tile 7533: 1050858 stars, 756 windows, max z 4.24, 436s
 tile 12254: 1227620 stars, 756 windows, max z 3.93, 759s
 tile 3058: 384029 stars, 754 windows, max z 4.69, 427s
 tile 4472: 368458 stars, 754 windows, max z 3.91, 452s
+tile 9985: 983893 stars, 754 windows, max z 10.42, 551s
+tile 9984: 907482 stars, 754 windows, max z 5.73, 452s
+tile 10114: 953861 stars, 754 windows, max z 14.04, 436s
