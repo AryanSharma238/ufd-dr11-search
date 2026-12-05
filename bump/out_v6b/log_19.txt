@@ -47,3 +47,11 @@ tile 12095: 2158037 stars, 753 windows, max z 12.17, 612s
 tile 3096: 579163 stars, 754 windows, max z 3.75, 306s
 tile 4124: 1095645 stars, 753 windows, max z 3.40, 466s
 tile 11062: 4706177 stars, 754 windows, max z 20.24, 847s
+tile 10961: 4612797 stars, 756 windows, max z 17.46, 500s
+tile 10856: 4292084 stars, 759 windows, max z 22.67, 512s
+tile 4640: 698814 stars, 756 windows, max z 9.74, 387s
+tile 4513: 384172 stars, 754 windows, max z 0.00, 37s
+tile 4896: 522112 stars, 755 windows, max z 0.00, 86s
+tile 4769: 183955 stars, 756 windows, max z 0.00, 19s
+tile 4641: 42454 stars, 756 windows, max z 0.00, 25s
+tile 4897: 27 stars, 755 windows, max z 0.00, 39s
