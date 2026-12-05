@@ -29,3 +29,5 @@ tile 12082: 1328457 stars, 755 windows, max z 4.08, 808s
 tile 8304: 708143 stars, 758 windows, max z 4.11, 724s
 tile 8431: 721242 stars, 760 windows, max z 4.03, 715s
 tile 8303: 860692 stars, 758 windows, max z 3.59, 704s
+tile 8559: 871085 stars, 760 windows, max z 3.28, 607s
+tile 11832: 2329218 stars, 757 windows, max z 14.54, 819s
