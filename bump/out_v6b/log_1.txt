@@ -66,3 +66,6 @@ ValueError: Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is 
 tile 6638: 598801 stars, 755 windows, max z 3.83, 415s
 tile 6894: 655112 stars, 756 windows, max z 3.11, 408s
 tile 6766: 670839 stars, 756 windows, max z 3.20, 318s
+tile 6637: 691024 stars, 755 windows, max z 4.13, 354s
+tile 7022: 740029 stars, 756 windows, max z 3.97, 340s
+tile 6893: 754558 stars, 756 windows, max z 3.33, 320s
