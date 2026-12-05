@@ -8,3 +8,4 @@ tile 3410 ERROR Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1
 tile 5981: 263647 stars, 756 windows, max z 5.66, 300s
 tile 5725: 114269 stars, 754 windows, max z 0.00, 29s
 tile 5853: 96892 stars, 754 windows, max z 0.00, 7s
+tile 9442: 798667 stars, 755 windows, max z 8.18, 767s
