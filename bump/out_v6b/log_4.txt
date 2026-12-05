@@ -5,3 +5,4 @@ tile 3787: 350910 stars, 760 windows, max z 4.21, 505s
 tile 3788: 362881 stars, 760 windows, max z 3.18, 516s
 tile 2918: 511013 stars, 757 windows, max z 4.14, 588s
 tile 12121: 1317543 stars, 754 windows, max z 5.89, 927s
+tile 12040: 1578234 stars, 756 windows, max z 3.86, 952s
