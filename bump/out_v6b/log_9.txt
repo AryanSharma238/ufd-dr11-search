@@ -2,3 +2,5 @@ job 9: 96 tiles
 tile 10612: 1148821 stars, 751 windows, max z 9.84, 447s
 tile 10725: 1337830 stars, 754 windows, max z 8.21, 233s
 tile 10726: 1475524 stars, 753 windows, max z 37.05, 297s
+tile 7308: 589205 stars, 755 windows, max z 6.26, 645s
+tile 9232: 1281997 stars, 754 windows, max z 3.99, 776s
