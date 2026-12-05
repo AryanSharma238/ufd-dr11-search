@@ -1,2 +1,4 @@
 job 7: 100 tiles
 tile 4557: 361364 stars, 756 windows, max z 6.72, 722s
+tile 4558: 320059 stars, 756 windows, max z 8.14, 660s
+tile 6363: 540024 stars, 754 windows, max z 5.91, 767s
