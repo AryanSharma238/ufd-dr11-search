@@ -7,3 +7,4 @@ tile 6107: 518045 stars, 756 windows, max z 3.33, 712s
 tile 6236: 535168 stars, 756 windows, max z 4.36, 699s
 tile 6108: 433000 stars, 756 windows, max z 3.98, 571s
 tile 8416: 781126 stars, 760 windows, max z 3.72, 858s
+tile 8545: 840556 stars, 760 windows, max z 3.67, 784s
