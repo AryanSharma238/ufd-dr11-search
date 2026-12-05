@@ -1,0 +1,5 @@
+job 6: 104 tiles
+tile 5210: 254558 stars, 756 windows, max z 3.18, 343s
+tile 5338: 312529 stars, 756 windows, max z 3.29, 333s
+tile 5082: 146482 stars, 756 windows, max z 3.96, 63s
+tile 5211: 186129 stars, 756 windows, max z 3.62, 278s
