@@ -1,0 +1,2 @@
+job 18: 99 tiles
+tile 9987: 969236 stars, 754 windows, max z 6.43, 738s
