@@ -4,3 +4,6 @@ tile 5980: 433438 stars, 756 windows, max z 3.95, 514s
 tile 5595: 326683 stars, 755 windows, max z 3.90, 476s
 tile 5724: 311596 stars, 754 windows, max z 3.36, 457s
 tile 5852: 271479 stars, 754 windows, max z 4.54, 392s
+tile 5468: 172246 stars, 756 windows, max z 3.65, 147s
+tile 5596: 151146 stars, 755 windows, max z 4.09, 122s
+tile 7904: 667800 stars, 755 windows, max z 3.69, 584s
