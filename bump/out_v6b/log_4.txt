@@ -10,3 +10,5 @@ tile 3903: 418924 stars, 760 windows, max z 4.41, 374s
 tile 3394: 454071 stars, 762 windows, max z 8.25, 488s
 tile 4172: 349058 stars, 753 windows, max z 5.77, 588s
 tile 4299: 346279 stars, 755 windows, max z 5.61, 513s
+tile 4300: 350913 stars, 755 windows, max z 6.57, 505s
+tile 4043: 348821 stars, 753 windows, max z 6.76, 521s
