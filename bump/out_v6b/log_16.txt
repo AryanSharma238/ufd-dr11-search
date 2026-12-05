@@ -84,3 +84,4 @@ tile 12039: 1248578 stars, 776 windows, max z 9.00, 979s
 tile 8174: 978980 stars, 753 windows, max z 4.76, 903s
 tile 8430: 934481 stars, 760 windows, max z 3.76, 850s
 tile 8302: 950348 stars, 758 windows, max z 6.64, 762s
+tile 8173: 951312 stars, 753 windows, max z 3.29, 846s
