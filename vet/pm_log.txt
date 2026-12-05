@@ -1,0 +1,3 @@
+h5_211 Gaia stars: window 108 ring/area-scaled 108.6 | best PM clump at (-2.30,-1.65) mas/yr: window 10 vs expected 4.70
+h5_361 Gaia stars: window 89 ring/area-scaled 78.8 | best PM clump at (-7.67,-8.32) mas/yr: window 4 vs expected 0.99
+CentaurusI(+) Gaia stars: window 103 ring/area-scaled 82.2 | best PM clump at (-0.01,-0.14) mas/yr: window 15 vs expected 0.73
