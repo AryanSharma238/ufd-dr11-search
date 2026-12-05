@@ -16,3 +16,5 @@ tile 9614: 1581749 stars, 753 windows, max z 3.38, 862s
 tile 9741: 1658393 stars, 756 windows, max z 2.87, 911s
 tile 9869: 1731749 stars, 755 windows, max z 4.51, 903s
 tile 9742: 1786948 stars, 756 windows, max z 7.16, 891s
+tile 9870: 1904916 stars, 755 windows, max z 6.77, 900s
+tile 12007: 3290791 stars, 756 windows, max z 12.61, 1063s
