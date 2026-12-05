@@ -3,3 +3,7 @@ tile 3532: 381695 stars, 761 windows, max z 3.49, 258s
 tile 3660: 363035 stars, 760 windows, max z 3.80, 248s
 tile 3787: 350910 stars, 760 windows, max z 4.21, 230s
 tile 3788: 362881 stars, 760 windows, max z 3.18, 228s
+tile 5593: 334253 stars, 755 windows, max z 3.33, 398s
+tile 5722: 380057 stars, 754 windows, max z 3.02, 327s
+tile 5850: 431461 stars, 754 windows, max z 3.72, 355s
+tile 5979: 482638 stars, 756 windows, max z 4.23, 354s
