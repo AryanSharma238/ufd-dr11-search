@@ -28,3 +28,5 @@ tile 11832: 2329218 stars, 757 windows, max z 14.54, 651s
 tile 8822: 597684 stars, 762 windows, max z 27.78, 633s
 tile 8950: 619744 stars, 755 windows, max z 3.55, 531s
 tile 10829: 1959257 stars, 759 windows, max z 15.68, 641s
+tile 10936: 2049736 stars, 742 windows, max z 30.53, 586s
+tile 10935: 2065626 stars, 756 windows, max z 14.43, 598s
