@@ -34,3 +34,6 @@ tile 9974: 1154758 stars, 754 windows, max z 8.99, 422s
 tile 10103: 1363160 stars, 754 windows, max z 8.57, 380s
 tile 10231: 1627046 stars, 752 windows, max z 7.96, 383s
 tile 10102: 1438711 stars, 754 windows, max z 3.18, 381s
+tile 10230: 1491750 stars, 752 windows, max z 5.55, 370s
+tile 10357: 1493445 stars, 751 windows, max z 11.40, 377s
+tile 10356: 1043226 stars, 753 windows, max z 3.69, 225s
