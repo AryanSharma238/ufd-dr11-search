@@ -21,3 +21,4 @@ tile 9827: 768834 stars, 755 windows, max z 5.58, 477s
 tile 9571: 852434 stars, 753 windows, max z 8.55, 614s
 tile 9699: 916171 stars, 756 windows, max z 7.56, 630s
 tile 9828: 975894 stars, 755 windows, max z 7.38, 528s
+tile 9572: 1099134 stars, 753 windows, max z 10.11, 626s
