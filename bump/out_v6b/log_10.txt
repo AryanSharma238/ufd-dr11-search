@@ -9,3 +9,5 @@ tile 5596: 151146 stars, 755 windows, max z 4.09, 122s
 tile 7904: 667800 stars, 755 windows, max z 3.69, 584s
 tile 8033: 769967 stars, 753 windows, max z 5.50, 539s
 tile 7905: 854674 stars, 755 windows, max z 4.94, 548s
+tile 8034: 897446 stars, 753 windows, max z 10.56, 519s
+tile 8932: 1246145 stars, 755 windows, max z 7.64, 657s
