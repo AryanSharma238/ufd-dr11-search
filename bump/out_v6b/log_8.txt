@@ -10,3 +10,5 @@ tile 6876: 449739 stars, 756 windows, max z 3.65, 539s
 tile 7004: 486399 stars, 756 windows, max z 4.96, 452s
 tile 8928: 719644 stars, 755 windows, max z 3.58, 638s
 tile 8672: 753278 stars, 761 windows, max z 4.04, 551s
+tile 8801: 783302 stars, 762 windows, max z 3.57, 548s
+tile 8929: 795723 stars, 755 windows, max z 4.79, 565s
