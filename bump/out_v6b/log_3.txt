@@ -32,3 +32,6 @@ tile 7532: 972063 stars, 756 windows, max z 3.51, 415s
 tile 7403: 896413 stars, 755 windows, max z 3.82, 408s
 tile 5613: 550405 stars, 755 windows, max z 3.58, 447s
 tile 5998: 567013 stars, 756 windows, max z 10.46, 405s
+tile 5485: 563303 stars, 756 windows, max z 3.58, 385s
+tile 5869: 588790 stars, 754 windows, max z 7.66, 364s
+tile 5741: 607903 stars, 754 windows, max z 3.72, 371s
