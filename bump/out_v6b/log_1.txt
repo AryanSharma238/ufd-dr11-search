@@ -191,3 +191,4 @@ tile 5176: 469747 stars, 756 windows, max z 7.45, 436s
 tile 5305: 446743 stars, 756 windows, max z 6.50, 330s
 tile 5309: 386681 stars, 756 windows, max z 5.16, 360s
 tile 5437: 378626 stars, 756 windows, max z 4.21, 322s
+tile 5438: 362340 stars, 756 windows, max z 4.46, 326s
