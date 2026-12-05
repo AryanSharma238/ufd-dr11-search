@@ -18,3 +18,14 @@ v6 bump hunt on complete data z = 0.0-1.1 at 2/3/4/8'. Cause: blind search loade
 tile edges the ring was truncated (expected counts halved; classifier compared to a one-sided ring). cand6 likewise
 discounted (also 8.6' from a redMaPPer cluster). Fix: scan_job6.py v6b pads each tile with its 8 neighbours and only
 scores centres inside the tile. Blind search restarted from scratch -> bump/out_v6b.
+
+## v6b vetting (first ~974 tiles), gates G1-G6 on complete data
+Round 1 (top 47 hotspots): 0 new pass (hot7 = M33 disk). Round 2 (397 hotspots z>5, |b|>20): 3 pass + known recoveries.
+Blind recoveries passing every gate: Centaurus I (known UFD, 0.4'), NGC 3109, M33 disk.
+Unknown survivors:
+  h5_361 RA 234.4618 Dec -83.7831: compact excess (z_star 6.9), dust matched, ring complete; excess is faint & RED
+          (g 22-24, g-r 1.3-1.6) -> most likely a background galaxy cluster. Gaia PM: no clump (4 vs 1).
+  h5_211 RA 297.4660 Dec -30.6333: compact spike <2' (z_star 5.3); excess includes blue turnoff-like stars g~21,
+          g-r~0.25 (DM~17, ~25 kpc, Sgr-stream distance). Gaia PM clump weak (10 vs 4.7, max over trials) and no
+          excess of Gaia-bright stars -> UNCONFIRMED; adjacent coverage hole. Needs deeper data to settle.
+Centaurus I control: Gaia PM clump 15 vs 0.7 at (-0.01,-0.14) mas/yr — test works on a real satellite.
