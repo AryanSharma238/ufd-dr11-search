@@ -33,3 +33,5 @@ tile 5551: 1361086 stars, 756 windows, max z 4.20, 378s
 tile 6064: 1094487 stars, 756 windows, max z 15.74, 372s
 tile 4789: 697627 stars, 756 windows, max z 9.63, 426s
 tile 4916: 701333 stars, 755 windows, max z 14.20, 336s
+tile 3130: 635314 stars, 754 windows, max z 3.60, 265s
+tile 3263: 489803 stars, 752 windows, max z 4.08, 266s
