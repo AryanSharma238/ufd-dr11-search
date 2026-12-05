@@ -18,3 +18,6 @@ tile 11388: 923874 stars, 753 windows, max z 7.36, 430s
 tile 4583: 721086 stars, 756 windows, max z 3.45, 469s
 tile 4455: 683608 stars, 754 windows, max z 3.69, 291s
 tile 4839: 779708 stars, 755 windows, max z 3.84, 413s
+tile 4711: 677025 stars, 756 windows, max z 4.05, 404s
+tile 4582: 545953 stars, 756 windows, max z 3.97, 384s
+tile 4454: 425308 stars, 754 windows, max z 4.81, 325s
