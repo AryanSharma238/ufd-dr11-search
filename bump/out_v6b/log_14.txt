@@ -5,3 +5,5 @@ tile 3229: 885510 stars, 752 windows, max z 4.21, 365s
 tile 3230: 993327 stars, 752 windows, max z 7.18, 346s
 tile 3357: 978797 stars, 755 windows, max z 10.04, 411s
 tile 3358: 1101020 stars, 755 windows, max z 9.69, 436s
+tile 10749: 4391501 stars, 749 windows, max z 19.94, 822s
+tile 10636: 4791883 stars, 753 windows, max z 13.59, 545s
