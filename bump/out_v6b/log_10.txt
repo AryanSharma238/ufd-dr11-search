@@ -3,3 +3,5 @@ tile 11997: 2838553 stars, 754 windows, max z 10.60, 975s
 tile 10488: 1186723 stars, 753 windows, max z 7.85, 958s
 tile 10487: 1183686 stars, 754 windows, max z 9.39, 909s
 tile 10606: 1083741 stars, 751 windows, max z 11.11, 572s
+tile 10605: 1190938 stars, 754 windows, max z 18.33, 802s
+tile 10720: 1335553 stars, 747 windows, max z 14.39, 362s
