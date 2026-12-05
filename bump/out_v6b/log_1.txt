@@ -83,3 +83,12 @@ tile 3356: 858401 stars, 755 windows, max z 6.90, 341s
 tile 3100: 792578 stars, 754 windows, max z 3.50, 203s
 tile 5535: 1971715 stars, 756 windows, max z 12.04, 596s
 tile 5536: 2448519 stars, 756 windows, max z 7.36, 402s
+tile 5792: 2840945 stars, 754 windows, max z 17.17, 395s
+tile 3616: 953640 stars, 761 windows, max z 11.50, 368s
+tile 3489: 786482 stars, 762 windows, max z 11.30, 230s
+tile 3872: 979854 stars, 760 windows, max z 8.46, 221s
+tile 3745: 542840 stars, 760 windows, max z 12.27, 92s
+tile 3617: 330556 stars, 761 windows, max z 1.29, 13s
+tile 3490: 331794 stars, 762 windows, max z 6.13, 129s
+tile 3873: 165128 stars, 760 windows, max z 1.20, 45s
+tile 3746: 72850 stars, 760 windows, max z 0.00, 16s
