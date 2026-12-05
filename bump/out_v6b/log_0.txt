@@ -14,3 +14,6 @@ tile 3688: 734725 stars, 760 windows, max z 3.40, 414s
 tile 11766: 1613684 stars, 756 windows, max z 5.72, 605s
 tile 11699: 1609980 stars, 755 windows, max z 7.45, 523s
 tile 7150: 729216 stars, 756 windows, max z 5.42, 524s
+tile 7406: 807133 stars, 755 windows, max z 3.31, 461s
+tile 7278: 826874 stars, 755 windows, max z 3.73, 422s
+tile 7149: 848950 stars, 756 windows, max z 5.63, 469s
