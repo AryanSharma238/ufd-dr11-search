@@ -10,3 +10,5 @@ tile 10465: 1497301 stars, 751 windows, max z 9.70, 632s
 tile 3947: 555506 stars, 758 windows, max z 3.75, 593s
 tile 4203: 575560 stars, 753 windows, max z 3.10, 549s
 tile 4074: 604377 stars, 753 windows, max z 6.76, 510s
+tile 3946: 634595 stars, 758 windows, max z 7.92, 556s
+tile 4330: 618210 stars, 755 windows, max z 3.63, 522s
