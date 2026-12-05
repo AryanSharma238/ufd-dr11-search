@@ -24,3 +24,5 @@ Traceback (most recent call last):
 ValueError: No objects to concatenate
 tile 9588: 986815 stars, 753 windows, max z 3.33, 723s
 tile 9587: 1125540 stars, 753 windows, max z 10.73, 694s
+tile 9715: 1158550 stars, 756 windows, max z 9.75, 698s
+tile 9844: 1175608 stars, 755 windows, max z 12.10, 730s
