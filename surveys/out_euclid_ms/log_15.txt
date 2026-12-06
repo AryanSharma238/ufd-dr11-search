@@ -10,3 +10,9 @@ tile 504: 119844 stars, 1745 windows, max z 5.12 (903s)
 tile 570: 110072 stars, 1741 windows, max z 6.41 (954s)
 tile 650: 44111 stars, 1737 windows, max z 4.35 (765s)
 tile 742: 253225 stars, 1742 windows, max z 4.23 (1689s)
+tile 987: 267358 stars, 1742 windows, max z 37.05 (1602s)
+tile 1178: 38361 stars, 1742 windows, max z 7.47 (41s)
+tile 1812 skip: 0 stars
+tile 2059 skip: 0 stars
+tile 5699 skip: 0 stars
+tile 8024: 71140 stars, 1741 windows, max z 4.99 (691s)
