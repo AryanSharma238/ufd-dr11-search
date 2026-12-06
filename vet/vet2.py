@@ -32,7 +32,12 @@ def pz(n, mu): return float(norm.isf(max(poisson.sf(n - 1, mu), 1e-300))) if n >
 def test(d):
     clean = (d.MASKBITS.astype(int) & (2 | 2048)) == 0; ok = np.isfinite(d.g) & np.isfinite(d.r) & (d.g < 24.5) & (d.r < 24.5)
     star = clean & ok & (d.TYPE == "PSF") & (d.eg < 0.2171) & (d.er < 0.2171); gal = clean & ok & (d.TYPE != "PSF")
-    W, R = d.rad < 3, (d.rad > 6) & (d.rad < 15); A = (15**2 - 6**2) / 9
+    W, R = d.rad < 3, (d.rad > 6) & (d.rad < 15)
+    # hole-aware area ratio: fraction of 0.5'x0.5' cells containing ANY catalogued object (stars+galaxies) = covered sky
+    def covered(mask_r):
+        gx = np.arange(-15, 15, 0.5); X, Y = np.meshgrid(gx + 0.25, gx + 0.25); rr = np.hypot(X, Y); inside = mask_r(rr)
+        H, _, _ = np.histogram2d(d.x, d.y, [np.append(gx, 15), np.append(gx, 15)]); return (inside & (H.T > 0)).sum() * 0.25
+    aw = covered(lambda rr: rr < 3); ar = covered(lambda rr: (rr > 6) & (rr < 15)); A = ar / max(aw, 1e-9)
     def ex(sel): n = int((sel & W).sum()); mu = (sel & R).sum() / A; return n, mu, pz(n, mu)
     o = {}
     o["n_star"], o["exp_star"], o["z_star"] = ex(star); _, _, o["z_gal"] = ex(gal); _, _, o["z_bright"] = ex(star & (d.g < 23.5))
@@ -46,8 +51,18 @@ def test(d):
     ebv = -2.5 * np.log10(d.MW_TRANSMISSION_G.clip(1e-3)) / 3.214   # SFD E(B-V) from the survey's own extinction column
     o["ebv_win"] = float(np.nanmedian(ebv[W])); o["ebv_ring"] = float(np.nanmedian(ebv[R])); o["debv"] = o["ebv_win"] - o["ebv_ring"]
     o["ring_coverage"] = float(np.histogram(np.degrees(np.arctan2(d.y[R], d.x[R])), np.arange(-180, 181, 30))[0].clip(0, 1).mean())
+    # G7 local uniqueness: same star-excess test on a 1' grid over the surrounding 1x1 deg; candidate must beat 99% of it
+    from scipy.spatial import cKDTree
+    P = d[star]; T = cKDTree(np.c_[P.x, P.y]); zz = []
+    for gx in np.arange(-30, 30.1, 1.5):
+        for gy in np.arange(-30, 30.1, 1.5):
+            if np.hypot(gx, gy) < 6: continue
+            n = len(T.query_ball_point([gx, gy], 3)); rg = len(T.query_ball_point([gx, gy], 15)) - len(T.query_ball_point([gx, gy], 6))
+            zz.append(pz(n, rg / ((15**2 - 6**2) / 9)))
+    o["local_frac_higher"] = float(np.mean(np.array(zz) >= o["z_star"])) if zz else 1.0
+    o["G7"] = o["local_frac_higher"] < 0.01
     o["G1"] = o["z_star"] > 3; o["G2"] = o["z_gal"] < max(3, o["z_star"]); o["G3"] = (abs(o["ddepth_mag"]) < 0.15) & (abs(o["dnobs"]) <= 1)
-    o["G4"] = o["z_bright"] > 2; o["G5"] = o["z_bump6_full"] > 4; o["G6"] = (abs(o["debv"]) < 0.02) & (o["ring_coverage"] > 0.99); o["PASS"] = all(o[k] for k in ("G1", "G2", "G3", "G4", "G5", "G6"))
+    o["G4"] = o["z_bright"] > 2; o["G5"] = o["z_bump6_full"] > 4; o["G6"] = (abs(o["debv"]) < 0.02) & (o["ring_coverage"] > 0.99); o["PASS"] = all(o[k] for k in ("G1", "G2", "G3", "G4", "G5", "G6", "G7"))
     return o
 if __name__ == "__main__":
     C = pd.read_csv(sys.argv[1]); rows = []
