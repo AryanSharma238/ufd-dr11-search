@@ -1,0 +1,2 @@
+job 13: 112 tiles
+tile 12280: 1164167 stars, 756 windows, max z 4.50, 877s
