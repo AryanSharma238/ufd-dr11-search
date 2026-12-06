@@ -5,3 +5,6 @@ tile 244: 124295 stars, 1746 windows, max z 4.01 (472s)
 tile 290: 119046 stars, 1743 windows, max z 3.77 (452s)
 tile 338: 118182 stars, 1726 windows, max z 13.23 (458s)
 tile 389: 30010 stars, 1749 windows, max z 3.29 (13s)
+tile 442: 100451 stars, 1742 windows, max z 4.30 (445s)
+tile 469 skip: 0 stars
+tile 529: 112976 stars, 1742 windows, max z 6.78 (581s)
