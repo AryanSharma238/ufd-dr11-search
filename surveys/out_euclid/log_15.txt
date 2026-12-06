@@ -15,3 +15,6 @@ tile 1178: 15267 stars, 753 windows, max z 3.66 (17s)
 tile 1812 skip: 0 stars
 tile 2059 skip: 0 stars
 tile 5699 skip: 0 stars
+tile 8024: 36849 stars, 753 windows, max z 2.75 (434s)
+tile 8408: 49174 stars, 760 windows, max z 3.63 (361s)
+tile 8662: 52628 stars, 761 windows, max z 3.39 (572s)
