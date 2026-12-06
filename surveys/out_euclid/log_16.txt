@@ -22,3 +22,8 @@ tile 8801: 30729 stars, 762 windows, max z 6.11 (54s)
 tile 9027 skip: 0 stars
 tile 9150 skip: 0 stars
 tile 9181: 21898 stars, 754 windows, max z 2.44 (34s)
+tile 9301: 54243 stars, 757 windows, max z 3.09 (307s)
+tile 9421: 37111 stars, 755 windows, max z 3.45 (289s)
+tile 9441: 8700 stars, 755 windows, max z 0.00 (5s)
+tile 9561: 68578 stars, 753 windows, max z 2.89 (296s)
+tile 9683: 28195 stars, 756 windows, max z 17.27 (174s)
