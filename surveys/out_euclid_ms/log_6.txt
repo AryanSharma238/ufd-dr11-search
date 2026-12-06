@@ -2,3 +2,5 @@ tile 99: 41619 stars, 1745 windows, max z 3.07 (104s)
 tile 149 skip: 0 stars
 tile 196: 88861 stars, 1748 windows, max z 4.50 (440s)
 tile 240: 119553 stars, 1748 windows, max z 4.12 (500s)
+tile 286: 85217 stars, 1748 windows, max z 4.15 (468s)
+tile 334: 112688 stars, 1744 windows, max z 4.22 (480s)
