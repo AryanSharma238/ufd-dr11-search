@@ -1,0 +1,5 @@
+tile 9983: 110539 stars, 187 windows, max z 3.13 (287s)
+tile 9856: 98308 stars, 189 windows, max z 2.66 (203s)
+tile 9857: 102166 stars, 189 windows, max z 3.01 (216s)
+tile 9729: 91599 stars, 189 windows, max z 3.98 (248s)
+tile 9728: 89116 stars, 189 windows, max z 3.34 (207s)
