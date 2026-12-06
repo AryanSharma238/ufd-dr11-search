@@ -1,0 +1,1 @@
+tile 128: 46993 stars, 1743 windows, max z 2.83 (78s)
