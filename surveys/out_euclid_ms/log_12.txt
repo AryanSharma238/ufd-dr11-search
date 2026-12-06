@@ -9,3 +9,5 @@ tile 444: 136629 stars, 1751 windows, max z 37.05 (1089s)
 tile 490 skip: 0 stars
 tile 533 skip: 0 stars
 tile 641: 69937 stars, 1748 windows, max z 4.94 (937s)
+tile 739: 198188 stars, 1740 windows, max z 4.47 (1548s)
+tile 905: 109804 stars, 1749 windows, max z 4.75 (198s)
