@@ -1,0 +1,3 @@
+job 10: 106 tiles
+tile 7339: 1805405 stars, 755 windows, max z 4.97, 496s
+tile 7466: 1682941 stars, 755 windows, max z 5.61, 388s
