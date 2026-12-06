@@ -1,0 +1,6 @@
+tile 11101: 22261 stars, 189 windows, max z 3.33 (190s)
+tile 11100: 22977 stars, 188 windows, max z 3.92 (174s)
+tile 11001: 17870 stars, 189 windows, max z 2.37 (177s)
+tile 11002: 17950 stars, 190 windows, max z 2.88 (177s)
+tile 10899: 17624 stars, 189 windows, max z 3.17 (179s)
+tile 10898: 17192 stars, 189 windows, max z 3.89 (176s)
