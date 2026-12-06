@@ -30,3 +30,7 @@ tile 9661 skip: 0 stars
 tile 9692: 78861 stars, 756 windows, max z 3.68 (480s)
 tile 9816: 41466 stars, 755 windows, max z 3.63 (349s)
 tile 9940: 20670 stars, 754 windows, max z 1.34 (30s)
+tile 10063: 45963 stars, 754 windows, max z 2.90 (493s)
+tile 10083: 6322 stars, 754 windows, max z 3.36 (19s)
+tile 10203: 91075 stars, 753 windows, max z 3.55 (516s)
+tile 10322: 60545 stars, 751 windows, max z 3.45 (500s)
