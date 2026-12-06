@@ -49,6 +49,8 @@ def _window_z6(X, g, eg, win, side, margin=0.3):
     n1, n0 = len(win), len(side)
     if n1 < 10 or n0 < 100: return 0.0
     if n0 > 4000: side = np.random.default_rng(0).choice(side, 4000, replace=False)
+    if n1 > 2000:                                   # very rich window (e.g. a bright dwarf): subsample, keeps cost bounded
+        win = np.random.default_rng(1).choice(win, 2000, replace=False); n1 = 2000
     Xa = np.r_[X[win], X[side]]; Xa = Xa[:, [len(np.unique(Xa[np.isfinite(Xa[:, k]), k])) >= 2 for k in range(Xa.shape[1])]]; y = np.r_[np.ones(len(win)), np.zeros(len(side))]
     return _z95(_cv_scores(Xa, y, (0,)), y)
 
