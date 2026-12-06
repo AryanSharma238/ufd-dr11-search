@@ -1,0 +1,2 @@
+tile 12279: 106368 stars, 211 windows, max z 4.87 (514s)
+tile 12278: 88228 stars, 211 windows, max z 3.11 (474s)
