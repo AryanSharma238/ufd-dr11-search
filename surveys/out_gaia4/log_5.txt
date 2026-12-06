@@ -1,0 +1,7 @@
+tile 1353: 12226 stars, 189 windows, max z 2.67 (168s)
+tile 1352: 12307 stars, 186 windows, max z 3.54 (156s)
+tile 1250: 12299 stars, 187 windows, max z 2.52 (169s)
+tile 1929: 13875 stars, 194 windows, max z 2.67 (164s)
+tile 1807: 13406 stars, 194 windows, max z 2.80 (158s)
+tile 1806: 13610 stars, 189 windows, max z 4.32 (160s)
+tile 1688: 13342 stars, 189 windows, max z 2.52 (159s)
