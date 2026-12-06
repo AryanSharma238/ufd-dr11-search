@@ -4,3 +4,5 @@ tile 12270: 1303038 stars, 754 windows, max z 9.54, 796s
 tile 12256: 1418858 stars, 752 windows, max z 7.11, 740s
 tile 12162: 2184591 stars, 756 windows, max z 8.15, 571s
 tile 10500: 2556828 stars, 755 windows, max z 25.67, 561s
+tile 10501: 2937572 stars, 754 windows, max z 19.64, 511s
+tile 10618: 2466345 stars, 755 windows, max z 16.08, 457s
