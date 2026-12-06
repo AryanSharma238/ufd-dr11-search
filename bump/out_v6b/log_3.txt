@@ -19,3 +19,5 @@ tile 3350: 522239 stars, 755 windows, max z 5.00, 682s
 tile 12221: 1236748 stars, 756 windows, max z 7.75, 992s
 tile 12196: 1326607 stars, 754 windows, max z 7.30, 929s
 tile 5021: 1429007 stars, 755 windows, max z 3.51, 964s
+tile 5277: 1494942 stars, 756 windows, max z 10.81, 843s
+tile 5149: 1511058 stars, 756 windows, max z 5.25, 854s
