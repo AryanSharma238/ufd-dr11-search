@@ -1,0 +1,1 @@
+tile 127: 69585 stars, 1739 windows, max z 4.34 (534s)
