@@ -1,0 +1,6 @@
+tile 8442: 63193 stars, 760 windows, max z 4.92 (179s)
+tile 8701: 34921 stars, 761 windows, max z 3.13 (45s)
+tile 8959: 49447 stars, 755 windows, max z 4.17 (120s)
+tile 9209: 33454 stars, 754 windows, max z 7.26 (76s)
+tile 9351: 83323 stars, 757 windows, max z 5.79 (335s)
+tile 9590: 114609 stars, 753 windows, max z 4.63 (408s)
