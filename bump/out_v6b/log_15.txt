@@ -22,3 +22,4 @@ tile 3361: 778396 stars, 755 windows, max z 7.32, 359s
 tile 3234: 668951 stars, 752 windows, max z 5.26, 607s
 tile 10402: 2826714 stars, 751 windows, max z 10.32, 1012s
 tile 10277: 3151578 stars, 753 windows, max z 13.35, 989s
+tile 10021: 3123990 stars, 754 windows, max z 16.86, 1151s
