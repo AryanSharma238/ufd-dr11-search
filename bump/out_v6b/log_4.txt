@@ -2,3 +2,5 @@ job 4: 109 tiles
 tile 9125: 1578354 stars, 752 windows, max z 18.25, 861s
 tile 9252: 1555346 stars, 754 windows, max z 18.53, 452s
 tile 8105: 2242804 stars, 753 windows, max z 9.37, 752s
+tile 7849: 1657744 stars, 754 windows, max z 8.25, 510s
+tile 7976: 2012240 stars, 755 windows, max z 10.58, 637s
