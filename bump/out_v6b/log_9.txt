@@ -15,3 +15,6 @@ tile 5915: 1400125 stars, 754 windows, max z 4.20, 701s
 tile 5788: 1440765 stars, 754 windows, max z 5.70, 723s
 tile 5660: 1473820 stars, 755 windows, max z 5.27, 709s
 tile 5916: 1654499 stars, 754 windows, max z 6.97, 750s
+tile 11910: 1787154 stars, 750 windows, max z 6.22, 903s
+tile 9890: 820959 stars, 755 windows, max z 0.00, 393s
+tile 2979: 166801 stars, 757 windows, max z 1.88, 48s
