@@ -45,3 +45,4 @@ tile 10112: 875603 stars, 754 windows, max z 9.36, 639s
 tile 10111: 1025996 stars, 754 windows, max z 5.02, 653s
 tile 10239: 934191 stars, 754 windows, max z 9.68, 643s
 tile 10366: 1137181 stars, 761 windows, max z 4.29, 610s
+tile 10365: 1149196 stars, 753 windows, max z 10.21, 650s
