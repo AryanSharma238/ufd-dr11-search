@@ -8,3 +8,5 @@ tile 10486: 1117724 stars, 755 windows, max z 8.41, 500s
 tile 10485: 1001095 stars, 752 windows, max z 6.14, 523s
 tile 10604: 1425348 stars, 755 windows, max z 26.92, 378s
 tile 10603: 1506823 stars, 753 windows, max z 14.96, 543s
+tile 10718: 1899952 stars, 753 windows, max z 15.46, 497s
+tile 10717: 1971830 stars, 754 windows, max z 12.07, 607s
