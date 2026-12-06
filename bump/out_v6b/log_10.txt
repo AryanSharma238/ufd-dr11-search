@@ -20,3 +20,5 @@ tile 10372: 1400277 stars, 750 windows, max z 17.59, 538s
 tile 12240: 1404528 stars, 762 windows, max z 37.05, 804s
 tile 12193: 1763847 stars, 756 windows, max z 5.23, 669s
 tile 3985: 432810 stars, 758 windows, max z 3.88, 554s
+tile 3986: 442189 stars, 758 windows, max z 3.50, 483s
+tile 5278: 1642095 stars, 756 windows, max z 12.63, 702s
