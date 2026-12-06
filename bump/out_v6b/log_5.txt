@@ -41,3 +41,5 @@ tile 3001: 702821 stars, 757 windows, max z 3.54, 357s
 tile 3000: 650549 stars, 757 windows, max z 7.48, 327s
 tile 3134: 505204 stars, 754 windows, max z 3.59, 353s
 tile 3261: 541107 stars, 752 windows, max z 3.65, 411s
+tile 3389: 522591 stars, 755 windows, max z 7.53, 455s
+tile 3390: 490048 stars, 755 windows, max z 7.06, 337s
