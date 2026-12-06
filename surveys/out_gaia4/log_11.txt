@@ -1,0 +1,6 @@
+tile 6150: 23411 stars, 189 windows, max z 2.56 (202s)
+tile 6023: 23150 stars, 190 windows, max z 3.46 (197s)
+tile 6277: 23298 stars, 189 windows, max z 2.49 (190s)
+tile 6149: 22851 stars, 189 windows, max z 2.60 (185s)
+tile 6148: 22576 stars, 189 windows, max z 2.95 (189s)
+tile 6021: 21838 stars, 190 windows, max z 2.62 (192s)
