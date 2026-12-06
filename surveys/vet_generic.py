@@ -12,6 +12,7 @@ from scipy.stats import poisson, norm
 from scipy.spatial import cKDTree
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path[:0] = [ROOT + "/surveys", ROOT + "/bump"]
 A = importlib.import_module(sys.argv[1]); C = pd.read_csv(sys.argv[2]); OUT = sys.argv[3]
+if len(sys.argv) > 5: C = C.iloc[int(sys.argv[4])::int(sys.argv[5])]
 RW, R0, R1 = (getattr(A, k, v) for k, v in (("RW", 3), ("R0", 6), ("R1", 15)))
 def pz(n, mu): return float(norm.isf(max(poisson.sf(n - 1, mu), 1e-300))) if n > mu else 0.0
 def xy(d, ra, dec): return np.c_[(((d.ra.values - ra + 180) % 360) - 180) * np.cos(np.radians(dec)) * 60, (d.dec.values - dec) * 60]

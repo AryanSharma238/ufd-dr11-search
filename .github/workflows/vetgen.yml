@@ -1,0 +1,25 @@
+name: vet-generic
+on:
+  workflow_dispatch:
+    inputs:
+      adapter: {required: true}
+      cands: {required: true}
+      tag: {required: true}
+permissions: {contents: write}
+concurrency: {group: "vetgen-${{ inputs.tag }}", cancel-in-progress: false}
+jobs:
+  vet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    strategy: {fail-fast: false, matrix: {job: [0,1,2,3,4,5,6,7,8,9]}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q numpy pandas scipy scikit-learn==1.9.1 healpy pyarrow fsspec aiohttp
+      - name: Clone LVDB (known-object catalogue)
+        run: git clone -q --depth 1 https://github.com/apace7/local_volume_database /tmp/lvdb && mkdir -p lvdb && cp /tmp/lvdb/data/*.csv lvdb/
+      - run: |
+          python surveys/vet_generic.py ${{ inputs.adapter }} ${{ inputs.cands }} vet/surveys/vg_${{ inputs.tag }}_${{ matrix.job }}.csv ${{ matrix.job }} 10 > vet/surveys/vg_${{ inputs.tag }}_${{ matrix.job }}.log 2>&1 || true
+          git config user.name vet-bot; git config user.email actions@users.noreply.github.com
+          B=vg/${{ inputs.tag }}/${{ github.run_id }}-${{ matrix.job }}; git checkout -q -b $B; git add -f vet/surveys; git commit -qm vet; git push -qf origin $B
