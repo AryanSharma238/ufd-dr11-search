@@ -18,7 +18,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: pip install -q numpy pandas scipy scikit-learn==1.9.1 healpy
+      - run: pip install -q numpy pandas scipy scikit-learn==1.9.1 healpy pyarrow
       - name: Scan (pushes partial results every 20 min)
         env: {OMP_NUM_THREADS: "4"}
         run: |
