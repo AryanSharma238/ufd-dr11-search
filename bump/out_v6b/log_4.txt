@@ -40,3 +40,4 @@ tile 3892: 900746 stars, 760 windows, max z 14.49, 880s
 tile 3765: 888082 stars, 760 windows, max z 8.82, 794s
 tile 3637: 853828 stars, 761 windows, max z 10.45, 757s
 tile 3636: 891986 stars, 761 windows, max z 12.11, 809s
+tile 3509: 799319 stars, 762 windows, max z 12.43, 821s
