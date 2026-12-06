@@ -4,3 +4,6 @@ tile 9252: 1555346 stars, 754 windows, max z 18.53, 452s
 tile 8105: 2242804 stars, 753 windows, max z 9.37, 752s
 tile 7849: 1657744 stars, 754 windows, max z 8.25, 510s
 tile 7976: 2012240 stars, 755 windows, max z 10.58, 637s
+tile 8104: 1841679 stars, 753 windows, max z 9.98, 588s
+tile 7720: 1015742 stars, 756 windows, max z 9.84, 223s
+tile 7848: 1739485 stars, 754 windows, max z 8.08, 452s
