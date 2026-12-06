@@ -2,3 +2,6 @@ tile 97: 31461 stars, 1743 windows, max z 17.81 (190s)
 tile 136: 98937 stars, 1743 windows, max z 5.20 (690s)
 tile 186 skip: 0 stars
 tile 238: 127532 stars, 1744 windows, max z 4.16 (837s)
+tile 284: 121519 stars, 1733 windows, max z 5.93 (824s)
+tile 332: 117668 stars, 1748 windows, max z 7.07 (834s)
+tile 373 skip: 0 stars
