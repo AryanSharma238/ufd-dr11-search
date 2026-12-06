@@ -1,0 +1,2 @@
+tile 73: 7483 stars, 1743 windows, max z 0.00 (3s)
+tile 131: 123020 stars, 1792 windows, max z 3.64 (876s)
