@@ -1,3 +1,7 @@
 tile 7356: 18715 stars, 189 windows, max z 2.82 (436s)
 tile 8000: 16011 stars, 190 windows, max z 3.58 (318s)
 tile 7872: 16064 stars, 190 windows, max z 3.02 (317s)
+tile 7999: 15929 stars, 190 windows, max z 3.06 (328s)
+tile 7744: 15701 stars, 189 windows, max z 28.30 (325s)
+tile 7745: 15460 stars, 189 windows, max z 3.31 (325s)
+tile 7617: 15343 stars, 190 windows, max z 2.63 (320s)
