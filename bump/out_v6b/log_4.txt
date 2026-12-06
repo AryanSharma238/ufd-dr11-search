@@ -16,3 +16,5 @@ tile 3988: 487398 stars, 758 windows, max z 10.31, 536s
 tile 4244: 499846 stars, 753 windows, max z 5.04, 503s
 tile 4371: 495642 stars, 755 windows, max z 3.93, 495s
 tile 11789: 3178811 stars, 756 windows, max z 12.25, 768s
+tile 11724: 3388039 stars, 756 windows, max z 11.97, 658s
+tile 12011: 1898904 stars, 755 windows, max z 4.55, 659s
