@@ -19,3 +19,4 @@ tile 5954 skip: 0 stars
 tile 8154: 15811 stars, 1741 windows, max z 0.00 (3s)
 tile 8534: 75025 stars, 1755 windows, max z 10.01 (761s)
 tile 8672: 71375 stars, 1757 windows, max z 13.71 (519s)
+tile 8918: 108575 stars, 1741 windows, max z 4.04 (976s)
