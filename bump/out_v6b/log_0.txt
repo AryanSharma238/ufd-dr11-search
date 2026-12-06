@@ -146,3 +146,5 @@ tile 4154: 499625 stars, 753 windows, max z 7.01, 674s
 tile 4282: 528097 stars, 753 windows, max z 5.79, 679s
 tile 4283: 472992 stars, 753 windows, max z 5.11, 702s
 tile 4409: 541501 stars, 755 windows, max z 6.59, 682s
+tile 4410: 496723 stars, 755 windows, max z 4.60, 679s
+tile 4031: 412106 stars, 758 windows, max z 4.39, 645s
