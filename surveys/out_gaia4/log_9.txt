@@ -1,0 +1,2 @@
+tile 3007: 37343 stars, 189 windows, max z 2.90 (410s)
+tile 3261: 36421 stars, 190 windows, max z 2.47 (413s)
