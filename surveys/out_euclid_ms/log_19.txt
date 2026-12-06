@@ -1,2 +1,7 @@
 tile 130: 114025 stars, 1748 windows, max z 9.18 (454s)
 tile 170: 97200 stars, 1744 windows, max z 4.06 (248s)
+tile 210: 195147 stars, 1722 windows, max z 4.28 (660s)
+tile 256 skip: 0 stars
+tile 301: 144301 stars, 1746 windows, max z 4.68 (502s)
+tile 350: 86480 stars, 1748 windows, max z 4.10 (144s)
+tile 398: 78013 stars, 1754 windows, max z 3.35 (326s)
