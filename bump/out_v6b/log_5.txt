@@ -26,3 +26,5 @@ tile 7062: 1045644 stars, 756 windows, max z 4.16, 644s
 tile 11654: 3540677 stars, 755 windows, max z 16.77, 733s
 tile 11581: 3389233 stars, 755 windows, max z 19.33, 621s
 tile 11504: 3292643 stars, 756 windows, max z 26.43, 755s
+tile 11423: 2801071 stars, 752 windows, max z 20.98, 608s
+tile 11852: 1970474 stars, 755 windows, max z 14.88, 746s
