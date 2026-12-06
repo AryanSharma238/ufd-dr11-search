@@ -1,0 +1,10 @@
+# Survey candidate verification summary
+Euclid DR1 (~90% of tiles): 87 candidates verified (41 + 46), 0 survive. All explained: no stellar excess (most),
+  Fornax dSph outskirts, M81 group, Fornax galaxy cluster (NGC 1399), X-ray galaxy clusters, faint-only galaxy excess.
+SMASH DR2 (~83% of tiles, outside LMC 8 deg / SMC 4 deg bodies): 43 candidates verified, 2 passed all 5 star gates:
+  c591 (31.157, -73.365): inside Gaia cluster HSC 2465 (Hunt & Reffert; centre 6.9', r50 ~8.7') -> known.
+  c520 (35.102, -68.168): passed all gates + Gaia DR4 motion support, no catalogued cluster (Bica 2020, Hunt & Reffert
+        2023/24, SIMBAD); smooth extended profile. KILLED by independent DELVE DR3 morphology: stars 86 vs 97.5 expected
+        (no excess), galaxies 1055 vs 959 (z=3.0) -> SMASH 'prob' misclassified compact galaxies; image shows an
+        uncatalogued background galaxy group (elliptical + companions). Not a dwarf.
+Lesson -> pipeline: add an independent-survey morphology gate (DELVE spread_model) for SMASH/DR11 candidates.
