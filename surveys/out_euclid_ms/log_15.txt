@@ -1,2 +1,4 @@
 tile 126: 74385 stars, 1751 windows, max z 3.29 (513s)
 tile 165: 145336 stars, 1737 windows, max z 4.62 (1019s)
+tile 205: 146302 stars, 1746 windows, max z 4.94 (1203s)
+tile 249: 70928 stars, 1744 windows, max z 4.87 (443s)
