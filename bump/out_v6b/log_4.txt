@@ -22,3 +22,5 @@ tile 11962: 1991850 stars, 756 windows, max z 9.82, 656s
 tile 11909: 2062675 stars, 755 windows, max z 13.95, 663s
 tile 3999: 1471606 stars, 758 windows, max z 3.60, 695s
 tile 4255: 1653537 stars, 753 windows, max z 7.69, 575s
+tile 4127: 1617711 stars, 753 windows, max z 7.57, 565s
+tile 4000: 1382457 stars, 758 windows, max z 3.81, 557s
