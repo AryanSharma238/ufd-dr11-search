@@ -23,3 +23,4 @@ tile 10638: 3369569 stars, 755 windows, max z 15.16, 834s
 tile 10521: 3713247 stars, 752 windows, max z 10.07, 815s
 tile 10750: 3654830 stars, 755 windows, max z 20.17, 1093s
 tile 10637: 4071443 stars, 751 windows, max z 15.16, 932s
+tile 10520: 4507282 stars, 754 windows, max z 29.53, 915s
