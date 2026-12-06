@@ -3,3 +3,5 @@ tile 9255: 3921723 stars, 754 windows, max z 15.04, 1162s
 tile 9383: 5138719 stars, 757 windows, max z 30.01, 1030s
 tile 9510: 5646054 stars, 755 windows, max z 25.80, 988s
 tile 9127: 2663317 stars, 752 windows, max z 13.54, 850s
+tile 9254: 3826685 stars, 754 windows, max z 19.45, 956s
+tile 9382: 4711959 stars, 757 windows, max z 18.21, 984s
