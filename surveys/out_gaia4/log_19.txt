@@ -1,2 +1,5 @@
 tile 11344: 289231 stars, 189 windows, max z 3.06 (430s)
 tile 11256: 247952 stars, 189 windows, max z 4.46 (432s)
+tile 11431: 204749 stars, 189 windows, max z 37.05 (431s)
+tile 11347: 148322 stars, 189 windows, max z 2.94 (427s)
+tile 11346: 178931 stars, 190 windows, max z 3.53 (427s)
