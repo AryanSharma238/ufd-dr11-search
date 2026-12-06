@@ -2,3 +2,7 @@ tile 101: 31375 stars, 756 windows, max z 3.06 (150s)
 tile 158: 11028 stars, 755 windows, max z 0.00 (4s)
 tile 198: 62735 stars, 756 windows, max z 3.54 (500s)
 tile 242: 58559 stars, 745 windows, max z 4.41 (519s)
+tile 288: 60000 stars, 745 windows, max z 3.36 (529s)
+tile 336: 14992 stars, 759 windows, max z 2.31 (88s)
+tile 387: 74916 stars, 760 windows, max z 11.13 (481s)
+tile 430 skip: 0 stars
