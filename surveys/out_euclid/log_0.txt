@@ -33,3 +33,6 @@ tile 9935: 37803 stars, 754 windows, max z 3.31 (362s)
 tile 10058 skip: 447 stars
 tile 10078: 113793 stars, 754 windows, max z 3.37 (694s)
 tile 10198: 64655 stars, 752 windows, max z 3.92 (637s)
+tile 10317: 33904 stars, 750 windows, max z 4.02 (489s)
+tile 10337: 71848 stars, 751 windows, max z 3.72 (299s)
+tile 10453: 91345 stars, 751 windows, max z 3.65 (673s)
