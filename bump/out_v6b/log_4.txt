@@ -3,3 +3,5 @@ tile 9589: 908926 stars, 753 windows, max z 9.15, 625s
 tile 9717: 998697 stars, 756 windows, max z 9.15, 561s
 tile 9716: 1138613 stars, 756 windows, max z 7.96, 562s
 tile 9845: 1275350 stars, 755 windows, max z 9.54, 561s
+tile 9338: 687614 stars, 757 windows, max z 7.74, 581s
+tile 9466: 717954 stars, 755 windows, max z 7.16, 541s
