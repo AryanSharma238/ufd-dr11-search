@@ -1,2 +1,4 @@
 job 9: 97 tiles
 tile 3477: 500665 stars, 762 windows, max z 5.65, 734s
+tile 3604: 494921 stars, 761 windows, max z 4.79, 652s
+tile 3605: 515382 stars, 761 windows, max z 6.95, 587s
