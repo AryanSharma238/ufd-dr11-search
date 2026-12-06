@@ -23,3 +23,4 @@ tile 11063: 4079289 stars, 742 windows, max z 20.79, 956s
 tile 10962: 4519108 stars, 742 windows, max z 27.55, 884s
 tile 10857: 4969045 stars, 744 windows, max z 20.65, 990s
 tile 4003: 417148 stars, 758 windows, max z 2.14, 96s
+tile 9511: 4504109 stars, 755 windows, max z 13.64, 1050s
