@@ -24,3 +24,5 @@ tile 9149 skip: 0 stars
 tile 9180: 91837 stars, 754 windows, max z 3.77 (659s)
 tile 9300: 30905 stars, 757 windows, max z 3.09 (417s)
 tile 9420: 45248 stars, 755 windows, max z 3.84 (621s)
+tile 9440: 119439 stars, 755 windows, max z 5.56 (728s)
+tile 9560: 63623 stars, 753 windows, max z 3.59 (647s)
