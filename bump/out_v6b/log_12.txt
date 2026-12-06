@@ -15,3 +15,5 @@ Traceback (most recent call last):
   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/sklearn/utils/validation.py", line 1113, in check_array
     raise ValueError(
 ValueError: Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
+tile 9639: 4299304 stars, 753 windows, max z 37.05, 767s
+tile 9766: 3371895 stars, 756 windows, max z 17.31, 766s
