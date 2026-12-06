@@ -42,3 +42,4 @@ Traceback (most recent call last):
   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/reshape/concat.py", line 842, in _clean_keys_and_objs
     raise ValueError("No objects to concatenate")
 ValueError: No objects to concatenate
+tile 8746: 1635995 stars, 761 windows, max z 3.95, 934s
