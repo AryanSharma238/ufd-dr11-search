@@ -28,3 +28,5 @@ tile 5678: 1420749 stars, 755 windows, max z 4.85, 597s
 tile 5806: 1483319 stars, 754 windows, max z 3.30, 557s
 tile 5933: 1461025 stars, 754 windows, max z 4.66, 551s
 tile 6061: 1404554 stars, 756 windows, max z 5.19, 520s
+tile 5550: 1058097 stars, 756 windows, max z 4.55, 563s
+tile 5677: 1220790 stars, 755 windows, max z 3.54, 531s
