@@ -15,3 +15,6 @@ tile 6189: 1458405 stars, 756 windows, max z 7.09, 569s
 tile 6317: 1479918 stars, 756 windows, max z 7.47, 551s
 tile 5300: 663475 stars, 756 windows, max z 11.61, 625s
 tile 5427: 691822 stars, 756 windows, max z 18.31, 518s
+tile 5044: 707959 stars, 755 windows, max z 15.64, 517s
+tile 5043: 828661 stars, 755 windows, max z 6.69, 563s
+tile 5170: 865623 stars, 756 windows, max z 15.15, 532s
