@@ -26,3 +26,14 @@ tile 12166: 131277 stars, 757 windows, max z 8.14 (382s)
 tile 12189: 133385 stars, 754 windows, max z 4.29 (390s)
 tile 12212: 44047 stars, 756 windows, max z 5.00 (254s)
 tile 12237: 80079 stars, 757 windows, max z 5.76 (75s)
+tile 12259: 127244 stars, 754 windows, max z 5.96 (562s)
+tile 12284 ERROR ValueError('THETA is out of range [0,pi]')
+Traceback (most recent call last):
+  File "/home/runner/work/ufd-dr11-search/ufd-dr11-search/surveys/scan_generic.py", line 24, in <module>
+    if hp.ang2pix(32, aa % 360, dd, lonlat=True) == t: grid.append((aa, dd))
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/healpy/pixelfunc.py", line 525, in ang2pix
+    check_theta_valid(theta)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/healpy/pixelfunc.py", line 158, in check_theta_valid
+    raise ValueError("THETA is out of range [0,pi]")
+ValueError: THETA is out of range [0,pi]
