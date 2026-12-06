@@ -1,2 +1,3 @@
 job 6: 99 tiles
 tile 9255: 3921723 stars, 754 windows, max z 15.04, 1162s
+tile 9383: 5138719 stars, 757 windows, max z 30.01, 1030s
