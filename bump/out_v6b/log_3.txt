@@ -4,3 +4,4 @@ tile 5150: 1619379 stars, 756 windows, max z 7.60, 909s
 tile 5406: 1749888 stars, 756 windows, max z 10.96, 849s
 tile 11853: 1737156 stars, 754 windows, max z 8.11, 1025s
 tile 11792: 1609785 stars, 754 windows, max z 6.68, 960s
+tile 11727: 1581751 stars, 754 windows, max z 22.37, 955s
