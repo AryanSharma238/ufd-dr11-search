@@ -1,0 +1,2 @@
+tile 73 skip: 0 stars
+tile 131: 72061 stars, 772 windows, max z 3.44 (684s)
