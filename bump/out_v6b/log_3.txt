@@ -1,0 +1,2 @@
+job 3: 119 tiles
+tile 7339: 1805405 stars, 755 windows, max z 4.61, 1006s
