@@ -8,3 +8,9 @@ SMASH DR2 (~83% of tiles, outside LMC 8 deg / SMC 4 deg bodies): 43 candidates v
         (no excess), galaxies 1055 vs 959 (z=3.0) -> SMASH 'prob' misclassified compact galaxies; image shows an
         uncatalogued background galaxy group (elliptical + companions). Not a dwarf.
 Lesson -> pipeline: add an independent-survey morphology gate (DELVE spread_model) for SMASH/DR11 candidates.
+
+## Euclid multi-scale (2/4/8/16') batch 2: 129 candidates
+3 pass all 5 star gates: Eridanus II outskirts (13.9'), NGC 2976 (10.8'), and c104 (201.89, +67.50, 16' scale, unknown).
+c104 KILLED by independent surveys: Pan-STARRS stars g<22 708 vs 694 (z=0.5), Gaia DR4 334 vs 333.5 (z=0),
+  Pan-STARRS galaxies 1030 vs 950 (z=2.6) -> background galaxy overdensity passed by Euclid's point-like flag.
+Rule change: 'known' match radius now max(10', 2 x window) (multi-scale windows sit on known dwarfs' outskirts).

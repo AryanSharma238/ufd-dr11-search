@@ -84,7 +84,7 @@ for _, c in C.iterrows():
         o["gaia_n_win"], o["gaia_pm_z"], o["gaia_pm_excess"] = gaia_pm(c.ra, c.dec)
         o["G6_gaia_support"] = bool(o["gaia_n_win"] >= 10 and o["gaia_pm_z"] > 2.3)     # supporting only (distant dwarfs are beyond Gaia)
         o["known"], o["known_sep"] = known(c.ra, c.dec); o["ned_clusters"] = ned(c.ra, c.dec)
-        o["PASS"] = all(o[g] for g in ("G1", "G2", "G3", "G4", "G5")) and o["known_sep"] > 10 and not o["ned_clusters"]
+        o["PASS"] = all(o[g] for g in ("G1", "G2", "G3", "G4", "G5")) and o["known_sep"] > max(10, 2 * RW) and not o["ned_clusters"]
     except Exception as e:
         o["error"] = repr(e)
     rows.append(o); print({k: (round(v, 2) if isinstance(v, float) else v) for k, v in o.items()}, flush=True)
