@@ -10,3 +10,15 @@ tile 511: 1069 stars, 757 windows, max z 2.56 (13s)
 tile 580: 50192 stars, 751 windows, max z 3.37 (475s)
 tile 664: 65418 stars, 754 windows, max z 4.10 (335s)
 tile 816: 12087 stars, 757 windows, max z 0.00 (7s)
+tile 991: 124790 stars, 754 windows, max z 3.45 (467s)
+tile 1273: 31854 stars, 755 windows, max z 2.73 (140s)
+tile 1818 skip: 0 stars
+tile 2065 skip: 0 stars
+tile 5750 skip: 0 stars
+tile 8150: 47113 stars, 753 windows, max z 3.72 (490s)
+tile 8412: 33453 stars, 760 windows, max z 3.54 (162s)
+tile 8666: 1642 stars, 761 windows, max z 0.00 (5s)
+tile 8914 skip: 0 stars
+tile 9037: 4065 stars, 752 windows, max z 3.64 (54s)
+tile 9154 skip: 0 stars
+tile 9185: 3497 stars, 754 windows, max z 0.00 (2s)
