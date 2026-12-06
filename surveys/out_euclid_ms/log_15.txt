@@ -1,0 +1,1 @@
+tile 126: 74385 stars, 1751 windows, max z 3.29 (513s)
