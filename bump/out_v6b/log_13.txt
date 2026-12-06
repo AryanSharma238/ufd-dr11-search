@@ -94,3 +94,4 @@ ValueError: No objects to concatenate
 tile 4280: 602475 stars, 753 windows, max z 5.86, 765s
 tile 4025: 569071 stars, 758 windows, max z 3.90, 694s
 tile 4152: 582835 stars, 753 windows, max z 7.12, 700s
+tile 4281: 559428 stars, 753 windows, max z 7.24, 710s
