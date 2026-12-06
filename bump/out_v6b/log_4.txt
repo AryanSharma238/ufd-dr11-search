@@ -26,3 +26,5 @@ tile 4127: 1617711 stars, 753 windows, max z 7.57, 565s
 tile 4000: 1382457 stars, 758 windows, max z 3.81, 557s
 tile 4383: 1681440 stars, 755 windows, max z 4.39, 601s
 tile 4256: 1462019 stars, 753 windows, max z 5.16, 568s
+tile 11964: 1419160 stars, 756 windows, max z 7.78, 638s
+tile 11911: 1503923 stars, 756 windows, max z 27.22, 648s
