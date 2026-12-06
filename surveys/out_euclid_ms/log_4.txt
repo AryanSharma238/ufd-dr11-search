@@ -8,3 +8,5 @@ tile 373 skip: 0 stars
 tile 406: 122953 stars, 1733 windows, max z 5.73 (863s)
 tile 457: 21345 stars, 1742 windows, max z 3.00 (11s)
 tile 516: 57504 stars, 1743 windows, max z 3.10 (453s)
+tile 594: 63259 stars, 1753 windows, max z 6.02 (303s)
+tile 711: 16307 stars, 1747 windows, max z 3.27 (17s)
