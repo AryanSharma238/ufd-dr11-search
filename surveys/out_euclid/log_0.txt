@@ -1,2 +1,8 @@
 tile 73 skip: 0 stars
 tile 131: 72061 stars, 772 windows, max z 3.44 (684s)
+tile 171: 98044 stars, 751 windows, max z 4.76 (651s)
+tile 211: 34288 stars, 754 windows, max z 2.91 (55s)
+tile 271 skip: 0 stars
+tile 303 skip: 0 stars
+tile 351: 128585 stars, 747 windows, max z 4.05 (719s)
+tile 399: 28509 stars, 756 windows, max z 2.74 (273s)
