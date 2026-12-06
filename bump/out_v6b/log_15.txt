@@ -27,3 +27,5 @@ Traceback (most recent call last):
     raise ValueError("No objects to concatenate")
 ValueError: No objects to concatenate
 tile 3646: 471371 stars, 761 windows, max z 10.76, 740s
+tile 3517: 521202 stars, 762 windows, max z 8.03, 719s
+tile 3518: 497974 stars, 762 windows, max z 11.93, 688s
