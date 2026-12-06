@@ -1,0 +1,3 @@
+tile 6334: 16363 stars, 189 windows, max z 4.83 (397s)
+tile 6335: 14971 stars, 189 windows, max z 3.67 (401s)
+tile 6207: 14851 stars, 189 windows, max z 3.33 (396s)
