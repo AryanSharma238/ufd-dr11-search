@@ -1,0 +1,2 @@
+tile 9353: 94332 stars, 189 windows, max z 8.11 (443s)
+tile 9225: 88786 stars, 188 windows, max z 4.72 (424s)
