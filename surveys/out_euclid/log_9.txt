@@ -2,3 +2,17 @@ tile 102: 14624 stars, 754 windows, max z 2.86 (59s)
 tile 159: 48393 stars, 762 windows, max z 3.73 (320s)
 tile 199: 63261 stars, 754 windows, max z 3.41 (356s)
 tile 243: 62759 stars, 757 windows, max z 4.21 (353s)
+tile 289: 60259 stars, 755 windows, max z 3.45 (352s)
+tile 337: 41517 stars, 756 windows, max z 4.08 (268s)
+tile 388: 44183 stars, 752 windows, max z 20.52 (316s)
+tile 441: 12129 stars, 758 windows, max z 0.35 (8s)
+tile 467: 21136 stars, 755 windows, max z 0.49 (7s)
+tile 528: 7441 stars, 754 windows, max z 0.37 (10s)
+tile 638: 32628 stars, 754 windows, max z 3.09 (222s)
+tile 724: 6035 stars, 752 windows, max z 0.00 (6s)
+tile 902: 47088 stars, 753 windows, max z 4.85 (98s)
+tile 1171 skip: 0 stars
+tile 1700 skip: 0 stars
+tile 1939 skip: 0 stars
+tile 5445 skip: 0 stars
+tile 7894: 4493 stars, 755 windows, max z 0.00 (4s)
