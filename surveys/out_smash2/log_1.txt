@@ -37,3 +37,4 @@ Traceback (most recent call last):
   File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/healpy/pixelfunc.py", line 158, in check_theta_valid
     raise ValueError("THETA is out of range [0,pi]")
 ValueError: THETA is out of range [0,pi]
+tile 12284: 16288 stars, 2110 windows, max z 6.76 (10s)
