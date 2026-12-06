@@ -9,3 +9,5 @@ tile 4505: 774981 stars, 754 windows, max z 3.79, 660s
 tile 4632: 745562 stars, 756 windows, max z 7.86, 666s
 tile 4761: 817485 stars, 756 windows, max z 4.69, 697s
 tile 4888: 792687 stars, 755 windows, max z 3.81, 680s
+tile 5659: 1351733 stars, 755 windows, max z 9.99, 864s
+tile 5532: 1366470 stars, 756 windows, max z 8.91, 749s
