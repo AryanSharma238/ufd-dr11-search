@@ -1,0 +1,3 @@
+job 10: 106 tiles
+tile 6506: 755020 stars, 754 windows, max z 3.39, 585s
+tile 6377: 620724 stars, 754 windows, max z 4.63, 510s
