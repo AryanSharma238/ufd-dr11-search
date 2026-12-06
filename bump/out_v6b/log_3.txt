@@ -1,2 +1,3 @@
 job 3: 119 tiles
 tile 5278: 1642095 stars, 756 windows, max z 12.63, 976s
+tile 5150: 1619379 stars, 756 windows, max z 7.60, 909s
