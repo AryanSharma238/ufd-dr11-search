@@ -1,3 +1,5 @@
 tile 117 skip: 0 stars
 tile 163: 106270 stars, 1747 windows, max z 4.29 (877s)
 tile 203: 135518 stars, 1743 windows, max z 3.70 (924s)
+tile 247: 140457 stars, 1749 windows, max z 5.38 (852s)
+tile 293: 133374 stars, 1750 windows, max z 3.69 (892s)
