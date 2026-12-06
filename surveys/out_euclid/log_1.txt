@@ -1,0 +1,11 @@
+tile 74: 2935 stars, 756 windows, max z 0.00 (3s)
+tile 132: 64205 stars, 760 windows, max z 2.77 (261s)
+tile 172: 10882 stars, 756 windows, max z 0.00 (4s)
+tile 213 skip: 0 stars
+tile 272 skip: 0 stars
+tile 304 skip: 0 stars
+tile 352: 62533 stars, 756 windows, max z 5.52 (157s)
+tile 400: 22499 stars, 760 windows, max z 2.67 (82s)
+tile 454: 49450 stars, 755 windows, max z 3.33 (295s)
+tile 513: 38268 stars, 753 windows, max z 3.72 (275s)
+tile 582: 9862 stars, 758 windows, max z 2.95 (39s)
