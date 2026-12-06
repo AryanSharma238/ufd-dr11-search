@@ -51,3 +51,6 @@ tile 8102: 615730 stars, 753 windows, max z 0.00, 109s
 tile 7718: 1220179 stars, 756 windows, max z 9.57, 155s
 tile 7846: 1190696 stars, 754 windows, max z 9.15, 54s
 tile 7596: 1509902 stars, 756 windows, max z 6.04, 535s
+tile 7212: 1556498 stars, 756 windows, max z 4.28, 405s
+tile 7340: 1631253 stars, 755 windows, max z 4.21, 424s
+tile 7467: 1674996 stars, 755 windows, max z 3.68, 373s
