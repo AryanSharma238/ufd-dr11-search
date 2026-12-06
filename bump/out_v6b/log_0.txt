@@ -29,3 +29,16 @@ ValueError: No objects to concatenate
 tile 11158: 4065078 stars, 754 windows, max z 17.21, 1150s
 tile 2976: 1007750 stars, 757 windows, max z 3.76, 595s
 tile 11344: 2105134 stars, 755 windows, max z 8.68, 1062s
+tile 11255: 2271443 stars, 753 windows, max z 5.60, 1002s
+tile 11162: 2470119 stars, 753 windows, max z 5.46, 972s
+tile 2981 ERROR No objects to concatenate
+Traceback (most recent call last):
+  File "/home/runner/work/ufd-dr11-search/ufd-dr11-search/bump/scan_job6.py", line 29, in <module>
+    d = pd.concat([p for p in parts if p is not None], ignore_index=True)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/reshape/concat.py", line 426, in concat
+    objs, keys, ndims = _clean_keys_and_objs(objs, keys)
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/reshape/concat.py", line 842, in _clean_keys_and_objs
+    raise ValueError("No objects to concatenate")
+ValueError: No objects to concatenate
