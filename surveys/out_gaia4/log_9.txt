@@ -1,2 +1,5 @@
 tile 3007: 37343 stars, 189 windows, max z 2.90 (410s)
 tile 3261: 36421 stars, 190 windows, max z 2.47 (413s)
+tile 3133: 36872 stars, 189 windows, max z 3.22 (410s)
+tile 3132: 40823 stars, 189 windows, max z 2.89 (417s)
+tile 3005: 41426 stars, 189 windows, max z 2.32 (412s)
