@@ -9,3 +9,5 @@ tile 7720: 1015742 stars, 756 windows, max z 9.84, 223s
 tile 7848: 1739485 stars, 754 windows, max z 8.08, 452s
 tile 6190: 1355708 stars, 756 windows, max z 6.10, 703s
 tile 6318: 1415815 stars, 756 windows, max z 6.88, 554s
+tile 6445: 1502905 stars, 754 windows, max z 5.41, 581s
+tile 6573: 1543424 stars, 754 windows, max z 4.97, 560s
