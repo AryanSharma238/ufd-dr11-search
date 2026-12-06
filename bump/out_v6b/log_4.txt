@@ -1,0 +1,2 @@
+job 4: 109 tiles
+tile 9125: 1578354 stars, 752 windows, max z 18.25, 861s
