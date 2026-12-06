@@ -28,3 +28,8 @@ tile 9436: 76717 stars, 755 windows, max z 4.01 (347s)
 tile 9556: 14190 stars, 753 windows, max z 1.38 (19s)
 tile 9678: 256577 stars, 756 windows, max z 4.85 (145s)
 tile 9789 skip: 0 stars
+tile 9822: 111459 stars, 755 windows, max z 2.88 (385s)
+tile 9946: 78977 stars, 754 windows, max z 3.48 (374s)
+tile 10069: 24294 stars, 754 windows, max z 3.22 (57s)
+tile 10189: 30984 stars, 752 windows, max z 4.42 (219s)
+tile 10209: 67252 stars, 753 windows, max z 4.99 (190s)
