@@ -5,3 +5,6 @@ tile 2924: 482949 stars, 757 windows, max z 3.69, 374s
 tile 11996: 2563482 stars, 746 windows, max z 8.20, 655s
 tile 11946: 2782576 stars, 750 windows, max z 14.25, 584s
 tile 10486: 1117724 stars, 755 windows, max z 8.41, 500s
+tile 10485: 1001095 stars, 752 windows, max z 6.14, 523s
+tile 10604: 1425348 stars, 755 windows, max z 26.92, 378s
+tile 10603: 1506823 stars, 753 windows, max z 14.96, 543s
