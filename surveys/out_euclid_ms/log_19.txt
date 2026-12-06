@@ -1,0 +1,2 @@
+tile 130: 114025 stars, 1748 windows, max z 9.18 (454s)
+tile 170: 97200 stars, 1744 windows, max z 4.06 (248s)
