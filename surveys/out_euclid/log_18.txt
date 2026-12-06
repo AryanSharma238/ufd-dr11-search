@@ -25,3 +25,6 @@ tile 9184: 87016 stars, 754 windows, max z 3.23 (328s)
 tile 9303: 59520 stars, 757 windows, max z 3.13 (494s)
 tile 9423: 739 stars, 755 windows, max z 0.00 (4s)
 tile 9534 skip: 0 stars
+tile 9563: 78087 stars, 753 windows, max z 3.05 (463s)
+tile 9685: 56690 stars, 756 windows, max z 2.82 (477s)
+tile 9809: 51319 stars, 755 windows, max z 3.40 (494s)
