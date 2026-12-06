@@ -1,0 +1,2 @@
+tile 107 skip: 0 stars
+tile 162: 80171 stars, 1735 windows, max z 3.62 (399s)
