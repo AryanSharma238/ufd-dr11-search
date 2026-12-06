@@ -28,3 +28,5 @@ tile 4383: 1681440 stars, 755 windows, max z 4.39, 601s
 tile 4256: 1462019 stars, 753 windows, max z 5.16, 568s
 tile 11964: 1419160 stars, 756 windows, max z 7.78, 638s
 tile 11911: 1503923 stars, 756 windows, max z 27.22, 648s
+tile 9509: 4278322 stars, 755 windows, max z 21.34, 1129s
+tile 9253: 3056514 stars, 754 windows, max z 20.24, 295s
