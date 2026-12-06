@@ -60,3 +60,5 @@ tile 9488: 1521870 stars, 755 windows, max z 19.74, 855s
 tile 4626: 492776 stars, 756 windows, max z 6.12, 782s
 tile 4627: 513544 stars, 756 windows, max z 3.93, 678s
 tile 4756: 541525 stars, 756 windows, max z 4.09, 727s
+tile 8598: 1969758 stars, 760 windows, max z 6.45, 1012s
+tile 11850: 2939087 stars, 756 windows, max z 8.62, 1040s
