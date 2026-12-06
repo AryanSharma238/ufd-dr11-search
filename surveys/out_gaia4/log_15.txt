@@ -1,0 +1,6 @@
+tile 9930: 13842 stars, 187 windows, max z 4.13 (195s)
+tile 9929: 13922 stars, 187 windows, max z 2.12 (191s)
+tile 9802: 13535 stars, 189 windows, max z 2.97 (188s)
+tile 10060: 13608 stars, 189 windows, max z 2.30 (201s)
+tile 9932: 13506 stars, 187 windows, max z 4.39 (180s)
+tile 9931: 13698 stars, 187 windows, max z 3.06 (174s)
