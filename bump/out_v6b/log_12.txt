@@ -22,3 +22,5 @@ tile 6315: 607615 stars, 756 windows, max z 3.84, 294s
 tile 6186: 474455 stars, 756 windows, max z 5.17, 179s
 tile 5296: 1219519 stars, 756 windows, max z 4.19, 712s
 tile 5423: 1286089 stars, 756 windows, max z 3.85, 582s
+tile 5040: 1055981 stars, 755 windows, max z 7.27, 556s
+tile 5167: 1018492 stars, 756 windows, max z 8.50, 592s
