@@ -20,3 +20,10 @@ tile 8278: 41836 stars, 758 windows, max z 3.21 (490s)
 tile 8536: 50536 stars, 760 windows, max z 4.08 (484s)
 tile 8787 skip: 0 stars
 tile 8920: 37816 stars, 755 windows, max z 2.88 (301s)
+tile 9047: 56212 stars, 752 windows, max z 3.40 (501s)
+tile 9170: 1423 stars, 754 windows, max z 0.00 (5s)
+tile 9282 skip: 0 stars
+tile 9310 skip: 0 stars
+tile 9430: 57116 stars, 755 windows, max z 3.72 (504s)
+tile 9550: 272800 stars, 753 windows, max z 32.85 (393s)
+tile 9661 skip: 0 stars
