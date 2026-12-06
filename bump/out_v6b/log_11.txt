@@ -1,0 +1,2 @@
+job 11: 93 tiles
+tile 9992: 1355904 stars, 754 windows, max z 3.71, 1009s
