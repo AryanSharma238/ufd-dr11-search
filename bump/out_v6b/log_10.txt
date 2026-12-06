@@ -9,3 +9,7 @@ tile 7209: 573428 stars, 756 windows, max z 2.61, 96s
 tile 7599: 1070578 stars, 756 windows, max z 11.43, 507s
 tile 3770: 549101 stars, 760 windows, max z 9.18, 377s
 tile 3897: 558059 stars, 760 windows, max z 14.55, 316s
+tile 3898: 510917 stars, 760 windows, max z 9.21, 326s
+tile 3515: 548050 stars, 762 windows, max z 6.55, 410s
+tile 3642: 548814 stars, 761 windows, max z 7.49, 308s
+tile 3519: 467799 stars, 762 windows, max z 3.80, 302s
