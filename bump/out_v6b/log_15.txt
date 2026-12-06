@@ -46,3 +46,5 @@ tile 5555: 739422 stars, 756 windows, max z 7.76, 855s
 tile 3256: 761786 stars, 752 windows, max z 6.71, 686s
 tile 3128: 748732 stars, 754 windows, max z 3.68, 521s
 tile 3001: 702821 stars, 757 windows, max z 3.54, 518s
+tile 3384: 708251 stars, 755 windows, max z 8.05, 729s
+tile 3774: 466159 stars, 760 windows, max z 10.89, 752s
