@@ -1,0 +1,7 @@
+tile 3093: 30639 stars, 189 windows, max z 3.09 (161s)
+tile 3092: 28238 stars, 189 windows, max z 2.96 (180s)
+tile 2965: 28572 stars, 189 windows, max z 3.13 (157s)
+tile 2966: 31323 stars, 189 windows, max z 4.57 (160s)
+tile 2838: 31660 stars, 188 windows, max z 2.57 (180s)
+tile 2837: 29125 stars, 188 windows, max z 3.39 (162s)
+tile 2710: 29667 stars, 187 windows, max z 3.24 (163s)
