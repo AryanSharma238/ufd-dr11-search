@@ -7,3 +7,5 @@ tile 339: 112014 stars, 1749 windows, max z 4.04 (979s)
 tile 390: 12954 stars, 1742 windows, max z 0.00 (5s)
 tile 443: 122252 stars, 1749 windows, max z 3.91 (984s)
 tile 470 skip: 0 stars
+tile 530: 76775 stars, 1757 windows, max z 3.88 (275s)
+tile 640: 90299 stars, 1739 windows, max z 3.64 (883s)
