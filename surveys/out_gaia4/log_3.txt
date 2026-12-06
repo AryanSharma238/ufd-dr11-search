@@ -1,0 +1,4 @@
+tile 503: 22276 stars, 190 windows, max z 2.40 (264s)
+tile 502: 25370 stars, 193 windows, max z 6.08 (263s)
+tile 441: 24293 stars, 190 windows, max z 2.37 (260s)
+tile 566: 28697 stars, 187 windows, max z 3.11 (260s)
