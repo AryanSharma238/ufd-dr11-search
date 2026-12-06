@@ -1,2 +1,5 @@
 tile 12279: 106368 stars, 211 windows, max z 4.87 (514s)
 tile 12278: 88228 stars, 211 windows, max z 3.11 (474s)
+tile 12268: 101152 stars, 190 windows, max z 2.90 (425s)
+tile 12269: 123435 stars, 193 windows, max z 3.32 (452s)
+tile 12255: 136911 stars, 189 windows, max z 2.79 (427s)
