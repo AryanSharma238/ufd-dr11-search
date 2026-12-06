@@ -26,7 +26,9 @@ jobs:
           B=sv/${{ inputs.adapter }}/${{ github.run_id }}-${{ matrix.job }}; git checkout -q -b $B
           python surveys/scan_generic.py ${{ inputs.adapter }} ${{ matrix.job }} 20 ${{ inputs.tiles }} ${{ inputs.out }} > /tmp/log.txt 2>&1 &
           P=$!
+          T=0
           while kill -0 $P 2>/dev/null; do
-            sleep 1200; git add -f ${{ inputs.out }}; git commit -qm partial || true; git push -qf origin $B || true
+            sleep 30; T=$((T+30))
+            if [ $T -ge 1200 ]; then T=0; git add -f ${{ inputs.out }}; git commit -qm partial || true; git push -qf origin $B || true; fi
           done
           git add -f ${{ inputs.out }}; git commit -qm final || true; git push -qf origin $B
