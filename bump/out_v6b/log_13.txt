@@ -29,3 +29,5 @@ tile 11888: 1663821 stars, 758 windows, max z 13.11, 747s
 tile 11890: 2579240 stars, 760 windows, max z 7.60, 635s
 tile 9079: 655231 stars, 752 windows, max z 3.44, 602s
 tile 9207: 693784 stars, 754 windows, max z 5.84, 546s
+tile 9078: 593577 stars, 752 windows, max z 3.55, 564s
+tile 9206: 650366 stars, 754 windows, max z 4.11, 524s
