@@ -18,3 +18,5 @@ ValueError: Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is 
 tile 3360: 1138050 stars, 755 windows, max z 9.37, 921s
 tile 3233: 1149400 stars, 752 windows, max z 7.53, 653s
 tile 3105: 1036432 stars, 754 windows, max z 3.28, 539s
+tile 3361: 778396 stars, 755 windows, max z 7.32, 359s
+tile 3234: 668951 stars, 752 windows, max z 5.26, 607s
