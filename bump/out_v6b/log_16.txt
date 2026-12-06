@@ -21,3 +21,6 @@ tile 10121: 1536999 stars, 754 windows, max z 4.37, 348s
 tile 10248: 1579157 stars, 744 windows, max z 10.14, 355s
 tile 10373: 1520946 stars, 752 windows, max z 8.38, 288s
 tile 10374: 1647726 stars, 751 windows, max z 18.79, 352s
+tile 9486: 1450710 stars, 755 windows, max z 3.73, 487s
+tile 3477: 500665 stars, 762 windows, max z 5.65, 398s
+tile 3604: 494921 stars, 761 windows, max z 4.79, 322s
