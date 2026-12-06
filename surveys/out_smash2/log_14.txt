@@ -1,0 +1,5 @@
+tile 8183: 27875 stars, 753 windows, max z 3.21 (227s)
+tile 8693: 66359 stars, 761 windows, max z 3.68 (369s)
+tile 8952: 55125 stars, 755 windows, max z 5.12 (296s)
+tile 9097: 40395 stars, 752 windows, max z 2.14 (13s)
+tile 9341: 68069 stars, 757 windows, max z 10.67 (216s)
