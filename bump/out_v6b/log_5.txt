@@ -23,3 +23,6 @@ Traceback (most recent call last):
 ValueError: Found array with 0 sample(s) (shape=(0, 2)) while a minimum of 1 is required.
 tile 7593: 804458 stars, 756 windows, max z 4.02, 332s
 tile 5934: 1430302 stars, 754 windows, max z 4.56, 692s
+tile 6062: 1448449 stars, 756 windows, max z 10.55, 561s
+tile 5678: 1420749 stars, 755 windows, max z 4.85, 597s
+tile 5806: 1483319 stars, 754 windows, max z 3.30, 557s
