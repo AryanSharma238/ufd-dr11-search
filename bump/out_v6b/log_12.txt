@@ -22,3 +22,6 @@ tile 11161: 2948431 stars, 751 windows, max z 14.25, 782s
 tile 11342: 3113232 stars, 772 windows, max z 16.53, 820s
 tile 11253: 3400110 stars, 765 windows, max z 22.36, 766s
 tile 11160: 3712494 stars, 747 windows, max z 14.18, 820s
+tile 9380: 735289 stars, 757 windows, max z 0.00, 606s
+tile 9507: 7280 stars, 755 windows, max z 0.00, 303s
+tile 9124: 1339371 stars, 752 windows, max z 37.05, 650s
