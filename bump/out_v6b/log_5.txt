@@ -2,3 +2,5 @@ job 5: 113 tiles
 tile 3488: 1269408 stars, 762 windows, max z 11.92, 689s
 tile 3871: 1384630 stars, 760 windows, max z 4.69, 636s
 tile 3744: 1188695 stars, 760 windows, max z 9.15, 568s
+tile 11854: 1578667 stars, 755 windows, max z 4.89, 686s
+tile 11793: 1673880 stars, 753 windows, max z 6.86, 661s
