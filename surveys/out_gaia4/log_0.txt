@@ -1,0 +1,3 @@
+tile 5968: 14949 stars, 190 windows, max z 2.52 (400s)
+tile 5840: 16039 stars, 189 windows, max z 2.99 (396s)
+tile 5839: 14889 stars, 189 windows, max z 2.97 (393s)
