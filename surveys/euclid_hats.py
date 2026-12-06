@@ -37,3 +37,5 @@ def cone(ra, dec, r):
                  m3=-2.5 * np.log10(d.flux_h_templfit) + 23.9 - K["h"] * e, e1=1.0857 * d.fluxerr_vis_psf / d.flux_vis_psf)
     d = d[(d.det_quality_flag == 0) & (d.e1 < 0.2) & np.isfinite(d.m1 + d.m2 + d.m3)]
     return d[["ra", "dec", "m1", "m2", "m3", "e1"]]
+
+SCALES = [(4, 2, 4, 8), (4, 4, 8, 16), (8, 8, 16, 32), (16, 16, 32, 64)]   # (step, window, ring_in, ring_out) arcmin
