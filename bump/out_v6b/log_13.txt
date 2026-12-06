@@ -6,3 +6,9 @@ tile 12162: 2184591 stars, 756 windows, max z 8.15, 571s
 tile 10500: 2556828 stars, 755 windows, max z 25.67, 561s
 tile 10501: 2937572 stars, 754 windows, max z 19.64, 511s
 tile 10618: 2466345 stars, 755 windows, max z 16.08, 457s
+tile 10731: 1875844 stars, 754 windows, max z 14.96, 326s
+tile 3381: 726685 stars, 755 windows, max z 8.07, 408s
+tile 3380: 649728 stars, 755 windows, max z 9.01, 316s
+tile 3253: 482048 stars, 752 windows, max z 14.68, 62s
+tile 3125: 348209 stars, 754 windows, max z 3.24, 108s
+tile 3124: 177782 stars, 754 windows, max z 0.00, 15s
