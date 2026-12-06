@@ -20,3 +20,5 @@ tile 9766: 3371895 stars, 756 windows, max z 17.31, 766s
 tile 9638: 4911399 stars, 753 windows, max z 16.97, 748s
 tile 6315: 607615 stars, 756 windows, max z 3.84, 294s
 tile 6186: 474455 stars, 756 windows, max z 5.17, 179s
+tile 5296: 1219519 stars, 756 windows, max z 4.19, 712s
+tile 5423: 1286089 stars, 756 windows, max z 3.85, 582s
