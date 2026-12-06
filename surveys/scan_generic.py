@@ -24,7 +24,7 @@ for t in tiles:
         X = np.c_[d.m1, d.m1 - d.m2, d.m2 - d.m3] if not getattr(A, "EXTRA", None) else np.c_[d.m1, d.m1 - d.m2, d.m2 - d.m3, d[A.EXTRA].values]
         ST, RW, R0, R1 = (getattr(A, k, v) for k, v in (("STEP", 4), ("RW", 3), ("R0", 6), ("R1", 15)))   # arcmin; per-survey scales
         cd = np.cos(np.radians(de0)); grid = []
-        for dd in np.arange(de0 - 1.5, de0 + 1.5, ST / 60):
+        for dd in np.clip(np.arange(de0 - 1.5, de0 + 1.5, ST / 60), -89.99, 89.99):
             for aa in np.arange(ra0 - 1.5 / cd, ra0 + 1.5 / cd, ST / 60 / max(np.cos(np.radians(dd)), 0.05)):
                 if hp.ang2pix(32, aa % 360, dd, lonlat=True) == t: grid.append((aa, dd))
         R = scan(ra_u, d.dec.values, X, step=ST/60, rw=RW/60, r0=R0/60, r1=R1/60, centres=grid, g=d.m1.values, eg=d.e1.values)
