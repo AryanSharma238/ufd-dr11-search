@@ -15,3 +15,4 @@ tile 3124: 177782 stars, 754 windows, max z 0.00, 15s
 tile 5564: 394962 stars, 756 windows, max z 4.57, 452s
 tile 5691: 397304 stars, 755 windows, max z 4.88, 367s
 tile 5692: 390107 stars, 755 windows, max z 11.18, 355s
+tile 5820: 386258 stars, 754 windows, max z 10.82, 352s
