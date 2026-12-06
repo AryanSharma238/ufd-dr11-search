@@ -64,13 +64,16 @@ def gaia_pm(ra, dec):
         return int(W.sum()), float(norm.isf(p)), S
     except Exception as e: return -1, 0.0, 0.0
 rows = []
+RW0, R00, R10 = RW, R0, R1
 for _, c in C.iterrows():
-    o = dict(name=c.get("name", ""), ra=c.ra, dec=c.dec, z_scan=c.z)
+    if "scale" in C and pd.notna(c.get("scale")): RW = float(c.scale); R0, R1 = 2 * RW, min(5 * RW, 64)   # verify at the scale it was found
+    else: RW, R0, R1 = RW0, R00, R10
+    o = dict(name=c.get("name", ""), ra=c.ra, dec=c.dec, z_scan=c.z, scale=RW)
     try:
-        d = A.cone(c.ra, c.dec, 0.75); P = xy(d, c.ra, c.dec); T = cKDTree(P)
-        rho = len(d) / (np.pi * 45**2); cell = float(np.clip(np.sqrt(3 / max(rho, 1e-6)), 0.3, 3))      # ~3 stars per cell
+        d = A.cone(c.ra, c.dec, max(0.75, (R1 + 30) / 60 + 0.1)); P = xy(d, c.ra, c.dec); T = cKDTree(P)
+        rho = len(d) / (np.pi * (60 * max(0.75, (R1 + 30) / 60 + 0.1))**2); cell = float(np.clip(np.sqrt(3 / max(rho, 1e-6)), 0.3, 3))      # ~3 stars per cell
         o["z_star"], o["n_win"], o["exp_win"], o["cov_win"], o["cov_ring"] = excess_z(d, T, 0, 0, T, cell)
-        zz = [excess_z(d, T, gx, gy, T, cell)[0] for gx in np.arange(-30, 30.1, 3) for gy in np.arange(-30, 30.1, 3) if np.hypot(gx, gy) >= 2 * RW]
+        G_ = max(30, 3 * RW); zz = [excess_z(d, T, gx, gy, T, cell)[0] for gx in np.arange(-G_, G_ + .1, max(3, RW)) for gy in np.arange(-G_, G_ + .1, max(3, RW)) if np.hypot(gx, gy) >= 2 * RW]
         o["local_frac_higher"] = float(np.mean(np.array(zz) >= o["z_star"]))
         r = np.hypot(*P.T); W, R = r < RW, (r > R0) & (r < R1)
         o["ddepth"] = depth(d.m1.values[W], d.e1.values[W]) - depth(d.m1.values[R], d.e1.values[R])
