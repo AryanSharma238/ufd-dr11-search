@@ -21,3 +21,6 @@ tile 5169: 993517 stars, 756 windows, max z 8.29, 364s
 tile 5297: 1027681 stars, 756 windows, max z 8.04, 380s
 tile 5298: 889739 stars, 756 windows, max z 6.19, 385s
 tile 5425: 919835 stars, 756 windows, max z 9.40, 374s
+tile 3510: 837767 stars, 762 windows, max z 12.48, 453s
+tile 3511: 752538 stars, 762 windows, max z 8.44, 370s
+tile 3638: 770167 stars, 761 windows, max z 12.03, 360s
