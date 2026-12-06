@@ -21,3 +21,5 @@ tile 12007: 3290791 stars, 756 windows, max z 12.61, 1063s
 tile 11904: 3167680 stars, 760 windows, max z 11.27, 977s
 tile 6700: 1625689 stars, 755 windows, max z 7.45, 956s
 tile 6828: 1675014 stars, 756 windows, max z 4.25, 918s
+tile 6955: 1774483 stars, 756 windows, max z 4.09, 890s
+tile 5041: 1111675 stars, 755 windows, max z 6.18, 937s
