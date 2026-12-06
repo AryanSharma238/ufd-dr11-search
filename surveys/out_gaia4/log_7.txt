@@ -1,0 +1,3 @@
+tile 7356: 18715 stars, 189 windows, max z 2.82 (436s)
+tile 8000: 16011 stars, 190 windows, max z 3.58 (318s)
+tile 7872: 16064 stars, 190 windows, max z 3.02 (317s)
