@@ -1,0 +1,4 @@
+tile 1673: 12820 stars, 190 windows, max z 2.50 (256s)
+tile 2418: 14786 stars, 189 windows, max z 2.13 (255s)
+tile 2290: 14399 stars, 189 windows, max z 6.39 (254s)
+tile 2289: 15153 stars, 189 windows, max z 3.81 (254s)
