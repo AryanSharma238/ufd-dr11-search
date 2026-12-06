@@ -10,3 +10,11 @@ tile 465: 81527 stars, 1741 windows, max z 2.56 (71s)
 tile 526: 3347 stars, 1752 windows, max z 0.00 (4s)
 tile 597: 47434 stars, 1736 windows, max z 4.12 (113s)
 tile 714: 46369 stars, 1741 windows, max z 5.67 (267s)
+tile 900: 251676 stars, 1745 windows, max z 11.11 (848s)
+tile 1083: 85719 stars, 1743 windows, max z 4.58 (102s)
+tile 1697 skip: 0 stars
+tile 1935 skip: 0 stars
+tile 5443 skip: 0 stars
+tile 6133 skip: 0 stars
+tile 8280: 112916 stars, 1751 windows, max z 4.83 (504s)
+tile 8538: 43462 stars, 1755 windows, max z 3.75 (91s)
