@@ -7,3 +7,5 @@ tile 3860: 499326 stars, 760 windows, max z 4.81, 650s
 tile 4504: 697889 stars, 754 windows, max z 3.98, 740s
 tile 4505: 774981 stars, 754 windows, max z 3.79, 660s
 tile 4632: 745562 stars, 756 windows, max z 7.86, 666s
+tile 4761: 817485 stars, 756 windows, max z 4.69, 697s
+tile 4888: 792687 stars, 755 windows, max z 3.81, 680s
