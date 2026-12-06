@@ -24,3 +24,5 @@ tile 7719: 1147286 stars, 756 windows, max z 6.97, 219s
 tile 7847: 1714108 stars, 754 windows, max z 21.67, 738s
 tile 7974: 1506461 stars, 755 windows, max z 13.56, 647s
 tile 8102: 615730 stars, 753 windows, max z 0.00, 126s
+tile 7718: 1220179 stars, 756 windows, max z 9.57, 320s
+tile 7846: 1190696 stars, 754 windows, max z 9.15, 105s
