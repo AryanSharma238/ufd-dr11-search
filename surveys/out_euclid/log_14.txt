@@ -1,0 +1,2 @@
+tile 125: 11635 stars, 758 windows, max z 0.00 (2s)
+tile 164: 69987 stars, 754 windows, max z 3.10 (647s)
