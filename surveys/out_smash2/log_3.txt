@@ -1,0 +1,5 @@
+tile 7798: 68815 stars, 754 windows, max z 3.36 (384s)
+tile 8565: 59232 stars, 760 windows, max z 4.21 (278s)
+tile 8822: 11174 stars, 762 windows, max z 0.00 (2s)
+tile 9075: 39911 stars, 752 windows, max z 12.10 (58s)
+tile 9217: 79218 stars, 754 windows, max z 3.59 (133s)
