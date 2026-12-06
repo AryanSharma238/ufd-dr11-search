@@ -6,3 +6,6 @@ tile 7210: 1525324 stars, 756 windows, max z 4.89, 345s
 tile 7338: 1213378 stars, 755 windows, max z 7.89, 355s
 tile 7465: 967400 stars, 755 windows, max z 5.10, 144s
 tile 7209: 573428 stars, 756 windows, max z 2.61, 96s
+tile 7599: 1070578 stars, 756 windows, max z 11.43, 507s
+tile 3770: 549101 stars, 760 windows, max z 9.18, 377s
+tile 3897: 558059 stars, 760 windows, max z 14.55, 316s
