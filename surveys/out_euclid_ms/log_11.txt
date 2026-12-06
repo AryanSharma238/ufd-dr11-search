@@ -3,3 +3,7 @@ tile 161: 107747 stars, 1744 windows, max z 3.77 (935s)
 tile 201: 121224 stars, 1743 windows, max z 3.51 (982s)
 tile 245: 129839 stars, 1737 windows, max z 4.07 (966s)
 tile 291: 122468 stars, 1743 windows, max z 3.85 (977s)
+tile 339: 112014 stars, 1749 windows, max z 4.04 (979s)
+tile 390: 12954 stars, 1742 windows, max z 0.00 (5s)
+tile 443: 122252 stars, 1749 windows, max z 3.91 (984s)
+tile 470 skip: 0 stars
