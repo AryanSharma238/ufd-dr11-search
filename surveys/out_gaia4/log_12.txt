@@ -1,0 +1,6 @@
+tile 5116: 15372 stars, 189 windows, max z 2.19 (188s)
+tile 4989: 15237 stars, 188 windows, max z 2.56 (183s)
+tile 4990: 15412 stars, 188 windows, max z 2.09 (181s)
+tile 4862: 15517 stars, 188 windows, max z 2.85 (179s)
+tile 4861: 14863 stars, 188 windows, max z 3.29 (179s)
+tile 4734: 14937 stars, 189 windows, max z 3.21 (184s)
