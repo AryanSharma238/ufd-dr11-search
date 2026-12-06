@@ -12,3 +12,5 @@ tile 10718: 1899952 stars, 753 windows, max z 15.46, 497s
 tile 10717: 1971830 stars, 754 windows, max z 12.07, 607s
 tile 9990: 1258663 stars, 754 windows, max z 5.88, 653s
 tile 9991: 1283934 stars, 754 windows, max z 4.21, 611s
+tile 10118: 1369006 stars, 754 windows, max z 7.41, 574s
+tile 10119: 1359720 stars, 754 windows, max z 14.44, 527s
