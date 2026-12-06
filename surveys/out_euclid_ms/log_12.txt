@@ -5,3 +5,7 @@ tile 246: 133120 stars, 1801 windows, max z 19.55 (1046s)
 tile 292: 131048 stars, 1724 windows, max z 15.50 (984s)
 tile 340: 113336 stars, 1740 windows, max z 11.02 (990s)
 tile 391: 56139 stars, 1746 windows, max z 5.91 (688s)
+tile 444: 136629 stars, 1751 windows, max z 37.05 (1089s)
+tile 490 skip: 0 stars
+tile 533 skip: 0 stars
+tile 641: 69937 stars, 1748 windows, max z 4.94 (937s)
