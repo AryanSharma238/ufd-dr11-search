@@ -25,3 +25,10 @@ Euclid MS b3: 3 passed all star gates, all killed by independent surveys:
 
 ## Euclid MS batch 4 + Gaia batch 5
 32 Euclid + 1 Gaia new candidates verified; see euclid_ms_verified_batch4.csv, gaia_verified_batch5.csv.
+
+## Blind-spot re-test (all surveys): 4909 z=4-5 / near-known hotspots, deep LS DR10 old-star test
+224 deep excesses -> 190 inside big systems (LMC/SMC/Sgr/LVDB), 18 catalogued galaxies/GCs, 10 bulge gradients,
+4 star/galaxy swaps, F (126.196,+42.044) = bright-star halo artifact (image), C (49.895,-34.985) flat profile. 0 new.
+
+## Euclid multi-scale COMPLETE (1061/1061). Batch 5 (112): 2 PASS, both killed by deep LS + Gaia:
+c378 (79.294,-48.041,16'): old-star 976 vs 921 (+1.8), flat profile, Gaia +0.4. c409 (46.065,-51.956,8'): 183 vs 177 (+0.4), Gaia +0.1.
