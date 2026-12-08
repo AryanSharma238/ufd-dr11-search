@@ -1,0 +1,1 @@
+tile 10436: 56116 stars, 1764 windows, max z 6.48 (433s)
