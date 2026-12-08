@@ -1,0 +1,1 @@
+tile 10444: 99542 stars, 1743 windows, max z 4.20 (740s)
