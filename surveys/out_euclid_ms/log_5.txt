@@ -1,2 +1,5 @@
 tile 11190: 138112 stars, 1747 windows, max z 17.88 (518s)
 tile 11275: 27456 stars, 1737 windows, max z 4.63 (24s)
+tile 11296: 449168 stars, 1747 windows, max z 3.87 (732s)
+tile 11379: 157119 stars, 1750 windows, max z 6.30 (439s)
+tile 11460: 190672 stars, 1747 windows, max z 16.69 (667s)
