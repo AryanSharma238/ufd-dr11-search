@@ -1,0 +1,1 @@
+tile 9560: 123363 stars, 1743 windows, max z 4.27 (777s)
