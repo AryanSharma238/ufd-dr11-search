@@ -22,3 +22,6 @@ Euclid MS b3: 3 passed all star gates, all killed by independent surveys:
   c187 (70.33, -65.45, 4'):  DELVE stars 1249 vs 1352 (none), DELVE galaxies 2080 vs 1832 (z=5.7) -> background galaxy cluster; SIMBAD galaxies.
   c218 (71.24, -52.70, 16'): DELVE stars g<22 846 vs 901, Gaia 525 vs 558 -> no bright-star excess.
   c264 (26.53, -43.57, 4'): DELVE stars 63 vs 60 (z=0.4), SkyMapper 12 vs 9.9 -> no stellar excess. Killed.
+
+## Euclid MS batch 4 + Gaia batch 5
+32 Euclid + 1 Gaia new candidates verified; see euclid_ms_verified_batch4.csv, gaia_verified_batch5.csv.
