@@ -1,1 +1,3 @@
 tile 9944: 105455 stars, 1743 windows, max z 6.63 (762s)
+tile 10067: 110633 stars, 1745 windows, max z 3.68 (742s)
+tile 10187: 19041 stars, 1746 windows, max z 0.00 (11s)
