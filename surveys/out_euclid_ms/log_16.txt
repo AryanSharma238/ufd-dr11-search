@@ -1,0 +1,1 @@
+tile 10798: 154146 stars, 1748 windows, max z 13.06 (1109s)
