@@ -14,3 +14,10 @@ Lesson -> pipeline: add an independent-survey morphology gate (DELVE spread_mode
 c104 KILLED by independent surveys: Pan-STARRS stars g<22 708 vs 694 (z=0.5), Gaia DR4 334 vs 333.5 (z=0),
   Pan-STARRS galaxies 1030 vs 950 (z=2.6) -> background galaxy overdensity passed by Euclid's point-like flag.
 Rule change: 'known' match radius now max(10', 2 x window) (multi-scale windows sit on known dwarfs' outskirts).
+
+## Batch: Euclid multi-scale batch 3 (135) + Gaia DR4 batches 3 (33) and 4 (42)
+Gaia b3: only M83 passes (known). Gaia b4: only c92 = NGC 1316 (Fornax A) globular-cluster system (known; also explains Euclid c5).
+Euclid MS b3: 3 passed all star gates, all killed by independent surveys:
+  c43  (75.25, -29.37, 16'): DELVE stars g<22 866 vs 862, Gaia 504 vs 541; Pan-STARRS 'star' excess offset by galaxy deficit (class swap).
+  c187 (70.33, -65.45, 4'):  DELVE stars 1249 vs 1352 (none), DELVE galaxies 2080 vs 1832 (z=5.7) -> background galaxy cluster; SIMBAD galaxies.
+  c218 (71.24, -52.70, 16'): DELVE stars g<22 846 vs 901, Gaia 525 vs 558 -> no bright-star excess.
