@@ -1,0 +1,2 @@
+tile 11094: 133566 stars, 1743 windows, max z 3.73 (1137s)
+tile 11114: 33049 stars, 1741 windows, max z 0.00 (6s)
