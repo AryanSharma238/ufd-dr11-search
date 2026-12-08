@@ -1,0 +1,1 @@
+tile 11292: 177716 stars, 1744 windows, max z 4.22 (660s)
