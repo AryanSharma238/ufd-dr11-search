@@ -1,1 +1,2 @@
 tile 10694: 192972 stars, 1747 windows, max z 14.91 (1333s)
+tile 10799: 202295 stars, 1748 windows, max z 5.66 (1557s)
