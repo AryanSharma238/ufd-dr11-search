@@ -1,0 +1,1 @@
+tile 10694: 192972 stars, 1747 windows, max z 14.91 (1333s)
