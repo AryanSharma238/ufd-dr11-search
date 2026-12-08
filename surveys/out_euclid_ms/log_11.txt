@@ -1,3 +1,4 @@
 tile 10444: 99542 stars, 1743 windows, max z 4.20 (740s)
 tile 10558: 92552 stars, 1752 windows, max z 3.87 (898s)
 tile 10578: 225993 stars, 1741 windows, max z 31.70 (959s)
+tile 10688: 202439 stars, 1747 windows, max z 6.16 (1410s)
