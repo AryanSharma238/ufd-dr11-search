@@ -1,0 +1,1 @@
+tile 10329: 165740 stars, 1738 windows, max z 4.82 (1439s)
