@@ -1,0 +1,4 @@
+tile 10330: 180055 stars, 1741 windows, max z 4.88 (1328s)
+tile 10446: 126309 stars, 1744 windows, max z 4.59 (902s)
+tile 10560: 22451 stars, 1748 windows, max z 0.00 (13s)
+tile 10580: 47417 stars, 1745 windows, max z 6.22 (15s)
