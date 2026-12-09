@@ -1,0 +1,18 @@
+name: vet-lowb
+on: { workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  vet:
+    runs-on: ubuntu-latest
+    strategy: {fail-fast: false, matrix: {job: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29]}}
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q numpy pandas scipy scikit-learn==1.9.1 healpy fitsio
+      - env: { SWEEP_DIR: /tmp/sweeps, SWEEP_KEEP: "6" }
+        run: |
+          timeout 330m python vet/vet2.py vet/lowb_input.csv vet/lowb_results_${{ matrix.job }}.csv ${{ matrix.job }} 30 > vet/vet2_log_${{ matrix.job }}.txt 2>&1 || true
+          git config user.name vet-bot; git config user.email actions@users.noreply.github.com
+          git checkout -q -b lowb/${{ github.run_id }}-${{ matrix.job }}; git add -f vet; git commit -qm lowb; git push -qf origin lowb/${{ github.run_id }}-${{ matrix.job }}
