@@ -1,0 +1,1 @@
+tile 5563: 51626 stars, 6985 windows, max z 7.04 (437s)
