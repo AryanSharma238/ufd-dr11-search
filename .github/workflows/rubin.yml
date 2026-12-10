@@ -1,0 +1,34 @@
+name: rubin-search
+on:
+  workflow_dispatch:
+    inputs:
+      adapter: {required: true}
+      tiles: {required: true}
+      out: {required: true}
+permissions: {contents: write, actions: write}
+concurrency: {group: "rubin-${{ inputs.out }}", cancel-in-progress: false}
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    strategy:
+      fail-fast: false
+      matrix: {job: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q numpy pandas scipy scikit-learn==1.9.1 healpy pyarrow fsspec aiohttp pyvo requests
+      - name: Scan (pushes partial results every 20 min)
+        env: {OMP_NUM_THREADS: "4", RSP_TOKEN: "${{ secrets.RSP_TOKEN }}"}
+        run: |
+          git config user.name "survey-bot"; git config user.email "actions@users.noreply.github.com"
+          B=sv/${{ inputs.adapter }}/${{ github.run_id }}-${{ matrix.job }}; git checkout -q -b $B
+          python surveys/scan_generic.py ${{ inputs.adapter }} ${{ matrix.job }} 20 ${{ inputs.tiles }} ${{ inputs.out }} > /tmp/log.txt 2>&1 &
+          P=$!
+          T=0
+          while kill -0 $P 2>/dev/null; do
+            sleep 30; T=$((T+30))
+            if [ $T -ge 1200 ]; then T=0; git add -f ${{ inputs.out }}; git commit -qm partial || true; git push -qf origin $B || true; fi
+          done
+          git add -f ${{ inputs.out }}; git commit -qm final || true; git push -qf origin $B
