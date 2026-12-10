@@ -7,9 +7,9 @@ RCOEF = {"g": 3.237, "r": 2.176, "i": 1.595}      # A_band / E(B-V) for LSST fil
 FMIN = 10 ** ((31.4 - 25.8) / 2.5)                # g < 25.8
 SCALES = [(2, 1, 2, 5), (2, 2, 4, 8), (4, 4, 8, 16), (8, 8, 16, 32)]   # Rubin depth: add a 1' window for compact, distant dwarfs
 def cone(ra, dec, r):
-    q = (f"SELECT coord_ra, coord_dec, g_psfFlux, g_psfFluxErr, r_psfFlux, i_psfFlux, refExtendedness, ebv FROM dp2.Object "
+    q = (f"SELECT coord_ra, coord_dec, g_psfFlux, g_psfFluxErr, r_psfFlux, i_psfFlux, refExtendedness, r_extendedness, ebv FROM dp2.Object "
          f"WHERE CONTAINS(POINT('ICRS', coord_ra, coord_dec), CIRCLE('ICRS', {ra:.5f}, {dec:.5f}, {r:.4f})) = 1 "
-         f"AND refExtendedness < 0.5 AND g_psfFlux > {FMIN:.2f} AND r_psfFlux > 0 AND i_psfFlux > 0")
+         f"AND (refExtendedness < 0.5 OR (refExtendedness IS NULL AND r_extendedness < 0.5)) AND g_psfFlux > {FMIN:.2f} AND r_psfFlux > 0")
     for k in range(6):
         try:
             job = _tap.submit_job(q); job.run(); job.wait(phases=["COMPLETED", "ERROR", "ABORTED"], timeout=3000)
@@ -19,6 +19,6 @@ def cone(ra, dec, r):
             print("tap retry", k, str(e)[:120], flush=True); time.sleep(30 * (k + 1))
     else: return None
     if len(d) == 0: return None
-    m = {b: 31.4 - 2.5 * np.log10(d[f"{b}_psfFlux"]) - RCOEF[b] * d.ebv for b in "gri"}
+    m = {b: 31.4 - 2.5 * np.log10(d[f"{b}_psfFlux"].where(d[f"{b}_psfFlux"] > 0)) - RCOEF[b] * d.ebv for b in "gri"}   # i may be missing: NaN is handled by the classifier
     out = pd.DataFrame(dict(ra=d.coord_ra, dec=d.coord_dec, m1=m["g"], m2=m["r"], m3=m["i"], e1=1.0857 * d.g_psfFluxErr / d.g_psfFlux))
-    return out[np.isfinite(out.m1 + out.m2 + out.m3) & (out.e1 < 0.2)]
+    return out[np.isfinite(out.m1 + out.m2) & (out.e1 < 0.2)]
