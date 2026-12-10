@@ -1,0 +1,1 @@
+tile 7224: 203063 stars, 6993 windows, max z 5.89 (662s)
