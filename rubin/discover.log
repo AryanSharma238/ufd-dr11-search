@@ -1,0 +1,32 @@
+         schema_name
+0         tap_schema
+1                dp2
+2                dp1
+3               ivoa
+4  dp02_dc2_catalogs
+USING SCHEMA dp2
+                        table_name
+0                       dp2.Object
+1                       dp2.Source
+2                 dp2.ForcedSource
+3                    dp2.DiaSource
+4                    dp2.DiaObject
+5      dp2.ForcedSourceOnDiaObject
+6                 dp2.CoaddPatches
+7                        dp2.Visit
+8                dp2.VisitDetector
+9                     dp2.SSObject
+10                    dp2.SSSource
+11                  dp2.mpc_orbits
+12     dp2.current_identifications
+13    dp2.numbered_identifications
+14                 dp2.ShearObject
+15  dp2.IsolatedStarStellarMotions
+OBJECT COLUMNS: ['coord_dec', 'coord_ra', 'g_extendedness', 'g_free_psfFlux', 'g_free_psfFluxErr', 'g_model_extendedness', 'g_psfFlux', 'g_psfFluxErr', 'griz_model_extendedness', 'i_extendedness', 'i_free_psfFlux', 'i_free_psfFluxErr', 'i_model_extendedness', 'i_psfFlux', 'i_psfFluxErr', 'objectId', 'refExtendedness', 'r_extendedness', 'r_free_psfFlux', 'r_free_psfFluxErr', 'r_model_extendedness', 'r_psfFlux', 'r_psfFluxErr', 'u_extendedness', 'u_free_psfFlux', 'u_free_psfFluxErr', 'u_model_extendedness', 'u_psfFlux', 'u_psfFluxErr', 'y_extendedness', 'y_free_psfFlux', 'y_free_psfFluxErr', 'y_model_extendedness', 'y_psfFlux', 'y_psfFluxErr', 'z_extendedness', 'z_free_psfFlux', 'z_free_psfFluxErr', 'z_model_extendedness', 'z_psfFlux', 'z_psfFluxErr']
+PATCH COLUMNS: ['lsst_patch', 'lsst_tract', 's_dec', 's_ra', 's_region']
+EXTRA OBJECT COLUMNS: ['ebv', 'g_free_psfFlux_flag', 'g_pixelFlags_bad', 'g_pixelFlags_clipped', 'g_pixelFlags_clippedCenter', 'g_pixelFlags_cr', 'g_pixelFlags_crCenter', 'g_pixelFlags_edge', 'g_pixelFlags_inexact_psf', 'g_pixelFlags_inexact_psfCenter', 'g_pixelFlags_interpolated', 'g_pixelFlags_interpolatedCenter', 'g_pixelFlags_nodata', 'g_pixelFlags_offimage', 'g_pixelFlags_saturated', 'g_pixelFlags_saturatedCenter', 'g_pixelFlags_sensor_edge', 'g_pixelFlags_sensor_edgeCenter', 'g_pixelFlags_suspect', 'g_pixelFlags_suspectCenter', 'g_psfFlux_flag', 'i_free_psfFlux_flag', 'i_pixelFlags_bad', 'i_pixelFlags_clipped', 'i_pixelFlags_clippedCenter', 'i_pixelFlags_cr', 'i_pixelFlags_crCenter', 'i_pixelFlags_edge', 'i_pixelFlags_inexact_psf', 'i_pixelFlags_inexact_psfCenter', 'i_pixelFlags_interpolated', 'i_pixelFlags_interpolatedCenter', 'i_pixelFlags_nodata', 'i_pixelFlags_offimage', 'i_pixelFlags_saturated', 'i_pixelFlags_saturatedCenter', 'i_pixelFlags_sensor_edge', 'i_pixelFlags_sensor_edgeCenter', 'i_pixelFlags_suspect', 'i_pixelFlags_suspectCenter', 'i_psfFlux_flag', 'r_free_psfFlux_flag', 'r_pixelFlags_bad', 'r_pixelFlags_clipped', 'r_pixelFlags_clippedCenter', 'r_pixelFlags_cr', 'r_pixelFlags_crCenter', 'r_pixelFlags_edge', 'r_pixelFlags_inexact_psf', 'r_pixelFlags_inexact_psfCenter', 'r_pixelFlags_interpolated', 'r_pixelFlags_interpolatedCenter', 'r_pixelFlags_nodata', 'r_pixelFlags_offimage', 'r_pixelFlags_saturated', 'r_pixelFlags_saturatedCenter', 'r_pixelFlags_sensor_edge', 'r_pixelFlags_sensor_edgeCenter', 'r_pixelFlags_suspect', 'r_pixelFlags_suspectCenter', 'r_psfFlux_flag', 'u_free_psfFlux_flag', 'u_pixelFlags_bad', 'u_pixelFlags_clipped', 'u_pixelFlags_clippedCenter', 'u_pixelFlags_cr', 'u_pixelFlags_crCenter', 'u_pixelFlags_edge', 'u_pixelFlags_inexact_psf', 'u_pixelFlags_inexact_psfCenter', 'u_pixelFlags_interpolated', 'u_pixelFlags_interpolatedCenter', 'u_pixelFlags_nodata', 'u_pixelFlags_offimage', 'u_pixelFlags_saturated', 'u_pixelFlags_saturatedCenter', 'u_pixelFlags_sensor_edge', 'u_pixelFlags_sensor_edgeCenter', 'u_pixelFlags_suspect', 'u_pixelFlags_suspectCenter', 'u_psfFlux_flag', 'y_free_psfFlux_flag', 'y_pixelFlags_bad', 'y_pixelFlags_clipped', 'y_pixelFlags_clippedCenter', 'y_pixelFlags_cr', 'y_pixelFlags_crCenter', 'y_pixelFlags_edge', 'y_pixelFlags_inexact_psf', 'y_pixelFlags_inexact_psfCenter', 'y_pixelFlags_interpolated', 'y_pixelFlags_interpolatedCenter', 'y_pixelFlags_nodata', 'y_pixelFlags_offimage', 'y_pixelFlags_saturated', 'y_pixelFlags_saturatedCenter', 'y_pixelFlags_sensor_edge', 'y_pixelFlags_sensor_edgeCenter', 'y_pixelFlags_suspect', 'y_pixelFlags_suspectCenter', 'y_psfFlux_flag', 'z_free_psfFlux_flag', 'z_pixelFlags_bad', 'z_pixelFlags_clipped', 'z_pixelFlags_clippedCenter', 'z_pixelFlags_cr', 'z_pixelFlags_crCenter', 'z_pixelFlags_edge', 'z_pixelFlags_inexact_psf', 'z_pixelFlags_inexact_psfCenter', 'z_pixelFlags_interpolated', 'z_pixelFlags_interpolatedCenter', 'z_pixelFlags_nodata', 'z_pixelFlags_offimage', 'z_pixelFlags_saturated', 'z_pixelFlags_saturatedCenter', 'z_pixelFlags_sensor_edge', 'z_pixelFlags_sensor_edgeCenter', 'z_pixelFlags_suspect', 'z_pixelFlags_suspectCenter', 'z_psfFlux_flag']
+patches: 197105
+   lsst_tract  lsst_patch        s_ra      s_dec                                                                                              s_region
+0        7037           5  313.759279 -16.369744  POLYGON ICRS 313.663665 -16.461334 313.854813 -16.461413 313.854806 -16.278111 313.663829 -16.278033
+1        4152          77  282.479228 -34.540949  POLYGON ICRS 282.367268 -34.632096 282.590062 -34.633017 282.590940 -34.449698 282.368641 -34.448783
+2        8246          92  340.920124  -7.431638      POLYGON ICRS 340.827769 -7.523364 341.012672 -7.523188 341.012437 -7.339894 340.827618 -7.340066
