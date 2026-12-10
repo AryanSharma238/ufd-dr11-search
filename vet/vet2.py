@@ -10,7 +10,7 @@ import sys, os, numpy as np, pandas as pd, fitsio
 sys.path[:0] = ["run2/dr11", "bump"]; import sweep; from cwola5 import window_z6
 from scipy.stats import poisson, norm
 EXTRA = ["RA", "DEC", "TYPE", "FLUX_G", "FLUX_R", "FLUX_I", "FLUX_IVAR_G", "FLUX_IVAR_R", "MW_TRANSMISSION_G", "MW_TRANSMISSION_R",
-         "MASKBITS", "NOBS_G", "PSFDEPTH_G", "PMRA", "PMDEC", "PMRA_IVAR", "PMDEC_IVAR", "PARALLAX", "PARALLAX_IVAR", "GAIA_PHOT_G_MEAN_MAG"]
+         "MASKBITS", "NOBS_G", "NOBS_R", "NOBS_I", "PSFDEPTH_G", "PMRA", "PMDEC", "PMRA_IVAR", "PMDEC_IVAR", "PARALLAX", "PARALLAX_IVAR", "GAIA_PHOT_G_MEAN_MAG"]
 def box(ra, dec, h=0.6):
     cd = np.cos(np.radians(dec)); out = []
     names = {sweep.fname(int(5 * np.floor((a % 360) / 5)), int(5 * np.floor(d / 5)))
@@ -43,6 +43,9 @@ def test(d):
     o["n_star"], o["exp_star"], o["z_star"] = ex(star); _, _, o["z_gal"] = ex(gal); _, _, o["z_bright"] = ex(star & (d.g < 23.5))
     o["ddepth"] = float(np.nanmedian(d.PSFDEPTH_G[clean & W]) - np.nanmedian(d.PSFDEPTH_G[clean & R]))
     o["dnobs"] = float(np.nanmedian(d.NOBS_G[clean & W]) - np.nanmedian(d.NOBS_G[clean & R]))
+    # G3b (added after lb2753): every band the selection needs must cover window and ring equally
+    fr = lambda m, c: float((d[c][m & (d.TYPE == "PSF")] > 0).mean())
+    o["dcov_r"] = fr(W, "NOBS_R") - fr(R, "NOBS_R"); o["dcov_g"] = fr(W, "NOBS_G") - fr(R, "NOBS_G")
     o["ddepth_mag"] = float(-2.5 * np.log10(max(np.nanmedian(d.PSFDEPTH_G[clean & W]), 1e-9) / max(np.nanmedian(d.PSFDEPTH_G[clean & R]), 1e-9)) / 2)
     s = d[star].reset_index(drop=True); X = np.c_[s.g, s.g - s.r, np.full(len(s), np.nan)]; zb = []
     for rw in (2, 3, 4, 8):
@@ -61,8 +64,8 @@ def test(d):
             zz.append(pz(n, rg / ((15**2 - 6**2) / 9)))
     o["local_frac_higher"] = float(np.mean(np.array(zz) >= o["z_star"])) if zz else 1.0
     o["G7"] = o["local_frac_higher"] < 0.01
-    o["G1"] = o["z_star"] > 3; o["G2"] = o["z_gal"] < max(3, o["z_star"]); o["G3"] = (abs(o["ddepth_mag"]) < 0.15) & (abs(o["dnobs"]) <= 1)
-    o["G4"] = o["z_bright"] > 2; o["G5"] = o["z_bump6_full"] > 4; o["G6"] = (abs(o["debv"]) < 0.02) & (o["ring_coverage"] > 0.99); o["PASS"] = all(o[k] for k in ("G1", "G2", "G3", "G4", "G5", "G6", "G7"))
+    o["G1"] = o["z_star"] > 3; o["G2"] = o["z_gal"] < max(3, o["z_star"]); o["G3b"] = (abs(o["dcov_r"]) < 0.2) & (abs(o["dcov_g"]) < 0.2); o["G3"] = (abs(o["ddepth_mag"]) < 0.15) & (abs(o["dnobs"]) <= 1)
+    o["G4"] = o["z_bright"] > 2; o["G5"] = o["z_bump6_full"] > 4; o["G6"] = (abs(o["debv"]) < 0.02) & (o["ring_coverage"] > 0.99); o["PASS"] = all(o[k] for k in ("G1", "G2", "G3", "G3b", "G4", "G5", "G6", "G7"))
     return o
 if __name__ == "__main__":
     C = pd.read_csv(sys.argv[1]); rows = []

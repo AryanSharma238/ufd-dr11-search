@@ -37,3 +37,7 @@ c378 (79.294,-48.041,16'): old-star 976 vs 921 (+1.8), flat profile, Gaia +0.4. 
 c16, c14, c239 = inside LMC; c43 = inside SMC; c1 = NGC 253. c246, c84, c186 (l=1-15, b=+20-22, Ophiuchus):
 dust holes, E(B-V) centre 0.45-0.51 < ring 0.48-0.70. -> Gaia vetter needs dust-gradient gate + LMC/SMC exclusion.
 ## Low-latitude DR11 (481/3607 so far): 1 PASS = lb515 = Melotte 66 (open cluster, 1.6'). Open-cluster catalog now required.
+## Low-latitude, 1323/3607 checked: 3 PASS, 0 new
+lb515 = Melotte 66 (OC, 1.6'); lb143 = NGC 2243 (OC, 3.3');
+lb2753 (216.611,-48.041) = r-band coverage artifact: 100% of window stars have r imaging vs 40-56% in ring; Gaia 705 vs 713 (no excess).
+New gate G3b: |frac(NOBS_r>0) window - ring| < 0.2 (lb2753 0.485 fails; NGC 2243 0.10 and Cen I 0.10 pass).
