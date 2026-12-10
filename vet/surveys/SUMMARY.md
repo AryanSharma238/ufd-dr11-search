@@ -32,3 +32,8 @@ Euclid MS b3: 3 passed all star gates, all killed by independent surveys:
 
 ## Euclid multi-scale COMPLETE (1061/1061). Batch 5 (112): 2 PASS, both killed by deep LS + Gaia:
 c378 (79.294,-48.041,16'): old-star 976 vs 921 (+1.8), flat profile, Gaia +0.4. c409 (46.065,-51.956,8'): 183 vs 177 (+0.4), Gaia +0.1.
+
+## Gaia batch 6 (207/379 verified; shards time-limited): 8 PASS, 0 new
+c16, c14, c239 = inside LMC; c43 = inside SMC; c1 = NGC 253. c246, c84, c186 (l=1-15, b=+20-22, Ophiuchus):
+dust holes, E(B-V) centre 0.45-0.51 < ring 0.48-0.70. -> Gaia vetter needs dust-gradient gate + LMC/SMC exclusion.
+## Low-latitude DR11 (481/3607 so far): 1 PASS = lb515 = Melotte 66 (open cluster, 1.6'). Open-cluster catalog now required.
