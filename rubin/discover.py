@@ -9,9 +9,9 @@ t = tap.search(f"SELECT table_name FROM TAP_SCHEMA.tables WHERE schema_name='{S}
 c = tap.search(f"SELECT column_name FROM TAP_SCHEMA.columns WHERE table_name='{S}.Object'").to_table().to_pandas().column_name
 want = [x for x in c if x in ("coord_ra", "coord_dec", "objectId", "refExtendedness", "detect_isPrimary") or (x.endswith(("_psfFlux", "_psfFluxErr", "_extendedness")) and x[0] in "ugrizy")]
 print("OBJECT COLUMNS:", want)
-# footprint: count primaries on a 1-deg grid would be slow; sample patches instead
-job = tap.submit_job(f"SELECT FLOOR(coord_ra) AS ra, FLOOR(coord_dec) AS dec, COUNT(*) AS n FROM {S}.Object GROUP BY FLOOR(coord_ra), FLOOR(coord_dec)")
-job.run(); job.wait(phases=["COMPLETED", "ERROR", "ABORTED"], timeout=5 * 3600)
-fp = job.fetch_result().to_table().to_pandas(); fp.to_csv("rubin/footprint_1deg.csv", index=False)
-print("footprint 1-deg cells:", len(fp), " objects:", int(fp.n.sum()))
+# footprint from the coadd patch table
+pc = tap.search(f"SELECT column_name FROM TAP_SCHEMA.columns WHERE table_name='{S}.CoaddPatches'").to_table().to_pandas().column_name.tolist(); print("PATCH COLUMNS:", pc)
+oc = [x for x in c if "ebv" in x.lower() or "extinction" in x.lower() or "Primary" in x or "pixelFlags" in x or x.endswith("_psfFlux_flag")]; print("EXTRA OBJECT COLUMNS:", oc)
+job = tap.submit_job(f"SELECT * FROM {S}.CoaddPatches"); job.run(); job.wait(phases=["COMPLETED", "ERROR", "ABORTED"], timeout=3600)
+fp = job.fetch_result().to_table().to_pandas(); fp.to_csv("rubin/coadd_patches.csv", index=False); print("patches:", len(fp)); print(fp.head(3).to_string())
 open("rubin/schema.txt", "w").write(S + "\n" + ",".join(want))
