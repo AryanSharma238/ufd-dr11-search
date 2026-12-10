@@ -1,0 +1,18 @@
+name: rubin-discover
+on: workflow_dispatch
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q pyvo requests pandas numpy
+      - env: {RSP_TOKEN: "${{ secrets.RSP_TOKEN }}"}
+        run: python rubin/discover.py | tee rubin/discover.log
+      - if: always()
+        run: |
+          git config user.name ci; git config user.email ci@x
+          git checkout -b rubin/discover-${{ github.run_id }}; git add -f rubin; git commit -qm rubin-discover || true
+          git push -q origin HEAD
