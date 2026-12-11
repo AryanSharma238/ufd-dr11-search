@@ -1,0 +1,72 @@
+name,dist_kpc,MV,surveys,best_z,best_in
+antlia_2,124,-9.7,"DR11,SMASH",12.1,DR11
+aquarius_2,108,-4.4,Rubin,5.89,Rubin
+aquarius_3,86,-2.5,Rubin,3.06,Rubin
+aquarius_4,108,-1.9,,,
+bootes_1,66,-6.0,Gaia DR4,5.53,Gaia DR4
+bootes_2,42,-2.9,,,
+bootes_3,49,-5.8,Gaia DR4,2.23,Gaia DR4
+bootes_4,209,-5.3,Gaia DR4,1.99,Gaia DR4
+bootes_5,102,-3.2,,,
+bootes_6,110,-2.7,,,
+canes_venatici_1,211,-8.7,Gaia DR4,12.29,Gaia DR4
+canes_venatici_2,160,-5.2,,,
+carina_1,104,-9.4,"DR11,Euclid,Euclid-MS,Gaia DR4,SMASH",29.6,Gaia DR4
+carina_2,37,-4.6,SMASH,0.0,SMASH
+carina_3,28,-2.4,SMASH,0.0,SMASH
+carina_4,105,-2.8,,,
+centaurus_1,118,-5.4,DR11,5.72,DR11
+cetus_2,30,0.0,,,
+cetus_3,251,-3.4,,,
+columba_1,183,-4.2,"Euclid,Euclid-MS,Gaia DR4",1.95,Gaia DR4
+coma_berenices_1,42,-4.3,Gaia DR4,3.51,Gaia DR4
+crater_2,117,-8.2,Gaia DR4,2.23,Gaia DR4
+delve_2,71,-2.1,SMASH,0.0,SMASH
+draco_1,82,-8.9,"Euclid,Euclid-MS,Gaia DR4",37.05,Euclid-MS
+draco_2,22,-0.8,,,
+draco_3,130,-4.0,"Euclid,Euclid-MS",2.41,Euclid-MS
+eridanus_2,370,-7.1,"Euclid,Euclid-MS",36.1,Euclid-MS
+eridanus_4,70,-3.5,,,
+fornax_1,143,-13.4,"Euclid,Euclid-MS,Gaia DR4",37.05,Euclid-MS
+grus_1,126,-4.1,,,
+grus_2,55,-4.2,Gaia DR4,4.45,Gaia DR4
+hercules_1,131,-5.8,Gaia DR4,6.35,Gaia DR4
+horologium_1,79,-3.4,"Euclid,Euclid-MS",37.05,Euclid-MS
+horologium_2,78,-2.1,"Euclid,Euclid-MS",22.7,Euclid
+hydra_2,151,-5.1,SMASH,4.36,SMASH
+hydrus_1,28,-4.7,"Gaia DR4,SMASH",7.96,Gaia DR4
+leo_1,258,-11.8,,,
+leo_2,209,-9.5,,,
+leo_4,151,-4.9,,,
+leo_5,169,-4.4,,,
+leo_6,111,-3.6,,,
+leo_minor_1,82,-2.4,,,
+lmc,50,-18.1,"Euclid,Euclid-MS,Gaia DR4,SMASH",37.05,SMASH
+pegasus_3,215,-4.2,,,
+pegasus_4,90,-4.2,DR11,9.06,DR11
+phoenix_2,83,-2.6,,,
+phoenix_3,115,-1.2,"Euclid,Euclid-MS",0.0,Euclid
+pictor_1,115,-3.1,"Euclid,Euclid-MS,Gaia DR4",24.32,Euclid-MS
+pictor_2,45,-2.7,DR11,2.93,DR11
+pisces_2,183,-4.3,Rubin,1.91,Rubin
+reticulum_2,32,-3.1,"Euclid,Euclid-MS",37.05,Euclid-MS
+reticulum_3,92,-3.3,"Euclid,Euclid-MS",16.69,Euclid-MS
+sagittarius_1,26,-13.5,"DR11,Gaia DR4",37.05,DR11
+sculptor_1,84,-10.8,Gaia DR4,12.26,Gaia DR4
+segue_1,23,-1.3,,,
+segue_2,36,-1.9,,,
+sextans_1,86,-8.7,Gaia DR4,6.21,Gaia DR4
+sextans_2,126,-3.9,,,
+smc,62,-16.8,"Gaia DR4,SMASH",37.05,SMASH
+triangulum_2,28,-1.3,,,
+tucana_2,56,-3.8,Gaia DR4,3.27,Gaia DR4
+tucana_3,23,-1.3,"Euclid,Euclid-MS,Gaia DR4",9.35,Euclid-MS
+tucana_4,47,-3.0,"Euclid,Euclid-MS,Gaia DR4",16.96,Euclid-MS
+tucana_5,55,-1.1,"Euclid,Euclid-MS",0.0,Euclid
+ursa_major_1,97,-5.1,Gaia DR4,4.49,Gaia DR4
+ursa_major_2,35,-4.4,"Euclid,Euclid-MS",28.45,Euclid-MS
+ursa_minor_1,70,-8.9,"Euclid,Euclid-MS,Gaia DR4",4.02,Gaia DR4
+virgo_1,91,-0.9,,,
+virgo_2,72,-1.6,,,
+virgo_3,151,-2.7,Rubin,4.54,Rubin
+willman_1,38,-2.5,,,

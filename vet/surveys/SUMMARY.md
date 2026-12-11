@@ -49,3 +49,6 @@ First 6 unknown top windows: r1,r3 red/galaxy-cluster pattern; r2,r5,r6 no exces
 Z 42-101 / LEDA 1283936 / AGC 227964 at z=0.014 (0.24'). 0 new.
 Rubin batch 1 (136/1548 tiles): 27 candidates, 0 dwarf-like (blue-star excess >4 with no galaxy excess and peaked profile);
 strongest R5058_14 (5.92,+9.36) & R5309_4 (352.47,+8.29) = galaxy clusters (gal excess z=+15, +12).
+Rubin batch 2 (204 tiles): 83 candidates, 1 dwarf-like by colour test: R5825_61 (5.052,+2.155): excess only at g 24.5-25.8 (+6.6),
+none at 22-24.5, flat profile; 5.6' from ACT-CL J0019.8+0210 (z=0.856) -> faint cluster galaxies. Criterion added: star excess
+at g 22-24.5 must be > 3 (Aqr II +9.1, Vir III +5.0). 0 new.
