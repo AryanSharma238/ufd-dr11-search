@@ -74,3 +74,4 @@ Rubin batch 16: 18 candidates, 0 dwarf-like
 Rubin batch 17: 10 candidates, 0 dwarf-like
 Rubin batch 18: 17 candidates, 0 dwarf-like
 Rubin batch 19: 37 candidates, 0 dwarf-like
+Rubin batch 20: 6 candidates, 0 dwarf-like
