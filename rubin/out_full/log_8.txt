@@ -31,3 +31,4 @@ tile 7731: 216341 stars, 6986 windows, max z 5.07 (3437s)
 tile 9265 skip: 0 stars
 tile 4039 skip: 0 stars
 tile 4040 skip: 0 stars
+tile 7603: 236323 stars, 6985 windows, max z 4.21 (3617s)
