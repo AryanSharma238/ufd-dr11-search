@@ -8,3 +8,5 @@ tile 7486: 175276 stars, 6988 windows, max z 7.34 (868s)
 tile 6597 skip: 0 stars
 tile 7740: 213622 stars, 6986 windows, max z 3.96 (923s)
 tile 6472 skip: 0 stars
+tile 7357: 189518 stars, 6996 windows, max z 3.84 (915s)
+tile 10989 skip: 0 stars
