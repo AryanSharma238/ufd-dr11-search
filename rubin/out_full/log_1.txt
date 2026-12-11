@@ -39,3 +39,4 @@ tile 4421 skip: 0 stars
 tile 4419 skip: 0 stars
 tile 4424 skip: 0 stars
 tile 10568: 144182 stars, 6981 windows, max z 4.46 (853s)
+tile 8243: 191164 stars, 6981 windows, max z 5.53 (2240s)
