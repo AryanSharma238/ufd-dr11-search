@@ -25,3 +25,4 @@ tile 6971: 225935 stars, 6987 windows, max z 3.96 (1001s)
 tile 7079 skip: 0 stars
 tile 7099: 175940 stars, 6992 windows, max z 3.98 (972s)
 tile 7195: 73633 stars, 6993 windows, max z 19.92 (102s)
+tile 7219: 210322 stars, 6993 windows, max z 4.75 (2787s)
