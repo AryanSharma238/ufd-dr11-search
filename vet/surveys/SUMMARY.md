@@ -62,3 +62,4 @@ Rubin batch 6 (86 candidates): 0 dwarf-like. FIX: Rubin TAP allows 12 concurrent
 and the adapter recorded failed tiles as empty -> 151 well-covered tiles silently skipped. Now 10 search + 2 vet jobs, 40 retries with
 backoff, failed tiles raise (never written), collector deletes empty files for tiles with >=30 Rubin patches. 151 tiles queued for rescan.
 Rubin batch 7 (422 tiles): 93 candidates, 0 dwarf-like (top R7330_15 (275.25,-11.57): galaxy excess +34, low-b field).
+Rubin batch 8 (454 tiles): 66 candidates, 0 dwarf-like (top signals all with galaxy excess +14 to +24, low-b crowded fields). Tile queue reordered: high |b| first (494 tiles |b|>30 left).
