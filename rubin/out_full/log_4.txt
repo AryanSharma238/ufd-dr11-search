@@ -1,0 +1,1 @@
+tile 10052 skip: 1 stars
