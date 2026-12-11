@@ -52,3 +52,6 @@ strongest R5058_14 (5.92,+9.36) & R5309_4 (352.47,+8.29) = galaxy clusters (gal 
 Rubin batch 2 (204 tiles): 83 candidates, 1 dwarf-like by colour test: R5825_61 (5.052,+2.155): excess only at g 24.5-25.8 (+6.6),
 none at 22-24.5, flat profile; 5.6' from ACT-CL J0019.8+0210 (z=0.856) -> faint cluster galaxies. Criterion added: star excess
 at g 22-24.5 must be > 3 (Aqr II +9.1, Vir III +5.0). 0 new.
+Rubin batch 3 (362 tiles): 149 candidates, 1 passed colour+mid-mag test: R5378_0 (186.06,+7.28) = globular-cluster system of
+giant Virgo elliptical NGC 4365 (4.1'); R5506_1 (184.79,+5.81) = NGC 4261 group (MCXC J1219.2+0547); R5378_10 = NGC 4365/4343 halo.
+New rule: flag candidates within 25' of any galaxy with major axis > 2' (GC systems mimic UFDs at Rubin depth). 0 new.
