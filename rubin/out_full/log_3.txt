@@ -9,3 +9,9 @@ tile 7869: 115432 stars, 6987 windows, max z 4.51 (354s)
 tile 6469 skip: 0 stars
 tile 5957 skip: 0 stars
 tile 5959 skip: 0 stars
+tile 8249: 147003 stars, 6981 windows, max z 5.53 (442s)
+tile 5831 skip: 0 stars
+tile 6090 skip: 0 stars
+tile 5573 skip: 0 stars
+tile 5833 skip: 0 stars
+tile 9042: 63458 stars, 6986 windows, max z 5.19 (206s)
