@@ -41,3 +41,9 @@ dust holes, E(B-V) centre 0.45-0.51 < ring 0.48-0.70. -> Gaia vetter needs dust-
 lb515 = Melotte 66 (OC, 1.6'); lb143 = NGC 2243 (OC, 3.3');
 lb2753 (216.611,-48.041) = r-band coverage artifact: 100% of window stars have r imaging vs 40-56% in ring; Gaia 705 vs 713 (no excess).
 New gate G3b: |frac(NOBS_r>0) window - ring| < 0.2 (lb2753 0.485 fails; NGC 2243 0.10 and Cen I 0.10 pass).
+
+## Rubin EDP2 (dp2.Object, ~4400 deg2 well-filled, 1548 nside-32 tiles)
+Validation (fixed adapter: NULL refExtendedness kept via r_extendedness; i-band optional): Aqr II rank 1/6993 in tile (z=5.89),
+Vir III z=4.54 (rank 15), Aqr III z=3.06, Psc II z=1.91 (183 kpc). Rubin vetter controls: Aqr II blue-star excess +10.7, Vir III +11.1.
+First 6 unknown top windows: r1,r3 red/galaxy-cluster pattern; r2,r5,r6 no excess; r4 (186.564,+5.480) blue excess +4.1 = galaxy group
+Z 42-101 / LEDA 1283936 / AGC 227964 at z=0.014 (0.24'). 0 new.
