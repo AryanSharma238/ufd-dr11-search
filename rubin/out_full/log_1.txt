@@ -14,3 +14,4 @@ tile 7612: 252996 stars, 6985 windows, max z 4.01 (938s)
 tile 6084 skip: 0 stars
 tile 7611: 258127 stars, 6985 windows, max z 4.86 (946s)
 tile 5960 skip: 0 stars
+tile 7993: 254050 stars, 6993 windows, max z 5.34 (1147s)
