@@ -9,8 +9,13 @@ for _, c in C.iterrows():
     rw = float(c.rw); R1 = max(6 * rw, 15) / 60
     q = (f"SELECT coord_ra, coord_dec, g_psfFlux, r_psfFlux, i_psfFlux, refExtendedness, r_extendedness, ebv, g_pixelFlags_edge, r_pixelFlags_saturatedCenter "
          f"FROM dp2.Object WHERE CONTAINS(POINT('ICRS',coord_ra,coord_dec),CIRCLE('ICRS',{c.ra},{c.dec},{R1}))=1")
-    job = tap.submit_job(q, maxrec=3000000); job.run(); job.wait(phases=["COMPLETED", "ERROR", "ABORTED"], timeout=1800)
-    d = job.fetch_result().to_table().to_pandas(); job.delete()
+    import time
+    for k in range(40):
+        try:
+            job = tap.submit_job(q, maxrec=3000000); job.run(); job.wait(phases=["COMPLETED", "ERROR", "ABORTED"], timeout=1800)
+            d = job.fetch_result().to_table().to_pandas(); job.delete(); break
+        except Exception as e: print("retry", k, str(e)[:100], flush=True); time.sleep(min(60 * (k + 1), 600))
+    else: continue
     g = mag(d.g_psfFlux) - 3.237 * d.ebv; r = mag(d.r_psfFlux) - 2.176 * d.ebv; i = mag(d.i_psfFlux) - 1.595 * d.ebv
     pt = (d.refExtendedness < 0.5) | (d.refExtendedness.isna() & (d.r_extendedness < 0.5)); ext = ~pt & d.refExtendedness.notna()
     x = (d.coord_ra - c.ra) * np.cos(np.radians(c.dec)) * 60; y = (d.coord_dec - c.dec) * 60; Rr = np.hypot(x, y)
