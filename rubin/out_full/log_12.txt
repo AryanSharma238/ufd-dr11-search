@@ -16,3 +16,5 @@ tile 6197: 89411 stars, 6991 windows, max z 12.86 (1215s)
 tile 6217 skip: 0 stars
 tile 6340 skip: 0 stars
 tile 6462: 190571 stars, 6986 windows, max z 4.72 (1155s)
+tile 6580: 187648 stars, 6986 windows, max z 5.83 (3339s)
+tile 6600 skip: 0 stars
