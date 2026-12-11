@@ -47,3 +47,5 @@ Validation (fixed adapter: NULL refExtendedness kept via r_extendedness; i-band 
 Vir III z=4.54 (rank 15), Aqr III z=3.06, Psc II z=1.91 (183 kpc). Rubin vetter controls: Aqr II blue-star excess +10.7, Vir III +11.1.
 First 6 unknown top windows: r1,r3 red/galaxy-cluster pattern; r2,r5,r6 no excess; r4 (186.564,+5.480) blue excess +4.1 = galaxy group
 Z 42-101 / LEDA 1283936 / AGC 227964 at z=0.014 (0.24'). 0 new.
+Rubin batch 1 (136/1548 tiles): 27 candidates, 0 dwarf-like (blue-star excess >4 with no galaxy excess and peaked profile);
+strongest R5058_14 (5.92,+9.36) & R5309_4 (352.47,+8.29) = galaxy clusters (gal excess z=+15, +12).
