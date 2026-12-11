@@ -55,3 +55,5 @@ at g 22-24.5 must be > 3 (Aqr II +9.1, Vir III +5.0). 0 new.
 Rubin batch 3 (362 tiles): 149 candidates, 1 passed colour+mid-mag test: R5378_0 (186.06,+7.28) = globular-cluster system of
 giant Virgo elliptical NGC 4365 (4.1'); R5506_1 (184.79,+5.81) = NGC 4261 group (MCXC J1219.2+0547); R5378_10 = NGC 4365/4343 halo.
 New rule: flag candidates within 25' of any galaxy with major axis > 2' (GC systems mimic UFDs at Rubin depth). 0 new.
+Rubin batch 4 (476 tiles): 117 candidates (vet now 10 parallel shards), 0 dwarf-like. Near-miss R6705_22 (318.651,-5.480):
+blue +14.6 but excess only at g>23.5, flat profile over 8' -> coadd depth variation. Top-z R7332_7 (281.29,-11.97) gal +45 = cluster/low-b.
