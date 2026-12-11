@@ -8,9 +8,16 @@ for b in br:
     subprocess.run(["tar", "-x", "-C", "/tmp/rf", "--wildcards", "*.csv"], input=a)
 fs = [f for f in glob.glob("/tmp/rf/rubin/out_full/*.csv") + glob.glob("rubin/out_full/*.csv") if os.path.basename(f)[:-4].isdigit()]
 D = pd.concat([pd.read_csv(f) for f in fs], ignore_index=True).drop_duplicates(["ra", "dec", "scale"])
-tiles = sorted(set(int(os.path.basename(f)[:-4]) for f in fs)); os.makedirs("rubin/out_full", exist_ok=True)
+os.makedirs("rubin/out_full", exist_ok=True); tiles = sorted(set(int(os.path.basename(f)[:-4]) for f in fs))
+import healpy as hp
+_P = pd.read_csv("rubin/coadd_patches.csv"); _u, _c = np.unique(hp.ang2pix(32, _P.s_ra.values, _P.s_dec.values, lonlat=True), return_counts=True); _cnt = dict(zip(_u, _c))
+def _real(f): return sum(1 for _ in open(f)) > 1 or _cnt.get(int(os.path.basename(f)[:-4]), 0) < 30   # empty file for a well-covered tile = failed query, not empty sky
+fs = [f for f in fs if _real(f)]
+for f in glob.glob("rubin/out_full/[0-9]*.csv"):
+    if not _real(f): os.remove(f)
 for f in fs:
     if not f.startswith("rubin/"): subprocess.run(["cp", f, "rubin/out_full/"])
+tiles = sorted(set(int(os.path.basename(f)[:-4]) for f in fs))
 print("tiles done:", len(tiles), "of", len(json.load(open("rubin/rubin_tiles.json"))))
 D = D[(D.z > 5) & (D.cov_win.fillna(1) > 0.75) & (D.cov_ring.fillna(1) > 0.75)].sort_values("z", ascending=False)
 o = []
