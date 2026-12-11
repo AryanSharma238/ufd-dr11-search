@@ -14,3 +14,4 @@ tile 10796 skip: 380 stars
 tile 8113: 265261 stars, 6981 windows, max z 3.77 (3239s)
 tile 8240: 240460 stars, 6981 windows, max z 4.38 (3195s)
 tile 8368: 203394 stars, 6998 windows, max z 4.24 (2728s)
+tile 8879: 293984 stars, 7005 windows, max z 4.29 (3512s)
