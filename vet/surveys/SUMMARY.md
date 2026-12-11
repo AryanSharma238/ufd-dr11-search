@@ -58,3 +58,6 @@ New rule: flag candidates within 25' of any galaxy with major axis > 2' (GC syst
 Rubin batch 4 (476 tiles): 117 candidates (vet now 10 parallel shards), 0 dwarf-like. Near-miss R6705_22 (318.651,-5.480):
 blue +14.6 but excess only at g>23.5, flat profile over 8' -> coadd depth variation. Top-z R7332_7 (281.29,-11.97) gal +45 = cluster/low-b.
 Rubin batch 5 (512 tiles): 91 candidates, 0 dwarf-like (top blue excesses near l~10,b~+12 with flat profiles = bulge-side gradients).
+Rubin batch 6 (86 candidates): 0 dwarf-like. FIX: Rubin TAP allows 12 concurrent queries per user; 20 search + 10 vet jobs exceeded it,
+and the adapter recorded failed tiles as empty -> 151 well-covered tiles silently skipped. Now 10 search + 2 vet jobs, 40 retries with
+backoff, failed tiles raise (never written), collector deletes empty files for tiles with >=30 Rubin patches. 151 tiles queued for rescan.
