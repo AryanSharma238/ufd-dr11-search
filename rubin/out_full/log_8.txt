@@ -18,3 +18,5 @@ tile 4295 skip: 0 stars
 tile 4166 skip: 0 stars
 tile 4039 skip: 0 stars
 tile 4040 skip: 0 stars
+tile 7948: 227348 stars, 6993 windows, max z 9.91 (3511s)
+tile 5748 skip: 0 stars
