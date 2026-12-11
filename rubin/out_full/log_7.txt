@@ -1,0 +1,8 @@
+tile 10180: 23378 stars, 6966 windows, max z 2.71 (55s)
+tile 7616: 3162 stars, 6986 windows, max z 0.00 (17s)
+tile 7107 skip: 0 stars
+tile 7871: 15720 stars, 6987 windows, max z 0.00 (18s)
+tile 7870: 67019 stars, 6987 windows, max z 5.07 (89s)
+tile 10548 skip: 0 stars
+tile 7486: 175276 stars, 6988 windows, max z 7.34 (868s)
+tile 6597 skip: 0 stars
