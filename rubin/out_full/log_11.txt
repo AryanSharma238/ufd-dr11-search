@@ -18,3 +18,4 @@ tile 6339: 41346 stars, 6986 windows, max z 2.90 (46s)
 tile 6461: 184515 stars, 6986 windows, max z 3.84 (688s)
 tile 6579: 114308 stars, 6986 windows, max z 12.09 (803s)
 tile 6599 skip: 0 stars
+tile 6715: 205255 stars, 6991 windows, max z 5.13 (714s)
