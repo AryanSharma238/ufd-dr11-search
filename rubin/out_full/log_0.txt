@@ -13,3 +13,4 @@ tile 5820: 130814 stars, 6987 windows, max z 4.58 (846s)
 tile 5943: 58341 stars, 6987 windows, max z 21.08 (239s)
 tile 5963 skip: 0 stars
 tile 6084 skip: 0 stars
+tile 6205: 160273 stars, 6991 windows, max z 4.70 (823s)
