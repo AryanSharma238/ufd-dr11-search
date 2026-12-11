@@ -11,3 +11,19 @@ tile 7868: 188790 stars, 6987 windows, max z 3.58 (1016s)
 tile 7995: 161387 stars, 6993 windows, max z 10.80 (760s)
 tile 7484: 222255 stars, 6988 windows, max z 4.19 (1036s)
 tile 6215 skip: 0 stars
+tile 7867: 247048 stars, 6987 windows, max z 35.52 (1188s)
+tile 6088 skip: 0 stars
+tile 5830 skip: 0 stars
+tile 5446 skip: 0 stars
+tile 8503: 91891 stars, 7038 windows, max z 14.36 (609s)
+tile 8631: 47407 stars, 6976 windows, max z 5.79 (336s)
+tile 5707 skip: 0 stars
+tile 5061 skip: 0 stars
+tile 5451 skip: 0 stars
+tile 8659 skip: 400 stars
+tile 8757: 20367 stars, 6975 windows, max z 5.93 (54s)
+tile 8788: 3145 stars, 7005 windows, max z 0.00 (18s)
+tile 9012 skip: 0 stars
+tile 10447 skip: 0 stars
+tile 4678 skip: 0 stars
+tile 11003 skip: 0 stars
