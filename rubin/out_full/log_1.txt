@@ -3,3 +3,6 @@ tile 10306: 120762 stars, 6964 windows, max z 6.16 (1158s)
 tile 10433 skip: 0 stars
 tile 6980 skip: 0 stars
 tile 8253 skip: 0 stars
+tile 7615: 109100 stars, 6985 windows, max z 6.50 (527s)
+tile 8252 skip: 0 stars
+tile 7996: 59381 stars, 6993 windows, max z 3.92 (197s)
