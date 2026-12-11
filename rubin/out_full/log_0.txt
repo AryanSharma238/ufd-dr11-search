@@ -3,3 +3,6 @@ tile 10178: 47180 stars, 6967 windows, max z 1.67 (27s)
 tile 10431: 160405 stars, 6967 windows, max z 4.80 (2209s)
 tile 7998 skip: 0 stars
 tile 10551: 60607 stars, 6977 windows, max z 8.19 (107s)
+tile 7487: 136631 stars, 6988 windows, max z 4.97 (528s)
+tile 7997: 17948 stars, 6993 windows, max z 0.00 (18s)
+tile 8125 skip: 0 stars
