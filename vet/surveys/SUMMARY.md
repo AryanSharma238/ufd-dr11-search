@@ -68,3 +68,4 @@ Rubin batch 10 (561 tiles, high-|b| fields): 18 candidates, 0 dwarf-like.
 Rubin batch 11 (616 tiles): 13 candidates. R7733_3 (331.54,-14.51) passed colour test (blue +20) but ALL objects 8598 vs 8669 (-0.8): +1129 'stars' = -1007 'galaxies' -> star/galaxy classification swap (sharper-seeing patch). New criterion: total-object excess z_all>3 (Aqr II +11.3, Vir III +9.3). 0 new.
 Rubin batch 12 (641 tiles): 12 candidates, 0 dwarf-like.
 Rubin batch 13 (665 tiles): 11 candidates, 0 dwarf-like.
+Rubin batch 14 (672 tiles; search run 3 ended at 6h, relaunched): 1 candidate, 0 dwarf-like.
