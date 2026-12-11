@@ -1,0 +1,1 @@
+tile 8618: 585477 stars, 6976 windows, max z 12.98 (4586s)
