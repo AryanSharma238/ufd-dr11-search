@@ -15,3 +15,4 @@ tile 6080: 189377 stars, 6991 windows, max z 6.59 (945s)
 tile 6201: 197043 stars, 6991 windows, max z 5.27 (1025s)
 tile 6324: 42298 stars, 6991 windows, max z 14.06 (102s)
 tile 6344 skip: 0 stars
+tile 6466: 157747 stars, 6986 windows, max z 8.35 (770s)
