@@ -10,3 +10,7 @@ tile 7358: 165651 stars, 6996 windows, max z 4.51 (898s)
 tile 10886 skip: 0 stars
 tile 6341 skip: 0 stars
 tile 6343 skip: 0 stars
+tile 7612: 252996 stars, 6985 windows, max z 4.01 (938s)
+tile 6084 skip: 0 stars
+tile 7611: 258127 stars, 6985 windows, max z 4.86 (946s)
+tile 5960 skip: 0 stars
