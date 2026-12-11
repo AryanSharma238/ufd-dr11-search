@@ -63,3 +63,4 @@ and the adapter recorded failed tiles as empty -> 151 well-covered tiles silentl
 backoff, failed tiles raise (never written), collector deletes empty files for tiles with >=30 Rubin patches. 151 tiles queued for rescan.
 Rubin batch 7 (422 tiles): 93 candidates, 0 dwarf-like (top R7330_15 (275.25,-11.57): galaxy excess +34, low-b field).
 Rubin batch 8 (454 tiles): 66 candidates, 0 dwarf-like (top signals all with galaxy excess +14 to +24, low-b crowded fields). Tile queue reordered: high |b| first (494 tiles |b|>30 left).
+Rubin batch 9 (524 tiles): 54 candidates, 0 dwarf-like (top: tile 7460 near (283,-12), low-b, galaxy excess +15 to +50).
