@@ -6,3 +6,4 @@ tile 5058: 73616 stars, 6993 windows, max z 5.46 (762s)
 tile 5187: 71913 stars, 6991 windows, max z 10.76 (502s)
 tile 5316 skip: 401 stars
 tile 5443: 112612 stars, 6985 windows, max z 7.12 (874s)
+tile 5567: 165456 stars, 6985 windows, max z 3.92 (1122s)
