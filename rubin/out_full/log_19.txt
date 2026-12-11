@@ -13,3 +13,7 @@ tile 5942: 3125 stars, 6987 windows, max z 0.00 (6s)
 tile 5962 skip: 0 stars
 tile 6083: 50741 stars, 6991 windows, max z 5.23 (299s)
 tile 6204: 125729 stars, 6991 windows, max z 4.28 (883s)
+tile 6327: 154145 stars, 6991 windows, max z 6.51 (1001s)
+tile 6449: 9227 stars, 6986 windows, max z 0.00 (6s)
+tile 6469 skip: 0 stars
+tile 6587: 195324 stars, 6986 windows, max z 4.39 (959s)
