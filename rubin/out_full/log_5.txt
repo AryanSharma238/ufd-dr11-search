@@ -6,3 +6,6 @@ tile 4994: 38016 stars, 6995 windows, max z 0.00 (10s)
 tile 5180: 681 stars, 6993 windows, max z 0.00 (5s)
 tile 5309: 35496 stars, 6991 windows, max z 6.64 (252s)
 tile 5436: 45946 stars, 6987 windows, max z 10.35 (514s)
+tile 5507: 127277 stars, 6985 windows, max z 12.33 (1136s)
+tile 5621: 46897 stars, 6992 windows, max z 9.51 (177s)
+tile 5703 skip: 0 stars
