@@ -2,3 +2,12 @@ tile 9922 skip: 0 stars
 tile 10308: 53942 stars, 6962 windows, max z 5.31 (374s)
 tile 7743: 14051 stars, 6986 windows, max z 0.00 (20s)
 tile 7233: 115907 stars, 6996 windows, max z 5.73 (614s)
+tile 7232: 199744 stars, 6996 windows, max z 6.55 (1122s)
+tile 10668 skip: 0 stars
+tile 10664 skip: 0 stars
+tile 10777 skip: 0 stars
+tile 6470 skip: 0 stars
+tile 6471 skip: 0 stars
+tile 10884 skip: 0 stars
+tile 10987 skip: 0 stars
+tile 6085 skip: 0 stars
