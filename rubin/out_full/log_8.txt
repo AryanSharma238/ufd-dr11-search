@@ -7,3 +7,6 @@ tile 5183: 127307 stars, 6993 windows, max z 8.98 (1125s)
 tile 5312: 151777 stars, 6987 windows, max z 6.84 (1134s)
 tile 5439: 159707 stars, 6987 windows, max z 5.86 (1161s)
 tile 5563: 51626 stars, 6985 windows, max z 7.04 (593s)
+tile 5634: 144694 stars, 6992 windows, max z 10.06 (2353s)
+tile 5706 skip: 0 stars
+tile 5828: 2627 stars, 6987 windows, max z 0.00 (7s)
