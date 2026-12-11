@@ -73,3 +73,4 @@ Rubin batch 15 (686 tiles): 3 candidates, 0 dwarf-like. Search rate limited by c
 Rubin batch 16: 18 candidates, 0 dwarf-like
 Rubin batch 17: 10 candidates, 0 dwarf-like
 Rubin batch 18: 17 candidates, 0 dwarf-like
+Rubin batch 19: 37 candidates, 0 dwarf-like
