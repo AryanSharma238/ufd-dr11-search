@@ -8,3 +8,4 @@ tile 8916 skip: 0 stars
 tile 10447 skip: 0 stars
 tile 4809 skip: 0 stars
 tile 4290 skip: 0 stars
+tile 8877: 500897 stars, 7005 windows, max z 6.94 (4598s)
