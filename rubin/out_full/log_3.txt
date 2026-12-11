@@ -31,3 +31,4 @@ tile 10449: 31967 stars, 6971 windows, max z 3.42 (62s)
 tile 9010: 38028 stars, 6984 windows, max z 6.70 (44s)
 tile 4296 skip: 0 stars
 tile 5561 skip: 0 stars
+tile 8753: 173675 stars, 6975 windows, max z 4.83 (1442s)
