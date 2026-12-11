@@ -3,10 +3,10 @@ magnitude distribution, extendedness distribution. Positive control: Aquarius II
 import os, sys, pyvo, requests, numpy as np, pandas as pd
 s = requests.Session(); s.headers["Authorization"] = "Bearer " + os.environ["RSP_TOKEN"]
 tap = pyvo.dal.TAPService("https://data.lsst.cloud/api/tap", session=s)
-C = pd.read_csv(sys.argv[1]); J, NJ = (int(sys.argv[2]), int(sys.argv[3])) if len(sys.argv) > 3 else (0, 1); C = C.iloc[J::NJ]; rows = []
+C = pd.read_csv(sys.argv[1]); OUT = None; J, NJ = (int(sys.argv[2]), int(sys.argv[3])) if len(sys.argv) > 3 else (0, 1); C = C.iloc[J::NJ]; rows = []; OUT = sys.argv[4] if len(sys.argv) > 4 else f"rubin/vet_out_{J}.csv"
 def mag(f): return 31.4 - 2.5 * np.log10(f.where(f > 0))
 for _, c in C.iterrows():
-    rw = float(c.rw); R1 = max(6 * rw, 15) / 60
+    rw = float(c.rw); R1 = max(4 * rw, 12) / 60
     q = (f"SELECT coord_ra, coord_dec, g_psfFlux, r_psfFlux, i_psfFlux, refExtendedness, r_extendedness, ebv, g_pixelFlags_edge, r_pixelFlags_saturatedCenter "
          f"FROM dp2.Object WHERE CONTAINS(POINT('ICRS',coord_ra,coord_dec),CIRCLE('ICRS',{c.ra},{c.dec},{R1}))=1")
     import time
@@ -31,5 +31,5 @@ for _, c in C.iterrows():
     o["refExt_med_window_pt"] = round(float(d.refExtendedness[W & pt & ok].median()), 3) if (W & pt & ok).any() else None
     o["edge_frac_win_ring"] = (round(float(d.g_pixelFlags_edge[W].mean()), 3), round(float(d.g_pixelFlags_edge[B].mean()), 3))
     w = d[W & pt & ok]; o["excess_gr_med"] = round(float((g - r)[W & pt & ok].median() - (g - r)[B & pt & ok].median()), 3)
-    print(o, flush=True); rows.append(o)
+    print(o, flush=True); rows.append(o); pd.DataFrame(rows).to_csv(OUT, index=False)
 pd.DataFrame(rows).to_csv(f"rubin/vet_out_{J}.csv", index=False)

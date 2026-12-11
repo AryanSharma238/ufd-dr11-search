@@ -1,0 +1,28 @@
+name: rubin-vet-low
+on:
+  workflow_dispatch:
+    inputs:
+      cands: {required: true}
+permissions: {contents: write}
+jobs:
+  v:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix: {job: [0,1,2,3]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q pyvo requests pandas numpy
+      - name: vet (pushes partial results every 15 min)
+        env: {RSP_TOKEN: "${{ secrets.RSP_TOKEN }}"}
+        run: |
+          git config user.name ci; git config user.email ci@x
+          B=rubin/vetlow-${{ github.run_id }}-${{ matrix.job }}; git checkout -q -b $B
+          O=rubin/vetlow_out_${{ matrix.job }}.csv
+          timeout 335m python rubin/vet_rubin.py ${{ inputs.cands }} ${{ matrix.job }} 4 $O > /tmp/log.txt 2>&1 &
+          P=$!; T=0
+          while kill -0 $P 2>/dev/null; do sleep 30; T=$((T+30)); if [ $T -ge 900 ]; then T=0; git add -f $O 2>/dev/null; git commit -qm partial || true; git push -qf origin $B || true; fi; done
+          git add -f $O; git commit -qm final || true; git push -qf origin $B
