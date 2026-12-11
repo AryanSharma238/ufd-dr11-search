@@ -4,6 +4,9 @@ permissions: {contents: write}
 jobs:
   v:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix: {job: [0,1,2,3,4,5,6,7,8,9]}
     timeout-minutes: 340
     steps:
       - uses: actions/checkout@v4
@@ -11,8 +14,8 @@ jobs:
         with: {python-version: "3.11"}
       - run: pip install -q pyvo requests pandas numpy
       - env: {RSP_TOKEN: "${{ secrets.RSP_TOKEN }}"}
-        run: python rubin/vet_rubin.py rubin/vet_in.csv | tee rubin/vet_log.txt
+        run: python rubin/vet_rubin.py rubin/vet_in.csv ${{ matrix.job }} 10 | tee rubin/vet_log_${{ matrix.job }}.txt
       - if: always()
         run: |
           git config user.name ci; git config user.email ci@x
-          git checkout -b rubin/vet-${{ github.run_id }}; git add -f rubin; git commit -qm rubin-vet || true; git push -q origin HEAD
+          git checkout -b rubin/vet-${{ github.run_id }}-${{ matrix.job }}; git add -f rubin; git commit -qm rubin-vet || true; git push -q origin HEAD

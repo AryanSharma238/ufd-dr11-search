@@ -3,7 +3,7 @@ magnitude distribution, extendedness distribution. Positive control: Aquarius II
 import os, sys, pyvo, requests, numpy as np, pandas as pd
 s = requests.Session(); s.headers["Authorization"] = "Bearer " + os.environ["RSP_TOKEN"]
 tap = pyvo.dal.TAPService("https://data.lsst.cloud/api/tap", session=s)
-C = pd.read_csv(sys.argv[1]); rows = []
+C = pd.read_csv(sys.argv[1]); J, NJ = (int(sys.argv[2]), int(sys.argv[3])) if len(sys.argv) > 3 else (0, 1); C = C.iloc[J::NJ]; rows = []
 def mag(f): return 31.4 - 2.5 * np.log10(f.where(f > 0))
 for _, c in C.iterrows():
     rw = float(c.rw); R1 = max(6 * rw, 15) / 60
@@ -27,4 +27,4 @@ for _, c in C.iterrows():
     o["edge_frac_win_ring"] = (round(float(d.g_pixelFlags_edge[W].mean()), 3), round(float(d.g_pixelFlags_edge[B].mean()), 3))
     w = d[W & pt & ok]; o["excess_gr_med"] = round(float((g - r)[W & pt & ok].median() - (g - r)[B & pt & ok].median()), 3)
     print(o, flush=True); rows.append(o)
-pd.DataFrame(rows).to_csv("rubin/vet_out.csv", index=False)
+pd.DataFrame(rows).to_csv(f"rubin/vet_out_{J}.csv", index=False)
