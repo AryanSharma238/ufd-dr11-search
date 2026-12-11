@@ -15,3 +15,10 @@ tile 8122: 191106 stars, 6981 windows, max z 4.22 (1237s)
 tile 7866: 241793 stars, 6987 windows, max z 6.56 (1275s)
 tile 7482: 229904 stars, 6988 windows, max z 4.48 (1279s)
 tile 8248: 222437 stars, 6981 windows, max z 4.52 (1669s)
+tile 7354: 236038 stars, 6996 windows, max z 4.15 (1314s)
+tile 5705 skip: 0 stars
+tile 5963 skip: 0 stars
+tile 8786: 20193 stars, 7005 windows, max z 0.00 (20s)
+tile 5706 skip: 0 stars
+tile 5577 skip: 0 stars
+tile 5320 skip: 0 stars
