@@ -22,3 +22,5 @@ tile 6705: 147792 stars, 6991 windows, max z 10.37 (2017s)
 tile 6725 skip: 0 stars
 tile 6842: 230703 stars, 6985 windows, max z 4.03 (1138s)
 tile 6953 skip: 0 stars
+tile 6973: 157592 stars, 6987 windows, max z 6.39 (1080s)
+tile 7081 skip: 0 stars
