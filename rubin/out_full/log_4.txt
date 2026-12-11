@@ -1,3 +1,9 @@
 tile 10052 skip: 1 stars
 tile 10307: 181526 stars, 6973 windows, max z 4.69 (2645s)
 tile 10305: 5551 stars, 6963 windows, max z 0.00 (14s)
+tile 10430: 125898 stars, 6977 windows, max z 5.34 (1730s)
+tile 6852 skip: 0 stars
+tile 10549 skip: 0 stars
+tile 6725 skip: 0 stars
+tile 10778 skip: 0 stars
+tile 8124: 21646 stars, 6981 windows, max z 0.00 (11s)
