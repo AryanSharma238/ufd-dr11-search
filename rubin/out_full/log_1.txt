@@ -4,3 +4,7 @@ tile 4547 skip: 0 stars
 tile 4800: 82446 stars, 6987 windows, max z 6.92 (713s)
 tile 4935 skip: 0 stars
 tile 5121: 41966 stars, 6993 windows, max z 0.00 (11s)
+tile 5250: 192595 stars, 6991 windows, max z 8.23 (3187s)
+tile 5379: 83600 stars, 6987 windows, max z 12.74 (645s)
+tile 5493 skip: 0 stars
+tile 5576 skip: 0 stars
