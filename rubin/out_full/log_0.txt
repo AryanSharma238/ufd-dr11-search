@@ -1,0 +1,2 @@
+tile 9924 skip: 0 stars
+tile 10178: 47180 stars, 6967 windows, max z 1.67 (27s)
