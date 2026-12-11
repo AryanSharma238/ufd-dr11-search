@@ -9,3 +9,6 @@ tile 5447 skip: 0 stars
 tile 5571: 81963 stars, 6992 windows, max z 7.59 (398s)
 tile 5694: 154720 stars, 6992 windows, max z 4.52 (875s)
 tile 5816: 15942 stars, 6987 windows, max z 0.00 (10s)
+tile 5877: 191534 stars, 6987 windows, max z 5.25 (2851s)
+tile 5959 skip: 0 stars
+tile 6080: 189377 stars, 6991 windows, max z 6.59 (945s)
