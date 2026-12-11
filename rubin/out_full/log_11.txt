@@ -23,3 +23,5 @@ tile 6832: 170728 stars, 6985 windows, max z 29.72 (1314s)
 tile 6852 skip: 0 stars
 tile 6963: 164977 stars, 6987 windows, max z 4.36 (888s)
 tile 7049 skip: 0 stars
+tile 7091: 164824 stars, 6992 windows, max z 4.46 (1422s)
+tile 7179: 66111 stars, 6993 windows, max z 13.36 (163s)
