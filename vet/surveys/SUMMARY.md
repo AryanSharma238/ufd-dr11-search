@@ -72,3 +72,4 @@ Rubin batch 14 (672 tiles; search run 3 ended at 6h, relaunched): 1 candidate, 0
 Rubin batch 15 (686 tiles): 3 candidates, 0 dwarf-like. Search rate limited by compute on dense tiles (~40 min each), not TAP; next relaunch uses 18 jobs (query-refusals handled by retry/raise).
 Rubin batch 16: 18 candidates, 0 dwarf-like
 Rubin batch 17: 10 candidates, 0 dwarf-like
+Rubin batch 18: 17 candidates, 0 dwarf-like
