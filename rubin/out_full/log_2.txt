@@ -34,3 +34,4 @@ tile 4420 skip: 0 stars
 tile 4293 skip: 0 stars
 tile 4425 skip: 0 stars
 tile 4165 skip: 0 stars
+tile 8242: 189988 stars, 6981 windows, max z 4.40 (3003s)
