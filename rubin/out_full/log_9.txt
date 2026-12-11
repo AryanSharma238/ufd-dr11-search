@@ -22,3 +22,5 @@ tile 10283 skip: 0 stars
 tile 7445: 418755 stars, 6988 windows, max z 5.21 (4542s)
 tile 8620: 487767 stars, 6976 windows, max z 5.43 (4571s)
 tile 7469: 497180 stars, 6988 windows, max z 5.69 (4582s)
+tile 7213: 454487 stars, 6993 windows, max z 12.08 (4245s)
+tile 10153 skip: 0 stars
