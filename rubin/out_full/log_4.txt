@@ -1,1 +1,3 @@
 tile 10052 skip: 1 stars
+tile 10307: 181526 stars, 6973 windows, max z 4.69 (2645s)
+tile 10305: 5551 stars, 6963 windows, max z 0.00 (14s)
