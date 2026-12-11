@@ -24,3 +24,5 @@ tile 10450 skip: 469 stars
 tile 7986: 187802 stars, 6993 windows, max z 4.47 (2379s)
 tile 9137: 8116 stars, 6986 windows, max z 0.00 (10s)
 tile 8497: 189229 stars, 7038 windows, max z 4.81 (2431s)
+tile 7949: 125095 stars, 6993 windows, max z 3.64 (1204s)
+tile 3785 skip: 0 stars
