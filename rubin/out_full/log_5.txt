@@ -19,3 +19,5 @@ tile 8374: 223070 stars, 6998 windows, max z 4.81 (1928s)
 tile 8118: 216776 stars, 6981 windows, max z 4.58 (1993s)
 tile 8885 skip: 0 stars
 tile 8629: 112589 stars, 6976 windows, max z 7.09 (887s)
+tile 7478: 185780 stars, 6988 windows, max z 4.64 (1177s)
+tile 4552 skip: 0 stars
