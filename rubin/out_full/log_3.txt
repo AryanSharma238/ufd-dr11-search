@@ -32,3 +32,5 @@ tile 9010: 38028 stars, 6984 windows, max z 6.70 (44s)
 tile 4296 skip: 0 stars
 tile 5561 skip: 0 stars
 tile 8753: 173675 stars, 6975 windows, max z 4.83 (1442s)
+tile 7730: 212608 stars, 6986 windows, max z 4.48 (1513s)
+tile 3913 skip: 0 stars
