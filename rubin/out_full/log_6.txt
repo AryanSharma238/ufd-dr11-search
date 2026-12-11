@@ -2,3 +2,7 @@ tile 10050 skip: 0 stars
 tile 7744 skip: 0 stars
 tile 8126 skip: 0 stars
 tile 10666 skip: 0 stars
+tile 7741: 171500 stars, 6986 windows, max z 4.51 (1194s)
+tile 6598 skip: 0 stars
+tile 8507 skip: 0 stars
+tile 7485: 183863 stars, 6988 windows, max z 4.02 (1168s)
