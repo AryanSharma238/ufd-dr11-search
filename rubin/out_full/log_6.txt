@@ -27,3 +27,6 @@ tile 8630: 78710 stars, 6976 windows, max z 8.37 (429s)
 tile 10680 skip: 0 stars
 tile 10565 skip: 0 stars
 tile 4934 skip: 0 stars
+tile 8501: 175883 stars, 7038 windows, max z 6.00 (2410s)
+tile 4936 skip: 0 stars
+tile 8916 skip: 0 stars
