@@ -1,0 +1,4 @@
+tile 4039 skip: 0 stars
+tile 4419 skip: 0 stars
+tile 4673: 53450 stars, 6985 windows, max z 7.40 (779s)
+tile 4809 skip: 0 stars
