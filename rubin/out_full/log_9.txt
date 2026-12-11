@@ -30,3 +30,8 @@ tile 8245: 173024 stars, 6981 windows, max z 5.27 (1001s)
 tile 4677 skip: 0 stars
 tile 7606: 186079 stars, 6985 windows, max z 3.96 (1151s)
 tile 9140 skip: 0 stars
+tile 7733: 212946 stars, 6986 windows, max z 6.89 (1556s)
+tile 4549 skip: 0 stars
+tile 10448: 25830 stars, 6969 windows, max z 3.83 (59s)
+tile 11004: 3258 stars, 6985 windows, max z 1.34 (7s)
+tile 4294 skip: 0 stars
