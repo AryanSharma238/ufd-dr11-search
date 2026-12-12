@@ -13,3 +13,4 @@ tile 9003: 475010 stars, 6984 windows, max z 8.63 (4569s)
 tile 10526 skip: 0 stars
 tile 8340: 165158 stars, 6998 windows, max z 10.69 (1500s)
 tile 7575: 556886 stars, 6985 windows, max z 18.54 (4683s)
+tile 7596: 552948 stars, 6985 windows, max z 7.57 (4661s)
