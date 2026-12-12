@@ -1,0 +1,24 @@
+name: rubin-lg-hosts
+on:
+  workflow_dispatch:
+    inputs:
+      host: {required: true}
+permissions: {contents: write}
+jobs:
+  q:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix: {job: [0,1]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q pyvo requests pandas numpy scipy pyarrow
+      - env: {RSP_TOKEN: "${{ secrets.RSP_TOKEN }}"}
+        run: timeout 330m python rubin/lg_hosts.py ${{ inputs.host }} ${{ matrix.job }} 2 || true
+      - if: always()
+        run: |
+          git config user.name ci; git config user.email ci@x
+          git checkout -q -b rubin/lg-${{ inputs.host }}-${{ github.run_id }}-${{ matrix.job }}; git add -f rubin/lg_${{ inputs.host }}; git commit -qm lg || true; git push -qf origin HEAD
