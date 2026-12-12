@@ -16,3 +16,5 @@ tile 7465: 816387 stars, 6988 windows, max z 19.07 (6462s)
 tile 8727: 495913 stars, 6975 windows, max z 37.05 (3658s)
 tile 10400: 11562 stars, 6973 windows, max z 0.00 (17s)
 tile 9747 skip: 0 stars
+tile 10129: 874037 stars, 6981 windows, max z 18.24 (6174s)
+tile 10380: 21056 stars, 6967 windows, max z 0.00 (23s)
