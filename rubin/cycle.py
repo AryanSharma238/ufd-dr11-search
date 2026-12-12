@@ -23,16 +23,21 @@ for f in fs:
 tiles = sorted(set(int(os.path.basename(f)[:-4]) for f in fs))
 print("tiles done:", len(tiles), "of", len(json.load(open("rubin/rubin_tiles.json"))))
 D = D[(D.z > 5) & (D.cov_win.fillna(1) > 0.75) & (D.cov_ring.fillna(1) > 0.75)].sort_values("z", ascending=False)
-o = []
-for _, r in D.iterrows():
-    if any(np.hypot((r.ra - q.ra) * np.cos(np.radians(r.dec)), r.dec - q.dec) < 15 / 60 for q in o): continue
-    o.append(r)
+from scipy.spatial import cKDTree
+def _xyz(r, d): r, d = np.radians(np.asarray(r, float)), np.radians(np.asarray(d, float)); return np.c_[np.cos(d) * np.cos(r), np.cos(d) * np.sin(r), np.sin(d)]
+_P = _xyz(D.ra.values, D.dec.values); _tr = cKDTree(_P); _used = np.zeros(len(D), bool); _keep = []
+for i in range(len(D)):
+    if _used[i]: continue
+    _keep.append(i); _used[_tr.query_ball_point(_P[i], np.radians(15 / 60))] = True
+o = [D.iloc[i] for i in _keep]
 C = pd.DataFrame(o)
 if len(C) == 0: print("no candidates yet"); raise SystemExit
 K = pd.concat([pd.read_csv(f) for f in glob.glob("/home/claude/apace7/local_volume_database/data/*.csv") if "rhalf" in pd.read_csv(f, nrows=1)]).dropna(subset=["ra", "dec"])
 _, sep, _ = SkyCoord(C.ra.values * u.deg, C.dec.values * u.deg).match_to_catalog_sky(SkyCoord(K.ra.values * u.deg, K.dec.values * u.deg))
 C["known_sep"] = sep.arcmin; C = C[C.known_sep > np.maximum(10, 2 * C.scale)]
 done = pd.read_csv("rubin/vetted.csv") if os.path.exists("rubin/vetted.csv") else pd.DataFrame(columns=["ra", "dec"])
-new = C[[not any(np.hypot((r.ra - q.ra) * np.cos(np.radians(r.dec)), r.dec - q.dec) < 5 / 60 for _, q in done.iterrows()) for _, r in C.iterrows()]].copy()
+_vt = cKDTree(_xyz(done.ra.values.astype(float), done.dec.values.astype(float))) if len(done) else None
+_dd = _vt.query(_xyz(C.ra.values, C.dec.values))[0] if _vt is not None else np.full(len(C), 9.0)
+new = C[_dd > np.radians(5 / 60)].copy()
 new["name"] = [f"R{int(t)}_{i}" for i, t in enumerate(new.tile)]; new["rw"] = new.scale
 new[["name", "ra", "dec", "rw", "z", "tile"]].to_csv("rubin/vet_in.csv", index=False); print("new candidates to vet:", len(new))
