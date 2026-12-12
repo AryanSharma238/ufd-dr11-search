@@ -105,3 +105,4 @@ Rubin batch 27: 380 candidates, 1 pass (R9384_193 291.679,-31.288; z_cmd 6.7, pe
 Rubin batch 28: 400 candidates, 0 dwarf-like.
 Rubin batch 29: 395 candidates, 1 rule pass R9126_150 (287.00,-29.06): blue +1.5, gal +5.9>blue, flat (peak 1.00), 3.4 deg from Sgr core (Sgr main body). 0 new.
 Rubin batch 30: 120 candidates, 0 dwarf-like.
+Rubin batch 31: 15 checked; dwarf-like: 0
