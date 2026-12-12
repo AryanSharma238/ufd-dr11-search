@@ -111,3 +111,9 @@ Rubin batch 32: 300 checked; dwarf-like: 3
 Rubin batch 33: 376 checked; dwarf-like: 0
 Rubin batch 34: 521 checked; dwarf-like: 0
 Rubin batch 35: 290 checked; dwarf-like: 0
+
+## Local Group host satellites (Rubin, i<25.6) — NGC 6822, IC 1613 (Sextans B: host not covered, dropped)
+NGC 6822: 3.3M point sources, g/r/i; host control z=15.0 (core <4' unresolved by Rubin); no peaks >8.2 inside the field (top ones at 164-168', field edge).
+IC 1613: 362k sources, i-band only (g 0%, r 9%); host control z=22.2. Top peak (16.453,+2.772), 42' NE, z=25.6, 18.5 vs 3.8/arcmin2, faint i 23.5-25.6
+-> two DESI Legacy galaxy clusters z~0.65 at 2.1' and 5.4' (Zou+2021), DECam DR11 PSF g<24 +1.7, z<23 -0.4, red galaxies +3.3 -> galaxy cluster. 0 new.
+Batch 35: 290, 0. Low sweep 2: 913/14903 scored, 0.
