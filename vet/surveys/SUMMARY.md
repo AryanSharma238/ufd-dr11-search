@@ -119,3 +119,4 @@ IC 1613: 362k sources, i-band only (g 0%, r 9%); host control z=22.2. Top peak (
 Batch 35: 290, 0. Low sweep 2: 913/14903 scored, 0.
 Rubin batch 36: 81 checked; dwarf-like: 0
 Batch 36: 81, 0. Sweep 2: 1633/14903 scored; 1 rule pass M8877_831 (305.93,-25.84): gal +4.3 > blue +3.7, flat (1.04), z_cmd 5.4 -> rejected. 0 new.
+Rubin batch 37: 506 checked; dwarf-like: 4
