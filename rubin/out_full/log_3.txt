@@ -12,3 +12,7 @@ tile 8347: 1635362 stars, 6998 windows, max z 18.93 (5369s)
 tile 10503 skip: 0 stars
 tile 9878 skip: 0 stars
 tile 8220: 156044 stars, 6981 windows, max z 28.42 (1441s)
+tile 7454: 333738 stars, 6988 windows, max z 29.39 (1506s)
+tile 7334: 619853 stars, 6996 windows, max z 33.36 (630s)
+tile 8994: 13582 stars, 6984 windows, max z 6.26 (88s)
+tile 8477: 55304 stars, 7038 windows, max z 15.66 (310s)
