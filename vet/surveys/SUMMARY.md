@@ -87,3 +87,9 @@ Low sweep 3077/3752 scored; Vir III control 3.2' off-centre: blue +7.4, total +1
 Looser rule (gal < blue+4) admits 2 new: R7192_17 (248.88,-10.69) = galaxy group [LH2011] 1511 z=0.028 (6.7');
 R9261_4 (307.77,-29.63) = excess at all mags/colours incl. bright & red, flat 12' plateau, neighbours also high -> coadd depth patch.
 Plain counts cannot separate weak dwarfs (Aqr II blue/gal 1.21) from depth patches (1.11): next = CMD/isochrone-sequence test. 0 new.
+
+## Template-free confirmation: CMD-concentration z_cmd (rubin/cmdconc.py)
+Max Poisson z over compact (g-r, g) boxes, window vs background, normalised by off-window nulls. No isochrone assumed.
+Validation: NGC 7492 115.7, Aqr II 17.2, Vir III 9.4 | depth patches R9261_4 0.1, R6705_22 0.9 | galaxy group R7192_17 1.6 |
+class swap R7733_3 14.8 but total -1.6. Rule: z_cmd>5 AND z_all>3 AND |b|>10 (+ known/big-galaxy/cluster checks).
+Re-running all 527 prior Rubin candidates with total & star excess >3 at |b|>10 (rubin/cmd_rerun.csv).

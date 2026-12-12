@@ -8,8 +8,11 @@ d["z_all"]=d["all"].str[2]
 from astropy.coordinates import SkyCoord; import astropy.units as u
 d["absb"]=abs(SkyCoord(d.ra.values*u.deg,d.dec.values*u.deg).galactic.b.deg)
 # corrected after Aqr II control (galaxy excess +7.8 from unresolved members): blue-dominated, gal < blue allowed
-d["dwarf_like"]=(d.z_all>3)&(d.z_blue>4)&(d.z_blue>=d.z_red+3)&(d.z_gal<d.z_blue)&(d.peak>1.2)&(d.z_mid>3)&(d.absb>10)
+old=(d.z_all>3)&(d.z_blue>4)&(d.z_blue>=d.z_red+3)&(d.z_gal<d.z_blue)&(d.peak>1.2)&(d.z_mid>3)&(d.absb>10)
+# template-free CMD-concentration rule (validated: Aqr II 17.2, Vir III 9.4, NGC 7492 115.7 vs depth patches 0.1-0.9, galaxy group 1.6)
+if "z_cmd" in d: d["dwarf_like"]=((d.z_cmd.astype(float)>5)&(d.z_all>3)&(d.absb>10)).where(d.z_cmd.notna(),old)
+else: d["dwarf_like"]=old
 print(len(d),"checked; dwarf-like:",int(d.dwarf_like.sum()))
-print(d.sort_values("z_blue",ascending=False)[["name","ra","dec","rw","z_blue","z_red","z_gal","z_mid","peak","dwarf_like"]].head(6).round(2).to_string())
+print(d.sort_values("z_blue",ascending=False)[[c for c in ["name","ra","dec","rw","z_blue","z_red","z_gal","z_all","z_mid","peak","z_cmd","dwarf_like"] if c in d]].head(6).round(2).to_string())
 d.to_csv(sys.argv[1],index=False)
 v=pd.read_csv("rubin/vetted.csv"); pd.concat([v,d[["ra","dec"]]]).to_csv("rubin/vetted.csv",index=False)
