@@ -12,3 +12,4 @@ tile 3784 skip: 0 stars
 tile 10155 skip: 0 stars
 tile 9875 skip: 0 stars
 tile 10002 skip: 0 stars
+tile 9380: 690921 stars, 6988 windows, max z 27.13 (3898s)
