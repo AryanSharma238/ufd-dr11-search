@@ -10,3 +10,4 @@ tile 8471: 709855 stars, 7038 windows, max z 37.05 (2806s)
 tile 9127: 1359371 stars, 6986 windows, max z 19.84 (3024s)
 tile 10750: 861857 stars, 6982 windows, max z 12.63 (2902s)
 tile 9620 skip: 0 stars
+tile 8983: 913253 stars, 6984 windows, max z 37.05 (2901s)
