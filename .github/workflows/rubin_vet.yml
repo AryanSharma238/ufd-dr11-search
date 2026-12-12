@@ -12,7 +12,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.11"}
-      - run: pip install -q pyvo requests pandas numpy
+      - run: pip install -q pyvo requests pandas numpy scipy
       - env: {RSP_TOKEN: "${{ secrets.RSP_TOKEN }}"}
         run: python rubin/vet_rubin.py rubin/vet_in.csv ${{ matrix.job }} 2 | tee rubin/vet_log_${{ matrix.job }}.txt
       - if: always()

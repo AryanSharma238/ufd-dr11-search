@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.11"}
-      - run: pip install -q pyvo requests pandas numpy
+      - run: pip install -q pyvo requests pandas numpy scipy
       - name: vet (pushes partial results every 15 min)
         env: {RSP_TOKEN: "${{ secrets.RSP_TOKEN }}"}
         run: |
@@ -25,4 +25,4 @@ jobs:
           timeout 335m python rubin/vet_rubin.py ${{ inputs.cands }} ${{ matrix.job }} 4 $O > /tmp/log.txt 2>&1 &
           P=$!; T=0
           while kill -0 $P 2>/dev/null; do sleep 30; T=$((T+30)); if [ $T -ge 900 ]; then T=0; git add -f $O 2>/dev/null; git commit -qm partial || true; git push -qf origin $B || true; fi; done
-          git add -f $O; git commit -qm final || true; git push -qf origin $B
+          cp /tmp/log.txt rubin/vetlow_log_${{ matrix.job }}.txt; git add -f $O rubin/vetlow_log_${{ matrix.job }}.txt 2>/dev/null; git commit -qm final || true; git push -qf origin $B
