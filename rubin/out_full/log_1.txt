@@ -25,3 +25,4 @@ tile 7840: 77757 stars, 6987 windows, max z 27.57 (561s)
 tile 9886 skip: 0 stars
 tile 8609: 39866 stars, 6976 windows, max z 21.42 (48s)
 tile 8352: 154340 stars, 6998 windows, max z 24.31 (344s)
+tile 10139: 415580 stars, 6981 windows, max z 37.05 (3926s)
