@@ -1,0 +1,12 @@
+tile 10181 skip: 0 stars
+tile 8125 skip: 0 stars
+tile 10884 skip: 0 stars
+tile 6473 skip: 0 stars
+tile 6216 skip: 0 stars
+tile 6217 skip: 0 stars
+tile 5703 skip: 0 stars
+tile 5577 skip: 0 stars
+tile 5319 skip: 0 stars
+tile 5578 skip: 0 stars
+tile 4292 skip: 0 stars
+tile 4295 skip: 0 stars
