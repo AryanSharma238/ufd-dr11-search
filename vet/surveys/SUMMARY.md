@@ -94,3 +94,8 @@ Validation: NGC 7492 115.7, Aqr II 17.2, Vir III 9.4 | depth patches R9261_4 0.1
 class swap R7733_3 14.8 but total -1.6. Rule: z_cmd>5 AND z_all>3 AND |b|>10 (+ known/big-galaxy/cluster checks).
 Re-running all 527 prior Rubin candidates with total & star excess >3 at |b|>10 (rubin/cmd_rerun.csv).
 R8596_12 (236.224,-24.151; b=+23.8): blue +8.2, red +1.2 but faint-end DEFICIT -6.8, bumpy profile; 12' from molecular cloud PGCC G346.00+23.97; E(B-V) centre 0.44 vs ring 0.24-0.39 -> dust artifact. Added Rubin dust gate: |debv|<0.03 and E(B-V)<0.3 (per-object ebv). Low sweep COMPLETE (3752): 0 new.
+CMD re-run of 527 prior candidates: 28 pass z_cmd>5 & total>3 -> recovered NGC 7492, M72, AM 1, M30, Aqr II, Aqr I, UGC 7636 region;
+Virgo GC systems (NGC 4365/4261); 7 on redMaPPer/Abell clusters; 2 galaxy-dominated; 1 dusty (E(B-V) 0.54); 2 marginal galaxy-heavy;
+R6978_94 flat 12' plateau. Batch 24: R7850_128 galaxy-dominated; R9640_136 (292.607,-33.596): z_cmd 9.15, blue +7.7, gal +0.6, dust flat,
+central peak -- BUT Gaia G<20.7 612 vs 591 (+0.9) and DECam DR11 (masked) g<22 839 vs 861, 22-23.5 737 vs 767, flat profile 30-33/arcmin2;
+several G=10-12 stars within 8' -> Rubin-only bright-star artifact. 0 new. Independent-survey confirmation is mandatory for every Rubin pass.
