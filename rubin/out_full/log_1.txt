@@ -18,3 +18,5 @@ tile 9874: 17507 stars, 6990 windows, max z 0.00 (12s)
 tile 9126: 1959138 stars, 6986 windows, max z 19.68 (5085s)
 tile 9875 skip: 0 stars
 tile 10002 skip: 0 stars
+tile 8091: 1613154 stars, 6981 windows, max z 17.51 (4963s)
+tile 9494: 323168 stars, 6988 windows, max z 11.43 (178s)
