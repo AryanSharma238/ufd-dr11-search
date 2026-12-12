@@ -82,3 +82,4 @@ Aqr II control has galaxy excess +7.8 (unresolved members) -> old rule z_gal<3 w
 z_gal<z_blue, z_mid>3, z_all>3, peak>1.2, |b|>10. Rescored all 1215 Rubin candidates: 8 pass = NGC 7492, M72 (x2), AM 1, Aqr II (known);
 NGC 4365 GC system; R7330_15 (b=+1.4, molecular cloud) and R7460_8 (b=-5.2) plane fields. 0 new.
 Scan threshold z>5 missed Vir III (scan 4.54, vet +11): now vetting all 3752 |b|>25 hotspots with 3.5<z (rubin_vet_low.yml, 4 shards).
+Rubin batch 22: 108 checked; dwarf-like: 0
