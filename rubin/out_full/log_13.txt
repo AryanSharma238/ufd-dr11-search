@@ -6,3 +6,4 @@ tile 5833 skip: 0 stars
 tile 5060 skip: 368 stars
 tile 4553 skip: 0 stars
 tile 10283 skip: 0 stars
+tile 9002: 460417 stars, 6984 windows, max z 8.55 (3336s)
