@@ -12,3 +12,4 @@ tile 8218: 1662055 stars, 6981 windows, max z 23.22 (3915s)
 tile 8984: 1430257 stars, 6984 windows, max z 37.05 (3876s)
 tile 10131 skip: 0 stars
 tile 10004 skip: 0 stars
+tile 8858: 1278126 stars, 7005 windows, max z 19.20 (3583s)
