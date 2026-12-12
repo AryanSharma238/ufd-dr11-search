@@ -102,3 +102,4 @@ several G=10-12 stars within 8' -> Rubin-only bright-star artifact. 0 new. Indep
 Rubin batch 25: 178 candidates, 0 dwarf-like (z_cmd+dust rule).
 Rubin batch 26: 2 candidates, 0 dwarf-like
 Rubin batch 27: 380 candidates, 1 pass (R9384_193 291.679,-31.288; z_cmd 6.7, peak 1.12, 6.9 deg from Sgr core) -> Gaia 732 vs 748 (-0.6), DECam DR11 g<22 -1.0, 22-23.5 +0.7, blue +1.1, total 0.0 -> not confirmed. 0 new.
+Rubin batch 28: 400 candidates, 0 dwarf-like.
