@@ -93,3 +93,4 @@ Max Poisson z over compact (g-r, g) boxes, window vs background, normalised by o
 Validation: NGC 7492 115.7, Aqr II 17.2, Vir III 9.4 | depth patches R9261_4 0.1, R6705_22 0.9 | galaxy group R7192_17 1.6 |
 class swap R7733_3 14.8 but total -1.6. Rule: z_cmd>5 AND z_all>3 AND |b|>10 (+ known/big-galaxy/cluster checks).
 Re-running all 527 prior Rubin candidates with total & star excess >3 at |b|>10 (rubin/cmd_rerun.csv).
+R8596_12 (236.224,-24.151; b=+23.8): blue +8.2, red +1.2 but faint-end DEFICIT -6.8, bumpy profile; 12' from molecular cloud PGCC G346.00+23.97; E(B-V) centre 0.44 vs ring 0.24-0.39 -> dust artifact. Added Rubin dust gate: |debv|<0.03 and E(B-V)<0.3 (per-object ebv). Low sweep COMPLETE (3752): 0 new.

@@ -10,7 +10,9 @@ d["absb"]=abs(SkyCoord(d.ra.values*u.deg,d.dec.values*u.deg).galactic.b.deg)
 # corrected after Aqr II control (galaxy excess +7.8 from unresolved members): blue-dominated, gal < blue allowed
 old=(d.z_all>3)&(d.z_blue>4)&(d.z_blue>=d.z_red+3)&(d.z_gal<d.z_blue)&(d.peak>1.2)&(d.z_mid>3)&(d.absb>10)
 # template-free CMD-concentration rule (validated: Aqr II 17.2, Vir III 9.4, NGC 7492 115.7 vs depth patches 0.1-0.9, galaxy group 1.6)
-if "z_cmd" in d: d["dwarf_like"]=((d.z_cmd.astype(float)>5)&(d.z_all>3)&(d.absb>10)).where(d.z_cmd.notna(),old)
+dust_ok=(d.debv.abs()<0.03)&(d.ebv<0.3) if "debv" in d else True
+old=old&dust_ok
+if "z_cmd" in d: d["dwarf_like"]=((d.z_cmd.astype(float)>5)&(d.z_all>3)&(d.absb>10)&dust_ok).where(d.z_cmd.notna(),old)
 else: d["dwarf_like"]=old
 print(len(d),"checked; dwarf-like:",int(d.dwarf_like.sum()))
 print(d.sort_values("z_blue",ascending=False)[[c for c in ["name","ra","dec","rw","z_blue","z_red","z_gal","z_all","z_mid","peak","z_cmd","dwarf_like"] if c in d]].head(6).round(2).to_string())

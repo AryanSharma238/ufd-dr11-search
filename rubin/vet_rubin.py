@@ -29,6 +29,7 @@ for _, c in C.iterrows():
     o["star_blue_0.0_0.6"] = ex(pt & ok & (g - r).between(0.0, 0.6)); o["star_red_0.6_1.6"] = ex(pt & ok & (g - r).between(0.6, 1.6))
     for a, b in ((18, 22), (22, 23.5), (23.5, 24.5), (24.5, 25.8)): o[f"star_g{a}-{b}"] = ex(pt & g.between(a, b))
     o["prof"] = [round(((Rr >= a) & (Rr < a + rw / 2) & pt & ok).sum() / (np.pi * ((a + rw / 2) ** 2 - a ** 2)), 2) for a in np.arange(0, 3 * rw, rw / 2)]
+    o["debv"] = round(float(d.ebv[W].median() - d.ebv[B].median()), 4); o["ebv"] = round(float(d.ebv[W].median()), 3)
     o["bg"] = round((B & pt & ok).sum() / (np.pi * ((R1 * 60) ** 2 - (3 * rw) ** 2)), 2)
     o["refExt_med_window_pt"] = round(float(d.refExtendedness[W & pt & ok].median()), 3) if (W & pt & ok).any() else None
     o["edge_frac_win_ring"] = (round(float(d.g_pixelFlags_edge[W].mean()), 3), round(float(d.g_pixelFlags_edge[B].mean()), 3))
