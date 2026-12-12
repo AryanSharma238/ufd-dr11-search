@@ -83,3 +83,7 @@ z_gal<z_blue, z_mid>3, z_all>3, peak>1.2, |b|>10. Rescored all 1215 Rubin candid
 NGC 4365 GC system; R7330_15 (b=+1.4, molecular cloud) and R7460_8 (b=-5.2) plane fields. 0 new.
 Scan threshold z>5 missed Vir III (scan 4.54, vet +11): now vetting all 3752 |b|>25 hotspots with 3.5<z (rubin_vet_low.yml, 4 shards).
 Rubin batch 22: 108 checked; dwarf-like: 0
+Low sweep 3077/3752 scored; Vir III control 3.2' off-centre: blue +7.4, total +10.6 but gal +9.9 > blue -> fails strict rule.
+Looser rule (gal < blue+4) admits 2 new: R7192_17 (248.88,-10.69) = galaxy group [LH2011] 1511 z=0.028 (6.7');
+R9261_4 (307.77,-29.63) = excess at all mags/colours incl. bright & red, flat 12' plateau, neighbours also high -> coadd depth patch.
+Plain counts cannot separate weak dwarfs (Aqr II blue/gal 1.21) from depth patches (1.11): next = CMD/isochrone-sequence test. 0 new.
