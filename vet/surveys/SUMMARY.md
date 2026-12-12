@@ -120,3 +120,8 @@ Batch 35: 290, 0. Low sweep 2: 913/14903 scored, 0.
 Rubin batch 36: 81 checked; dwarf-like: 0
 Batch 36: 81, 0. Sweep 2: 1633/14903 scored; 1 rule pass M8877_831 (305.93,-25.84): gal +4.3 > blue +3.7, flat (1.04), z_cmd 5.4 -> rejected. 0 new.
 Rubin batch 37: 506 checked; dwarf-like: 4
+
+### Rubin batch 37 + sweep 2 (2026-12-12 ~23:00 UTC)
+- Sweep 2: 2552/14903 scored, 3 rule passes. M8490_2497 (298.201,-22.091, z_cmd 38.9) = Sagittarius II (known, 2' off) — pipeline recovery. M7733_1895: galaxy deficit -9.7 (classification swap); DECam DR11 null (PSF g<22 z=+1.6, blue z=+0.3, all z=+0.5, Gaia z=+1.3) → reject. M8877_831 previously rejected.
+- Batch 37: 506 checked, 4 passes. R8359_394, R8359_504: flat profiles (peak 1.10) → reject. R8996_361 (Sgr body, 2.4° from M54) and R9507_182 (z_all 35, z_gal 22.8): DECam DR11 check running.
+- Tiles done 1136/1548; batch 38 (556) vet launched.
