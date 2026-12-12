@@ -109,3 +109,4 @@ Rubin batch 31: 15 checked; dwarf-like: 0
 Rubin batch 32: 300 checked; dwarf-like: 3
   batch 32 passes rejected: R9380_105/R9380_111 inside Sgr dSph body (2.3 deg), red>=blue, gal>blue; R9108_284 red-dominated, flat.
 Rubin batch 33: 376 checked; dwarf-like: 0
+Rubin batch 34: 521 checked; dwarf-like: 0
