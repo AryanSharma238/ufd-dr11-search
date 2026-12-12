@@ -14,3 +14,4 @@ tile 7699 skip: 0 stars
 tile 9004: 510123 stars, 6984 windows, max z 4.53 (3403s)
 tile 9899 skip: 0 stars
 tile 7574: 488850 stars, 6985 windows, max z 6.78 (3426s)
+tile 9258: 414221 stars, 6982 windows, max z 20.95 (2896s)
