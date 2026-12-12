@@ -18,3 +18,4 @@ tile 9746 skip: 0 stars
 tile 8998: 1531190 stars, 6984 windows, max z 10.64 (4899s)
 tile 7324: 303078 stars, 6996 windows, max z 23.09 (742s)
 tile 8346: 1618988 stars, 6998 windows, max z 17.56 (4927s)
+tile 7719: 1639792 stars, 6986 windows, max z 24.83 (4915s)
