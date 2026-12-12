@@ -9,3 +9,6 @@ tile 9139 skip: 0 stars
 tile 4040 skip: 0 stars
 tile 4041 skip: 0 stars
 tile 7577: 630452 stars, 6985 windows, max z 19.14 (6551s)
+tile 8215: 579310 stars, 6981 windows, max z 33.87 (5892s)
+tile 9363 skip: 0 stars
+tile 9618 skip: 0 stars
