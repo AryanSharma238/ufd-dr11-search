@@ -99,3 +99,4 @@ Virgo GC systems (NGC 4365/4261); 7 on redMaPPer/Abell clusters; 2 galaxy-domina
 R6978_94 flat 12' plateau. Batch 24: R7850_128 galaxy-dominated; R9640_136 (292.607,-33.596): z_cmd 9.15, blue +7.7, gal +0.6, dust flat,
 central peak -- BUT Gaia G<20.7 612 vs 591 (+0.9) and DECam DR11 (masked) g<22 839 vs 861, 22-23.5 737 vs 767, flat profile 30-33/arcmin2;
 several G=10-12 stars within 8' -> Rubin-only bright-star artifact. 0 new. Independent-survey confirmation is mandatory for every Rubin pass.
+Rubin batch 25: 178 candidates, 0 dwarf-like (z_cmd+dust rule).
