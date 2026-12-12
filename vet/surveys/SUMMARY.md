@@ -107,3 +107,4 @@ Rubin batch 29: 395 candidates, 1 rule pass R9126_150 (287.00,-29.06): blue +1.5
 Rubin batch 30: 120 candidates, 0 dwarf-like.
 Rubin batch 31: 15 checked; dwarf-like: 0
 Rubin batch 32: 300 checked; dwarf-like: 3
+  batch 32 passes rejected: R9380_105/R9380_111 inside Sgr dSph body (2.3 deg), red>=blue, gal>blue; R9108_284 red-dominated, flat.
