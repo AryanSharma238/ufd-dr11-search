@@ -101,3 +101,4 @@ central peak -- BUT Gaia G<20.7 612 vs 591 (+0.9) and DECam DR11 (masked) g<22 8
 several G=10-12 stars within 8' -> Rubin-only bright-star artifact. 0 new. Independent-survey confirmation is mandatory for every Rubin pass.
 Rubin batch 25: 178 candidates, 0 dwarf-like (z_cmd+dust rule).
 Rubin batch 26: 2 candidates, 0 dwarf-like
+Rubin batch 27: 380 candidates, 1 pass (R9384_193 291.679,-31.288; z_cmd 6.7, peak 1.12, 6.9 deg from Sgr core) -> Gaia 732 vs 748 (-0.6), DECam DR11 g<22 -1.0, 22-23.5 +0.7, blue +1.1, total 0.0 -> not confirmed. 0 new.
