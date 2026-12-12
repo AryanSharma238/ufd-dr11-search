@@ -17,3 +17,5 @@ tile 7317: 210109 stars, 6996 windows, max z 20.85 (2001s)
 tile 7955 skip: 245 stars
 tile 9259: 336056 stars, 6982 windows, max z 10.07 (2686s)
 tile 7956: 240856 stars, 6993 windows, max z 9.78 (1972s)
+tile 8364: 486046 stars, 6998 windows, max z 5.44 (2948s)
+tile 8467: 27724 stars, 7038 windows, max z 0.00 (10s)
