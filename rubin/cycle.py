@@ -2,7 +2,10 @@
 import glob, subprocess, os, json, numpy as np, pandas as pd
 from astropy.coordinates import SkyCoord; import astropy.units as u
 os.makedirs("/tmp/rf", exist_ok=True)
-br = [l.split()[1].replace("refs/heads/", "") for l in subprocess.run(["git", "ls-remote", "--heads", "origin"], capture_output=True, text=True).stdout.splitlines() if "sv/rubin_dp2/" in l]
+_runs = subprocess.run(["gh", "api", "repos/AryanSharma238/ufd-dr11-search/actions/workflows/rubin.yml/runs?per_page=2", "--jq", ".workflow_runs[].id"], capture_output=True, text=True).stdout.split()
+br = [l.split()[1].replace("refs/heads/", "") for l in subprocess.run(["git", "ls-remote", "--heads", "origin"], capture_output=True, text=True).stdout.splitlines()
+      if "sv/rubin_dp2/" in l and any(f"sv/rubin_dp2/{r}-" in l for r in _runs)]   # older runs' tiles are already committed in rubin/out_full
+print("fetching", len(br), "branches from runs", _runs)
 for b in br:
     subprocess.run(["git", "fetch", "-q", "origin", b]); a = subprocess.run(["git", "archive", "FETCH_HEAD", "rubin"], capture_output=True).stdout
     subprocess.run(["tar", "-x", "-C", "/tmp/rf", "--wildcards", "*.csv"], input=a)
