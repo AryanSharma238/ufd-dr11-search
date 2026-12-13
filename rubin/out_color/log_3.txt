@@ -2,3 +2,10 @@ tile 10181: 27926 stars, 6969 windows, max z 3.96 (187s)
 tile 8252: 60986 stars, 6981 windows, max z 3.96 (295s)
 tile 10883 skip: 0 stars
 tile 6217: 39141 stars, 6991 windows, max z 3.73 (366s)
+tile 5573: 70678 stars, 6992 windows, max z 3.58 (557s)
+tile 5577: 59660 stars, 6992 windows, max z 3.85 (491s)
+tile 5451 skip: 0 stars
+tile 4807: 9766 stars, 6987 windows, max z 3.11 (74s)
+tile 4552: 18601 stars, 6985 windows, max z 3.09 (225s)
+tile 4166: 17696 stars, 6977 windows, max z 3.99 (102s)
+tile 3785 skip: 0 stars
