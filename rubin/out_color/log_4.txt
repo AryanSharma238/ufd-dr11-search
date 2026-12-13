@@ -6,3 +6,7 @@ tile 5704: 35761 stars, 6987 windows, max z 3.88 (792s)
 tile 6665 skip: 0 stars
 tile 10680: 32456 stars, 6976 windows, max z 9.79 (332s)
 tile 10447: 33095 stars, 6956 windows, max z 6.76 (305s)
+tile 4422: 22885 stars, 6985 windows, max z 7.36 (373s)
+tile 5561: 11299 stars, 6985 windows, max z 8.62 (66s)
+tile 10156: 79004 stars, 6981 windows, max z 4.06 (687s)
+tile 6954: 21753 stars, 6987 windows, max z 0.00 (85s)
