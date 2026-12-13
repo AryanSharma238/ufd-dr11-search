@@ -2,3 +2,9 @@ tile 7998: 23560 stars, 6993 windows, max z 3.32 (146s)
 tile 10664: 19755 stars, 7006 windows, max z 3.36 (204s)
 tile 10884: 19431 stars, 6945 windows, max z 3.21 (247s)
 tile 6088 skip: 0 stars
+tile 5833: 57898 stars, 6987 windows, max z 4.17 (466s)
+tile 5319: 9232 stars, 6987 windows, max z 3.91 (100s)
+tile 5063: 5389 stars, 6993 windows, max z 3.17 (71s)
+tile 4676: 54189 stars, 6985 windows, max z 6.81 (594s)
+tile 4423: 31329 stars, 6985 windows, max z 8.52 (274s)
+tile 4297 skip: 0 stars
