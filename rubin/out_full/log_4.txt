@@ -15,3 +15,9 @@ tile 4297 skip: 0 stars
 tile 4170 skip: 0 stars
 tile 9746 skip: 0 stars
 tile 9877 skip: 0 stars
+tile 8101: 571911 stars, 6981 windows, max z 23.22 (1844s)
+tile 9378: 7591 stars, 6988 windows, max z 5.27 (42s)
+tile 9633: 1071 stars, 6991 windows, max z 4.51 (6s)
+tile 7328: 81138 stars, 6996 windows, max z 0.00 (19s)
+tile 8355: 19656 stars, 6998 windows, max z 11.91 (94s)
+tile 8099: 17248 stars, 6981 windows, max z 15.35 (112s)
