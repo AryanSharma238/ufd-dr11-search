@@ -8,3 +8,4 @@ tile 10565: 34106 stars, 6979 windows, max z 5.62 (316s)
 tile 4678: 47049 stars, 6985 windows, max z 4.15 (400s)
 tile 9139 skip: 0 stars
 tile 4168: 18938 stars, 6977 windows, max z 3.53 (236s)
+tile 10528 skip: 0 stars
