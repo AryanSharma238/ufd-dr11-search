@@ -1,0 +1,2 @@
+tile 6725: 36797 stars, 6985 windows, max z 3.55 (474s)
+tile 10776: 29443 stars, 6968 windows, max z 3.65 (466s)
