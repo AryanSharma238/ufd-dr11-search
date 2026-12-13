@@ -150,3 +150,6 @@ Rubin batch 41: 299 checked; dwarf-like: 1
 - Sweep 2: new pass M7471_7244 (313.323,-12.525) = NGC 6981 (M72), known GC 2.5' away -> pipeline recovery.
 - cycle.py was OOM-killed during step; reran alone (tiles 1286/1548, 224 new), cancelled stale vet run, relaunched batch 42 vet.
 Rubin batch 42: 224 checked; dwarf-like: 0
+
+### Rubin batch 42 (2026-12-13 ~08:15 UTC)
+- Batch 42: 224 checked, 0 passes. Sweep 2: no new passes; relaunched on remaining 6692. cycle.py OOM again inside step.sh; reran alone (tiles 1288/1548, 50 new), redispatched batch 43 vet.
