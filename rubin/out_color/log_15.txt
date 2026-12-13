@@ -1,0 +1,2 @@
+tile 10666: 65496 stars, 6982 windows, max z 4.18 (895s)
+tile 10886: 15103 stars, 6985 windows, max z 2.85 (130s)
