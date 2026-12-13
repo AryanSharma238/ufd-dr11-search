@@ -127,3 +127,4 @@ Rubin batch 37: 506 checked; dwarf-like: 4
 - Tiles done 1136/1548; batch 38 (556) vet launched.
 - R8996_361 (282.408,-28.380): DECam DR11 null (PSF g<22 z=+1.3, blue z=+1.0, all z=-4.0, Gaia z=+1.1, flat profile) → Sgr-body/crowding fluctuation, reject.
 - R9507_182 (279.902,-33.697): DECam DR11 null (PSF g<22 z=-0.7, all z=-2.0, Gaia z=-1.3) → reject. Batch 37 total: 0 new.
+Rubin batch 38: 556 checked; dwarf-like: 1
