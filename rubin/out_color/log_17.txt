@@ -2,3 +2,5 @@ tile 6726 skip: 0 stars
 tile 6600 skip: 0 stars
 tile 6086 skip: 0 stars
 tile 5703: 21288 stars, 6987 windows, max z 3.26 (265s)
+tile 5706: 51066 stars, 6987 windows, max z 3.58 (768s)
+tile 5061: 31403 stars, 6993 windows, max z 4.96 (569s)
