@@ -15,3 +15,10 @@ tile 9623: 79075 stars, 6991 windows, max z 0.00 (22s)
 tile 8740: 950530 stars, 6975 windows, max z 35.16 (4830s)
 tile 9241: 696649 stars, 6982 windows, max z 19.86 (3789s)
 tile 9761: 4393 stars, 6999 windows, max z 0.00 (10s)
+tile 9370: 146712 stars, 6988 windows, max z 28.51 (1906s)
+tile 9760 skip: 0 stars
+tile 8738: 28523 stars, 6975 windows, max z 23.66 (560s)
+tile 8861: 41141 stars, 7005 windows, max z 17.33 (191s)
+tile 9248: 1152 stars, 6982 windows, max z 1.34 (10s)
+tile 8989: 19064 stars, 6984 windows, max z 6.91 (103s)
+tile 9755 skip: 0 stars
