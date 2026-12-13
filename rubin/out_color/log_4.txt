@@ -2,3 +2,7 @@ tile 10309: 34336 stars, 6959 windows, max z 3.48 (243s)
 tile 6597: 46943 stars, 6991 windows, max z 4.29 (733s)
 tile 6342 skip: 0 stars
 tile 5958: 66726 stars, 6992 windows, max z 5.64 (849s)
+tile 5704: 35761 stars, 6987 windows, max z 3.88 (792s)
+tile 6665 skip: 0 stars
+tile 10680: 32456 stars, 6976 windows, max z 9.79 (332s)
+tile 10447: 33095 stars, 6956 windows, max z 6.76 (305s)
