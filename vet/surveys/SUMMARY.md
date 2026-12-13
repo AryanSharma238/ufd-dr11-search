@@ -176,3 +176,6 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 ### Rubin batch 47 + colour-adaptive run (2026-12-13 ~15:10 UTC)
 - Batch 47: 40 checked, 0 passes; 0 new candidates; g/r search complete at 1305/1548 tiles (relaunch cancelled). Sweep 2: 12577/14903 scored, no new passes.
 - Built surveys/rubin_dp2c.py (uses best 2-3 bands present per tile) and launched rubin.yml on the 243 remaining tiles (out rubin/out_color, run 49124670597).
+
+### Colour run fix (2026-12-13 ~16:30 UTC)
+- First dp2c run crashed on every multi-band tile (missing e1 column); 60 tiles were single-band skips. Fixed and relaunched (run 49133394927). Sweep 2: no new passes.
