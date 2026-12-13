@@ -4,3 +4,7 @@ tile 6473: 9481 stars, 6986 windows, max z 3.07 (68s)
 tile 5830: 25470 stars, 6987 windows, max z 4.62 (297s)
 tile 5963 skip: 0 stars
 tile 5190: 54459 stars, 6991 windows, max z 3.64 (585s)
+tile 4934: 57695 stars, 6995 windows, max z 3.88 (625s)
+tile 4679: 15171 stars, 6985 windows, max z 3.65 (268s)
+tile 4292: 15441 stars, 6991 windows, max z 3.03 (106s)
+tile 4039: 11365 stars, 6978 windows, max z 0.00 (40s)
