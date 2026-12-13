@@ -11,3 +11,4 @@ tile 4168: 18938 stars, 6977 windows, max z 3.53 (236s)
 tile 10528 skip: 0 stars
 tile 9746: 251504 stars, 6999 windows, max z 23.79 (2410s)
 tile 10259: 178084 stars, 6962 windows, max z 37.05 (1098s)
+tile 8863: 193323 stars, 7005 windows, max z 37.05 (716s)
