@@ -8,3 +8,4 @@ tile 4933: 56720 stars, 6995 windows, max z 4.34 (1107s)
 tile 4938 skip: 0 stars
 tile 4424: 33667 stars, 6985 windows, max z 3.54 (669s)
 tile 4038: 11265 stars, 6978 windows, max z 2.91 (131s)
+tile 10407 skip: 0 stars
