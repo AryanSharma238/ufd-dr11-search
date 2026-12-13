@@ -139,3 +139,4 @@ Rubin batch 39: 836 checked; dwarf-like: 2
 - Sweep 2: new pass M9003_5612 (peak 1.00, flat) → reject.
 - Batch 39: 836 checked, 2 passes. R8985_596 (252.253,-27.713; |b|=10.9, E(B-V)=0.26): galaxy 29.5 > blue 21.2 → reject. R8230_766 (289.378,-19.505): peak 1.12 flat, galaxy 6.7 > blue 6.5 → reject. 0 new.
 - Tiles 1239/1548; batch 40 (447) vet launched.
+Rubin batch 40: 447 checked; dwarf-like: 0
