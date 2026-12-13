@@ -162,3 +162,4 @@ Rubin batch 44: 65 checked; dwarf-like: 0
 ### Rubin batch 44 (2026-12-13 ~10:55 UTC)
 - Batch 44: 65 checked, 0 passes. Sweep 2: no new passes.
 - Fixed cycle.py OOM (filter z>5 per file before concat). Tiles 1303/1548; batch 45 (91) vet relaunched.
+Rubin batch 45: 91 checked; dwarf-like: 0
