@@ -167,3 +167,7 @@ Rubin batch 45: 91 checked; dwarf-like: 0
 ### Rubin batch 45 (2026-12-13 ~12:20 UTC)
 - Batch 45: 91 checked, 0 passes. Sweep 2: no new passes. Tiles 1304/1548; batch 46 (30) vet launched.
 Rubin batch 46: 30 checked; dwarf-like: 0
+
+### Rubin batch 46 + remaining-tile diagnosis (2026-12-13 ~14:00 UTC)
+- Batch 46: 30 checked, 0 passes. Sweep 2: no new passes. Tiles 1305/1548.
+- The ~243 unsearched tiles return 0 stars because they lack g and/or r photometry in DP2. Sample of 12: 7 single-band (r, i or z only), 5 with 2-3 bands (g+i; r+i+u; i+z(+y)). Single-band tiles cannot carry a CMD search; multi-band ones need a colour-adaptive adapter (not yet built). The g/r search is effectively complete at ~1305 tiles.
