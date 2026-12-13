@@ -1,2 +1,5 @@
 tile 6980: 2092 stars, 6992 windows, max z 2.41 (62s)
 tile 10778: 47152 stars, 6987 windows, max z 4.03 (605s)
+tile 6213: 34987 stars, 6991 windows, max z 3.92 (535s)
+tile 5829: 82343 stars, 6987 windows, max z 23.40 (639s)
+tile 5575: 33759 stars, 6992 windows, max z 4.18 (352s)
