@@ -8,3 +8,4 @@ tile 5322: 13709 stars, 6987 windows, max z 2.30 (72s)
 tile 4808 skip: 0 stars
 tile 4553 skip: 0 stars
 tile 10450: 40602 stars, 6978 windows, max z 4.40 (392s)
+tile 10027: 90385 stars, 6979 windows, max z 4.27 (762s)
