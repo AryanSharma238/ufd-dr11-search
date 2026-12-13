@@ -144,3 +144,8 @@ Rubin batch 40: 447 checked; dwarf-like: 0
 ### Rubin batch 40 (2026-12-13 ~05:35 UTC)
 - Batch 40: 447 checked, 0 passes. Sweep 2: no new passes. Tiles 1262/1548; batch 41 (299) vet launched.
 Rubin batch 41: 299 checked; dwarf-like: 1
+
+### Rubin batch 41 (2026-12-13 ~07:10 UTC)
+- Batch 41: 299 checked, 1 pass: R9251_93 (280.88,-29.90; Sgr body, |b|=11.6) galaxy 30.7 > blue 24.6, z_cmd 5.6 -> reject.
+- Sweep 2: new pass M7471_7244 (313.323,-12.525) = NGC 6981 (M72), known GC 2.5' away -> pipeline recovery.
+- cycle.py was OOM-killed during step; reran alone (tiles 1286/1548, 224 new), cancelled stale vet run, relaunched batch 42 vet.
