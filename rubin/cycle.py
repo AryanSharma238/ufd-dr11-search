@@ -10,7 +10,11 @@ for b in br:
     subprocess.run(["git", "fetch", "-q", "origin", b]); a = subprocess.run(["git", "archive", "FETCH_HEAD", "rubin"], capture_output=True).stdout
     subprocess.run(["tar", "-x", "-C", "/tmp/rf", "--wildcards", "*.csv"], input=a)
 fs = [f for f in glob.glob("/tmp/rf/rubin/out_full/*.csv") + glob.glob("rubin/out_full/*.csv") if os.path.basename(f)[:-4].isdigit()]
-D = pd.concat([pd.read_csv(f) for f in fs], ignore_index=True).drop_duplicates(["ra", "dec", "scale"])
+def _rd(f):
+    x = pd.read_csv(f)
+    if len(x) == 0 or "z" not in x: return x
+    return x[(x.z > 5) & (x.cov_win.fillna(1) > 0.75) & (x.cov_ring.fillna(1) > 0.75)]
+D = pd.concat([_rd(f) for f in fs], ignore_index=True).drop_duplicates(["ra", "dec", "scale"])   # filter per file: full concat OOMs
 os.makedirs("rubin/out_full", exist_ok=True); tiles = sorted(set(int(os.path.basename(f)[:-4]) for f in fs))
 import healpy as hp
 _P = pd.read_csv("rubin/coadd_patches.csv"); _u, _c = np.unique(hp.ang2pix(32, _P.s_ra.values, _P.s_dec.values, lonlat=True), return_counts=True); _cnt = dict(zip(_u, _c))
