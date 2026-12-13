@@ -1,0 +1,4 @@
+tile 8126: 46637 stars, 6981 windows, max z 4.18 (299s)
+tile 6598: 15288 stars, 6991 windows, max z 3.67 (211s)
+tile 6343: 11648 stars, 6986 windows, max z 4.01 (286s)
+tile 6218 skip: 0 stars
