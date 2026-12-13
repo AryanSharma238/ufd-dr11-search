@@ -179,3 +179,8 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 
 ### Colour run fix (2026-12-13 ~16:30 UTC)
 - First dp2c run crashed on every multi-band tile (missing e1 column); 60 tiles were single-band skips. Fixed and relaunched (run 49133394927). Sweep 2: no new passes.
+
+### Colour-adaptive run, partial (2026-12-13 ~18:50 UTC)
+- Run 49133394927: 179/243 tiles returned so far, 128 with output. 39 merged z>5 detections; top = IC 1613 (known, 6.6'). 
+- DECam DR11 + Gaia on top 8 unknowns — all null: (230.935,-35.329) blue z=+3.2 but PSF g<22 +1.5, Gaia 0.0, flat profile; (236.770,-13.981), (16.841,-2.950), (19.379,16.214), (13.300,9.827), (15.532,16.224), (10.876,13.748), (296.023,-8.919) all |z|<2 in stars & Gaia. 0 new.
+- Sweep 2: 14210/14903; new pass M8597_13531 (galaxy>blue, peak 1.04) → reject.
