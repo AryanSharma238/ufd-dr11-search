@@ -10,3 +10,4 @@ tile 5179: 4896 stars, 6993 windows, max z 0.00 (22s)
 tile 4040 skip: 0 stars
 tile 10026 skip: 0 stars
 tile 10002: 424716 stars, 6979 windows, max z 37.05 (5490s)
+tile 7710: 205859 stars, 6986 windows, max z 14.68 (1279s)
