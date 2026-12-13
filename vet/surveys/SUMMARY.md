@@ -166,3 +166,4 @@ Rubin batch 45: 91 checked; dwarf-like: 0
 
 ### Rubin batch 45 (2026-12-13 ~12:20 UTC)
 - Batch 45: 91 checked, 0 passes. Sweep 2: no new passes. Tiles 1304/1548; batch 46 (30) vet launched.
+Rubin batch 46: 30 checked; dwarf-like: 0
