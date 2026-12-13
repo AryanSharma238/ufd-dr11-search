@@ -13,3 +13,4 @@ tile 10128: 1273290 stars, 6981 windows, max z 6.15 (4836s)
 tile 8742: 1580661 stars, 6975 windows, max z 20.05 (4852s)
 tile 8601: 1283759 stars, 6976 windows, max z 34.79 (4744s)
 tile 9748 skip: 0 stars
+tile 9239: 1381024 stars, 6982 windows, max z 18.81 (4845s)
