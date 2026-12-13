@@ -30,5 +30,5 @@ def cone(ra, dec, r):
     print("bands", cnt, "use", use, flush=True)
     if len(use) < 2: return None
     m3 = mag[use[2]] if len(use) > 2 else pd.Series(np.nan, index=d.index)
-    out = pd.DataFrame(dict(ra=d.coord_ra, dec=d.coord_dec, m1=mag[use[0]], m2=mag[use[1]], m3=m3))
+    out = pd.DataFrame(dict(ra=d.coord_ra, dec=d.coord_dec, m1=mag[use[0]], m2=mag[use[1]], m3=m3, e1=1.0857 * d[f"{use[0]}_psfFluxErr"] / d[f"{use[0]}_psfFlux"]))
     return out[good[use[0]] & good[use[1]]]
