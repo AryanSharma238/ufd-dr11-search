@@ -1,2 +1,5 @@
 tile 10552: 71632 stars, 6967 windows, max z 4.27 (844s)
 tile 10777 skip: 0 stars
+tile 6214: 36223 stars, 6991 windows, max z 3.02 (342s)
+tile 5960 skip: 0 stars
+tile 5445: 27042 stars, 6985 windows, max z 3.21 (276s)
