@@ -16,3 +16,9 @@ tile 9506: 80357 stars, 6988 windows, max z 6.23 (382s)
 tile 9123: 34174 stars, 6986 windows, max z 24.55 (446s)
 tile 9497: 271401 stars, 6988 windows, max z 27.69 (2854s)
 tile 8094: 57190 stars, 6981 windows, max z 10.87 (410s)
+tile 7839: 68475 stars, 6987 windows, max z 16.80 (508s)
+tile 9632 skip: 174 stars
+tile 9627 skip: 371 stars
+tile 9503: 13778 stars, 6988 windows, max z 9.65 (7s)
+tile 8096: 52852 stars, 6981 windows, max z 37.05 (359s)
+tile 8479: 35985 stars, 7038 windows, max z 17.70 (241s)
