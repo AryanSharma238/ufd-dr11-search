@@ -10,3 +10,4 @@ tile 4293: 17838 stars, 6991 windows, max z 8.40 (355s)
 tile 10796: 15709 stars, 6974 windows, max z 3.23 (78s)
 tile 10282 skip: 0 stars
 tile 9875: 369043 stars, 6990 windows, max z 33.01 (2882s)
+tile 7582: 314950 stars, 6985 windows, max z 13.02 (1909s)
