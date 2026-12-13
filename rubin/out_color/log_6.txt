@@ -9,3 +9,5 @@ tile 4676: 54189 stars, 6985 windows, max z 6.81 (594s)
 tile 4423: 31329 stars, 6985 windows, max z 8.52 (274s)
 tile 4297 skip: 0 stars
 tile 7572: 78653 stars, 6985 windows, max z 7.75 (318s)
+tile 9619: 764365 stars, 6991 windows, max z 11.80 (2395s)
+tile 9878 skip: 0 stars
