@@ -23,3 +23,4 @@ tile 9248: 1152 stars, 6982 windows, max z 1.34 (10s)
 tile 8989: 19064 stars, 6984 windows, max z 6.91 (103s)
 tile 9755 skip: 0 stars
 tile 10392: 164995 stars, 6965 windows, max z 37.05 (1213s)
+tile 10140: 176960 stars, 6981 windows, max z 37.05 (940s)
