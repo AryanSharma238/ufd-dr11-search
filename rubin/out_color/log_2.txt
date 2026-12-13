@@ -1,0 +1,2 @@
+tile 10050: 41564 stars, 6981 windows, max z 4.17 (541s)
+tile 6727 skip: 0 stars
