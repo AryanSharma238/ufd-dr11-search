@@ -4,3 +4,7 @@ tile 6214: 36223 stars, 6991 windows, max z 3.02 (342s)
 tile 5960 skip: 0 stars
 tile 5445: 27042 stars, 6985 windows, max z 3.21 (276s)
 tile 5189: 51203 stars, 6991 windows, max z 5.66 (983s)
+tile 4933: 56720 stars, 6995 windows, max z 4.34 (1107s)
+tile 4938 skip: 0 stars
+tile 4424: 33667 stars, 6985 windows, max z 3.54 (669s)
+tile 4038: 11265 stars, 6978 windows, max z 2.91 (131s)
