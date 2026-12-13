@@ -154,3 +154,6 @@ Rubin batch 42: 224 checked; dwarf-like: 0
 ### Rubin batch 42 (2026-12-13 ~08:15 UTC)
 - Batch 42: 224 checked, 0 passes. Sweep 2: no new passes; relaunched on remaining 6692. cycle.py OOM again inside step.sh; reran alone (tiles 1288/1548, 50 new), redispatched batch 43 vet.
 Rubin batch 43: 50 checked; dwarf-like: 0
+
+### Rubin batch 43 (2026-12-13 ~09:30 UTC)
+- Batch 43: 50 checked, 0 passes. Tiles 1297/1548; batch 44 (65) vet launched.
