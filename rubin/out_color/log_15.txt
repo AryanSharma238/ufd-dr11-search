@@ -1,2 +1,6 @@
 tile 10666: 65496 stars, 6982 windows, max z 4.18 (895s)
 tile 10886: 15103 stars, 6985 windows, max z 2.85 (130s)
+tile 6085: 74274 stars, 6991 windows, max z 3.95 (678s)
+tile 5702: 61264 stars, 6987 windows, max z 4.24 (523s)
+tile 5447: 5104 stars, 6985 windows, max z 5.02 (106s)
+tile 5192 skip: 0 stars
