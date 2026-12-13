@@ -157,3 +157,4 @@ Rubin batch 43: 50 checked; dwarf-like: 0
 
 ### Rubin batch 43 (2026-12-13 ~09:30 UTC)
 - Batch 43: 50 checked, 0 passes. Tiles 1297/1548; batch 44 (65) vet launched.
+Rubin batch 44: 65 checked; dwarf-like: 0
