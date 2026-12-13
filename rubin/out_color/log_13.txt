@@ -1,2 +1,7 @@
 tile 10667: 72285 stars, 6971 windows, max z 4.35 (1220s)
 tile 6470: 34340 stars, 6986 windows, max z 8.92 (675s)
+tile 6344: 26626 stars, 6986 windows, max z 3.39 (527s)
+tile 5701: 23897 stars, 6987 windows, max z 3.75 (538s)
+tile 5834: 26344 stars, 6987 windows, max z 4.52 (399s)
+tile 5191: 9382 stars, 6991 windows, max z 6.00 (107s)
+tile 4935: 1639 stars, 6995 windows, max z 0.00 (61s)
