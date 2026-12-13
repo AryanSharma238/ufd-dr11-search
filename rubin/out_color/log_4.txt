@@ -1,0 +1,3 @@
+tile 10309: 34336 stars, 6959 windows, max z 3.48 (243s)
+tile 6597: 46943 stars, 6991 windows, max z 4.29 (733s)
+tile 6342 skip: 0 stars
