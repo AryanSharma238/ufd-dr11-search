@@ -1,0 +1,2 @@
+tile 10552: 71632 stars, 6967 windows, max z 4.27 (844s)
+tile 10777 skip: 0 stars
