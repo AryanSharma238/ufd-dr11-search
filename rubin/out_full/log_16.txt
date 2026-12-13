@@ -22,3 +22,4 @@ tile 8862: 18340 stars, 7005 windows, max z 7.78 (84s)
 tile 10265: 258050 stars, 6977 windows, max z 37.05 (1499s)
 tile 7841: 152578 stars, 6987 windows, max z 37.05 (634s)
 tile 9884 skip: 0 stars
+tile 10391: 238398 stars, 6970 windows, max z 37.05 (2728s)
