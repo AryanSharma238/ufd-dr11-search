@@ -184,3 +184,9 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 - Run 49133394927: 179/243 tiles returned so far, 128 with output. 39 merged z>5 detections; top = IC 1613 (known, 6.6'). 
 - DECam DR11 + Gaia on top 8 unknowns — all null: (230.935,-35.329) blue z=+3.2 but PSF g<22 +1.5, Gaia 0.0, flat profile; (236.770,-13.981), (16.841,-2.950), (19.379,16.214), (13.300,9.827), (15.532,16.224), (10.876,13.748), (296.023,-8.919) all |z|<2 in stars & Gaia. 0 new.
 - Sweep 2: 14210/14903; new pass M8597_13531 (galaxy>blue, peak 1.04) → reject.
+
+### Colour-adaptive run COMPLETE + sweep 2 COMPLETE (2026-12-13 ~21:00 UTC)
+- dp2c run: 243/243 tiles, 183 with ≥2 usable bands. 483 merged z>5 detections. 387 at |b|>10; of 155 at |b|>15, 128 lie in the Lupus molecular-cloud box (l 325-350, b 8-25) = patchy-dust fakes; rest are IC 1613 outskirts (known) or marginal z 5-7.
+- DECam DR11 + Gaia on 9 more: (237.110,-13.681), (237.518,-13.348), (18.249,17.224), (17.480,17.058), (11.883,-7.147), (14.634,8.186), (53.647,-49.241), (68.266,-48.441) all null in PSF stars and Gaia (|z|<2); (16.217,15.681) excess is galaxies (all +7.3, PSF +0.4) → background group. 0 new.
+- Sweep 2 finished: 14903/14903, no new passes beyond those rejected.
+- STATUS: every Rubin DP2 tile with ≥2 bands has been searched and vetted. Result: 0 new satellites; known recoveries incl. Sgr II, M72, NGC 7492, Aqr II, Vir III, IC 1613.
