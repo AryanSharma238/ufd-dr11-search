@@ -1,0 +1,1 @@
+tile 10053: 25809 stars, 6981 windows, max z 3.16 (552s)
