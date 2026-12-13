@@ -1,0 +1,5 @@
+tile 10548: 6293 stars, 7038 windows, max z 0.00 (41s)
+tile 6471: 4977 stars, 6986 windows, max z 2.48 (111s)
+tile 6216: 13834 stars, 6991 windows, max z 9.80 (166s)
+tile 5832 skip: 0 stars
+tile 6538 skip: 0 stars
