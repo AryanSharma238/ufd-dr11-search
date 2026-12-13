@@ -133,3 +133,4 @@ Rubin batch 38: 556 checked; dwarf-like: 1
 - Sweep 2: 4098/14903 scored; new passes M6721_3954 (galaxy 12.4 > blue 6.2, peak 1.10) and M9387_3986 (galaxy 6.6 > blue 2.0, peak 0.96) → reject. Sweep relaunched on remaining 10805.
 - Batch 38: 556 checked, 1 pass: R9124_107 (281.969,-28.531; Sgr body, |b|=11.9) galaxy excess 89 > blue 77, z_cmd only 5.7 → reject (crowded/artifact). 0 new.
 - Tiles 1200/1548; search relaunched; batch 39 (836) vet launched.
+Rubin batch 39: 836 checked; dwarf-like: 2
