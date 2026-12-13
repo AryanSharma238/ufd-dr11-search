@@ -134,3 +134,8 @@ Rubin batch 38: 556 checked; dwarf-like: 1
 - Batch 38: 556 checked, 1 pass: R9124_107 (281.969,-28.531; Sgr body, |b|=11.9) galaxy excess 89 > blue 77, z_cmd only 5.7 → reject (crowded/artifact). 0 new.
 - Tiles 1200/1548; search relaunched; batch 39 (836) vet launched.
 Rubin batch 39: 836 checked; dwarf-like: 2
+
+### Rubin batch 39 + sweep 2 (2026-12-13 ~04:10 UTC)
+- Sweep 2: new pass M9003_5612 (peak 1.00, flat) → reject.
+- Batch 39: 836 checked, 2 passes. R8985_596 (252.253,-27.713; |b|=10.9, E(B-V)=0.26): galaxy 29.5 > blue 21.2 → reject. R8230_766 (289.378,-19.505): peak 1.12 flat, galaxy 6.7 > blue 6.5 → reject. 0 new.
+- Tiles 1239/1548; batch 40 (447) vet launched.
