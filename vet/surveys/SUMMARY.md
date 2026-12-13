@@ -172,3 +172,7 @@ Rubin batch 46: 30 checked; dwarf-like: 0
 - Batch 46: 30 checked, 0 passes. Sweep 2: no new passes. Tiles 1305/1548.
 - The ~243 unsearched tiles return 0 stars because they lack g and/or r photometry in DP2. Sample of 12: 7 single-band (r, i or z only), 5 with 2-3 bands (g+i; r+i+u; i+z(+y)). Single-band tiles cannot carry a CMD search; multi-band ones need a colour-adaptive adapter (not yet built). The g/r search is effectively complete at ~1305 tiles.
 Rubin batch 47: 40 checked; dwarf-like: 0
+
+### Rubin batch 47 + colour-adaptive run (2026-12-13 ~15:10 UTC)
+- Batch 47: 40 checked, 0 passes; 0 new candidates; g/r search complete at 1305/1548 tiles (relaunch cancelled). Sweep 2: 12577/14903 scored, no new passes.
+- Built surveys/rubin_dp2c.py (uses best 2-3 bands present per tile) and launched rubin.yml on the 243 remaining tiles (out rubin/out_color, run 49124670597).
