@@ -128,3 +128,8 @@ Rubin batch 37: 506 checked; dwarf-like: 4
 - R8996_361 (282.408,-28.380): DECam DR11 null (PSF g<22 z=+1.3, blue z=+1.0, all z=-4.0, Gaia z=+1.1, flat profile) → Sgr-body/crowding fluctuation, reject.
 - R9507_182 (279.902,-33.697): DECam DR11 null (PSF g<22 z=-0.7, all z=-2.0, Gaia z=-1.3) → reject. Batch 37 total: 0 new.
 Rubin batch 38: 556 checked; dwarf-like: 1
+
+### Rubin batch 38 + sweep 2 (2026-12-13 ~01:30 UTC)
+- Sweep 2: 4098/14903 scored; new passes M6721_3954 (galaxy 12.4 > blue 6.2, peak 1.10) and M9387_3986 (galaxy 6.6 > blue 2.0, peak 0.96) → reject. Sweep relaunched on remaining 10805.
+- Batch 38: 556 checked, 1 pass: R9124_107 (281.969,-28.531; Sgr body, |b|=11.9) galaxy excess 89 > blue 77, z_cmd only 5.7 → reject (crowded/artifact). 0 new.
+- Tiles 1200/1548; search relaunched; batch 39 (836) vet launched.
