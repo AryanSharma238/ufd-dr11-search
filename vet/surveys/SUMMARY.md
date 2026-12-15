@@ -195,3 +195,10 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 - 300 synthetic old metal-poor dwarfs (12 Gyr, Z=1e-4; M_V −1…−5, 25–400 kpc, r_h 15/40/100 pc, 4 fields each) injected into real DP2 fields (|b|>30, >1° from known objects), scanned with the identical CWoLa scan; 289 usable (11 fields empty). Model used only for injection; search stays template-free.
 - Same centres without the fake: false-alarm rate 1.4% (z>5). 
 - Recovery (scan z>5): ~100% for M_V ≤ −3 out to 100 kpc (r_h ≤ 40 pc); M_V −5 recovered to 200–400 kpc; M_V −2 complete to 50 kpc; M_V −1 only within ~25–50 kpc for compact objects. Extended (100 pc) systems lose ~1 mag of reach. Files: rubin/inj/results.csv, rubin/inj/recovery.png. Caveat: scan-stage recovery only (vetting stage not re-applied to injections).
+
+### CWoLa vs isochrone on Rubin injections (2026-12-15)
+- 36 on-template (12 Gyr, Z=1e-4) + 36 off-template (3 Gyr, Z=0.002) fakes, paired fields, M_V −2/−3/−4, 50/100/200 kpc, r_h 40 pc; 360 null centres. Same windows/rings/scales/grid for both.
+- Isochrone matched filter has heavy-tailed nulls (31% of nulls z>5) → needs z>8.7 (5% FA) / 14.9 (1% FA); CWoLa nulls are near-Gaussian (5.3% > 5).
+- Equal 5% FA: on-template iso 0.81 vs CWoLa 0.58; off-template CWoLa 0.75 vs iso 0.67.
+- Equal 1% FA: on-template iso 0.56 vs CWoLa 0.44; off-template CWoLa 0.64 vs iso 0.36.
+- Verdict: isochrone wins when its template is right; CWoLa wins when the population differs from the template (largest gap at strict false-alarm). Small samples (±0.08). Files rubin/inj/cmp_results.csv, cmp.png.
