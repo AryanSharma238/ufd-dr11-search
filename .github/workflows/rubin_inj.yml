@@ -17,4 +17,4 @@ jobs:
           B=rubin/inj-${{ github.run_id }}-${{ matrix.job }}; git checkout -q -b $B
           python rubin/inj/run_inj.py ${{ matrix.job }} 12 > /tmp/log.txt 2>&1 &
           P=$!; while kill -0 $P 2>/dev/null; do sleep 600; git add -f rubin/inj/out_${{ matrix.job }}.csv 2>/dev/null && git commit -qm part && git push -q -f origin $B; done
-          tail -30 /tmp/log.txt; git add -f rubin/inj/out_${{ matrix.job }}.csv; git commit -qm done; git push -q -f origin $B
+          tail -30 /tmp/log.txt; git add -f rubin/inj/out_${{ matrix.job }}.csv; git commit -qm done || true; git push -q -f origin $B

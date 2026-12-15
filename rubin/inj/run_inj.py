@@ -9,7 +9,8 @@ import rubin_dp2 as A
 job, nj = int(sys.argv[1]), int(sys.argv[2])
 M = pd.read_csv(ROOT + "/rubin/inj/fakes_meta.csv").merge(pd.read_csv(ROOT + "/rubin/inj/fields.csv"), on="fid")
 S = pd.read_csv(ROOT + "/rubin/inj/fakes_stars.csv.gz")
-out_fn = ROOT + f"/rubin/inj/out_{job}.csv"; done = set(pd.read_csv(out_fn).fid) if os.path.exists(out_fn) else set()
+out_fn = ROOT + f"/rubin/inj/out_{job}.csv"; import glob as _g
+done = set(pd.concat([pd.read_csv(f) for f in _g.glob(ROOT + "/rubin/inj/res1/out_*.csv")]).fid) if _g.glob(ROOT + "/rubin/inj/res1/out_*.csv") else set()
 DB = {"g": 0.0, "r": -0.2, "i": -0.6}       # band depth offsets relative to g for the error model
 for _, m in M.iloc[job::nj].iterrows():
     if m.fid in done: continue
