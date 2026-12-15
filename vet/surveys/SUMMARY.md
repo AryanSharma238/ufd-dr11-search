@@ -190,3 +190,8 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 - DECam DR11 + Gaia on 9 more: (237.110,-13.681), (237.518,-13.348), (18.249,17.224), (17.480,17.058), (11.883,-7.147), (14.634,8.186), (53.647,-49.241), (68.266,-48.441) all null in PSF stars and Gaia (|z|<2); (16.217,15.681) excess is galaxies (all +7.3, PSF +0.4) → background group. 0 new.
 - Sweep 2 finished: 14903/14903, no new passes beyond those rejected.
 - STATUS: every Rubin DP2 tile with ≥2 bands has been searched and vetted. Result: 0 new satellites; known recoveries incl. Sgr II, M72, NGC 7492, Aqr II, Vir III, IC 1613.
+
+### Rubin injection–recovery (2026-12-15)
+- 300 synthetic old metal-poor dwarfs (12 Gyr, Z=1e-4; M_V −1…−5, 25–400 kpc, r_h 15/40/100 pc, 4 fields each) injected into real DP2 fields (|b|>30, >1° from known objects), scanned with the identical CWoLa scan; 289 usable (11 fields empty). Model used only for injection; search stays template-free.
+- Same centres without the fake: false-alarm rate 1.4% (z>5). 
+- Recovery (scan z>5): ~100% for M_V ≤ −3 out to 100 kpc (r_h ≤ 40 pc); M_V −5 recovered to 200–400 kpc; M_V −2 complete to 50 kpc; M_V −1 only within ~25–50 kpc for compact objects. Extended (100 pc) systems lose ~1 mag of reach. Files: rubin/inj/results.csv, rubin/inj/recovery.png. Caveat: scan-stage recovery only (vetting stage not re-applied to injections).
