@@ -202,3 +202,8 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 - Equal 5% FA: on-template iso 0.81 vs CWoLa 0.58; off-template CWoLa 0.75 vs iso 0.67.
 - Equal 1% FA: on-template iso 0.56 vs CWoLa 0.44; off-template CWoLa 0.64 vs iso 0.36.
 - Verdict: isochrone wins when its template is right; CWoLa wins when the population differs from the template (largest gap at strict false-alarm). Small samples (±0.08). Files rubin/inj/cmp_results.csv, cmp.png.
+
+### Gaia DR4 RR Lyrae search (2026-12-16)
+- Gaia DR4 (released 2026-12-02) vari_rrlyrae ⨝ gaia_source, G>17: 164k; after RUWE<1.4, |b|>15, D>25 kpc, outside LMC/SMC/Sgr core: 23,390.
+- Template-free 3D+kinematic clump test (companions within 100 pc, |Δdm|<0.25, pm-consistent, vs 0.3–1.5 kpc annulus). Recovers Sculptor, Draco, UMi, Sextans, Carina, Boötes I, Sgr II (5 RRL), Laevens 3, NGC 2419, Pal 3, Pal 15 etc.
+- Best unknown clump z=3.7 (not significant for ~23k trials). 5 isolated distant RRL pairs (41–68 kpc) checked in DECam DR11 + Gaia: all null. 0 new.
