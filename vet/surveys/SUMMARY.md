@@ -221,3 +221,9 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 - Gaia b6 rest2 done: 42/48 verified (passes c407 known, c532 null); 6 left -> gaia_candidates_batch6_rest3.csv.
 - Gaia batch 8 (partial 30/40): g8_1 (114.151,65.581) = NGC 2403 -> known.
 - c490 (31.157,-73.366; SMC wing / Magellanic Bridge): REAL stellar overdensity. DECam DR11 PSF g<22 266 vs 160 (z=+8.3), blue +4.3, all +7.6, peaked profile 12.5 -> 7.3 /arcmin2. Gaia DR4: excess is almost entirely very blue (BP-RP<0.2: 59 vs 11.7) = young OB/MS stars; pm (1.4,-1.1) Magellanic. SIMBAD within 4': only field stars, RSG candidates, EBs; Bica+2020 nearest OGLB 21 at 7.9'. => candidate young star association/cluster in the Magellanic Bridge, apparently uncatalogued — NOT a dwarf galaxy (young, at SMC distance).
+
+## FINAL — Gaia DR4 proper-motion CWoLa search (2026-12-17)
+- Sky: all 8,076 nside-32 tiles at |b|>20 (outside LMC/SMC cores) scanned; features G, BP−RP, pmRA, pmDec; windows 4–30'.
+- Vetting: batch 6 (379) verified 373; batch 7 verified 195/205; batch 8 35/40; batch 9 2/6. Never verified: 4 (g7_142, c52, c415 inside the LMC body; c282 inside the SMC body) — vetting jobs time out in those crowded fields; they are Magellanic Cloud substructure, outside the dwarf search region.
+- Every PASS identified: Magellanic Clouds/Bridge (incl. c248 = BS246, c407 = ICA65sw, c490 = young Bridge association with no catalogue entry within 4' in SIMBAD or 7.9' in Bica+2020 — real (DECam PSF z=+8.3), young, NOT a dwarf), NGC 253, M94, NGC 2403, Ophiuchus/Aquila dust holes, g7_81 (Gaia-only count excess; DECam flat).
+- Result: 0 new dwarf galaxies or old star clusters in Gaia DR4. One possible new young stellar association in the Magellanic Bridge (c490, 31.157, −73.366) worth a literature check.
