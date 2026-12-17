@@ -211,3 +211,5 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 ### Gaia DR4 proper-motion search: finishing (2026-12-17)
 - Started a duplicate all-sky Gaia DR4 run by mistake (an earlier run already covered 6968/8076 tiles with PM features); cancelled it and reverted.
 - Now: (1) vetting the 172 unverified batch-6 candidates (vetgen tag gaia6rest); (2) scanning the remaining 1108 unscanned Gaia tiles.
+
+- Gaia b6 rest (partial 72/172): c248 (37.670,-73.899) = Magellanic Bridge cluster/association BS246 (1.9') + ICA53 association (4.3') + OGLB 30, Bica+2020 -> known.
