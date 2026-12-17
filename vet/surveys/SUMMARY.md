@@ -213,3 +213,6 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 - Now: (1) vetting the 172 unverified batch-6 candidates (vetgen tag gaia6rest); (2) scanning the remaining 1108 unscanned Gaia tiles.
 
 - Gaia b6 rest (partial 72/172): c248 (37.670,-73.899) = Magellanic Bridge cluster/association BS246 (1.9') + ICA53 association (4.3') + OGLB 30, Bica+2020 -> known.
+
+- Gaia b6 rest2 (30/48 so far): c407 (43.358,-73.499) real stellar excess in DR11 (PSF g<22 z=+6.0, blue +4.6, Gaia +3.8) = Magellanic Bridge association ICA65sw (Bica+2020, 1.4', 7' size) -> known. c532 (258.983,-1.227; l=20,b=+20.5) DR11 null (PSF +0.7, Gaia +1.7) -> reject.
+- Gaia batch 7 (109/205 so far): g7_50 (192.767,41.110) = M94 (NGC 4736) -> known.
