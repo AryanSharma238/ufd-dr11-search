@@ -1,0 +1,2 @@
+name,ra,dec,z_scan,scale,z_star,n_win,exp_win,cov_win,cov_ring,local_frac_higher,ddepth,z_bright,G1,G2,G3,G4,G5,gaia_n_win,gaia_pm_z,gaia_pm_excess,G6_gaia_support,known,known_sep,ned_clusters,PASS
+c529,64.25579719481337,-62.77717035649007,5.189430352677594,6.0,1.8460448838774555,130,109.77020843924757,1.0,0.9964539007092199,0.008928571428571428,0.045856475830078125,0.19384729460455968,False,True,True,False,True,130,-0.11875099167548431,5.9523809523809526,False,kamino_1,123.06290571312461,,False
