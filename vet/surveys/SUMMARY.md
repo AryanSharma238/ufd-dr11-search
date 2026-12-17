@@ -219,3 +219,5 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 
 - g7_81 (248.313,-18.643; l=358.8,b=+19.4, Oph clouds): DECam DR11 PSF g<22 867 vs 868 (z=0.0), flat profile; only Gaia-matched counts excess (z=+6.2) -> Gaia scanning/completeness artifact, reject.
 - Gaia b6 rest2 done: 42/48 verified (passes c407 known, c532 null); 6 left -> gaia_candidates_batch6_rest3.csv.
+- Gaia batch 8 (partial 30/40): g8_1 (114.151,65.581) = NGC 2403 -> known.
+- c490 (31.157,-73.366; SMC wing / Magellanic Bridge): REAL stellar overdensity. DECam DR11 PSF g<22 266 vs 160 (z=+8.3), blue +4.3, all +7.6, peaked profile 12.5 -> 7.3 /arcmin2. Gaia DR4: excess is almost entirely very blue (BP-RP<0.2: 59 vs 11.7) = young OB/MS stars; pm (1.4,-1.1) Magellanic. SIMBAD within 4': only field stars, RSG candidates, EBs; Bica+2020 nearest OGLB 21 at 7.9'. => candidate young star association/cluster in the Magellanic Bridge, apparently uncatalogued — NOT a dwarf galaxy (young, at SMC distance).
