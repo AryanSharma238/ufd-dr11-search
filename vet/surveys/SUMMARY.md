@@ -216,3 +216,6 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 
 - Gaia b6 rest2 (30/48 so far): c407 (43.358,-73.499) real stellar excess in DR11 (PSF g<22 z=+6.0, blue +4.6, Gaia +3.8) = Magellanic Bridge association ICA65sw (Bica+2020, 1.4', 7' size) -> known. c532 (258.983,-1.227; l=20,b=+20.5) DR11 null (PSF +0.7, Gaia +1.7) -> reject.
 - Gaia batch 7 (109/205 so far): g7_50 (192.767,41.110) = M94 (NGC 4736) -> known.
+
+- g7_81 (248.313,-18.643; l=358.8,b=+19.4, Oph clouds): DECam DR11 PSF g<22 867 vs 868 (z=0.0), flat profile; only Gaia-matched counts excess (z=+6.2) -> Gaia scanning/completeness artifact, reject.
+- Gaia b6 rest2 done: 42/48 verified (passes c407 known, c532 null); 6 left -> gaia_candidates_batch6_rest3.csv.
