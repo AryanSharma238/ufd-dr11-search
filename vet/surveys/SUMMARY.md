@@ -207,3 +207,7 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 - Gaia DR4 (released 2026-12-02) vari_rrlyrae ⨝ gaia_source, G>17: 164k; after RUWE<1.4, |b|>15, D>25 kpc, outside LMC/SMC/Sgr core: 23,390.
 - Template-free 3D+kinematic clump test (companions within 100 pc, |Δdm|<0.25, pm-consistent, vs 0.3–1.5 kpc annulus). Recovers Sculptor, Draco, UMi, Sextans, Carina, Boötes I, Sgr II (5 RRL), Laevens 3, NGC 2419, Pal 3, Pal 15 etc.
 - Best unknown clump z=3.7 (not significant for ~23k trials). 5 isolated distant RRL pairs (41–68 kpc) checked in DECam DR11 + Gaia: all null. 0 new.
+
+### Gaia DR4 proper-motion search: finishing (2026-12-17)
+- Started a duplicate all-sky Gaia DR4 run by mistake (an earlier run already covered 6968/8076 tiles with PM features); cancelled it and reverted.
+- Now: (1) vetting the 172 unverified batch-6 candidates (vetgen tag gaia6rest); (2) scanning the remaining 1108 unscanned Gaia tiles.
