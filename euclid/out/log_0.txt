@@ -22,3 +22,8 @@ tile 8539: 14762 stars, 18893 windows, max z 11.81 (108s)
 tile 8787 skip: 0 stars
 tile 8917: 26647 stars, 18885 windows, max z 7.43 (326s)
 tile 9043: 813 stars, 18888 windows, max z 0.00 (11s)
+tile 9162 skip: 0 stars
+tile 9185: 2948 stars, 18881 windows, max z 0.00 (12s)
+tile 9305: 28881 stars, 18890 windows, max z 5.89 (598s)
+tile 9425: 25447 stars, 18888 windows, max z 6.25 (418s)
+tile 9533 skip: 0 stars
