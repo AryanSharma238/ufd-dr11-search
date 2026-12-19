@@ -30,3 +30,5 @@ tile 9560: 28358 stars, 18888 windows, max z 3.46 (665s)
 tile 9680: 25579 stars, 18902 windows, max z 10.63 (674s)
 tile 9789 skip: 0 stars
 tile 9819: 29453 stars, 18887 windows, max z 12.74 (711s)
+tile 9942: 27572 stars, 18875 windows, max z 3.84 (635s)
+tile 10063: 25963 stars, 18857 windows, max z 6.82 (736s)
