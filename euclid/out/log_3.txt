@@ -1,3 +1,10 @@
 tile 100: 30158 stars, 18890 windows, max z 3.91 (349s)
 tile 159: 29728 stars, 18916 windows, max z 6.23 (453s)
 tile 199: 28701 stars, 18879 windows, max z 4.06 (364s)
+tile 242: 27921 stars, 18873 windows, max z 5.14 (378s)
+tile 288: 27554 stars, 18888 windows, max z 5.36 (356s)
+tile 336: 17288 stars, 18880 windows, max z 10.72 (103s)
+tile 387: 23075 stars, 18894 windows, max z 7.91 (265s)
+tile 408: 531 stars, 18875 windows, max z 0.00 (10s)
+tile 463 skip: 0 stars
+tile 518 skip: 0 stars
