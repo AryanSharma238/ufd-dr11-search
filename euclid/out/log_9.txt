@@ -11,3 +11,12 @@ tile 568: 29427 stars, 18879 windows, max z 7.04 (464s)
 tile 639: 27907 stars, 18884 windows, max z 4.41 (654s)
 tile 715: 16636 stars, 18882 windows, max z 6.66 (188s)
 tile 822: 36587 stars, 18880 windows, max z 4.07 (501s)
+tile 1078: 33435 stars, 18874 windows, max z 5.35 (578s)
+tile 1277 skip: 0 stars
+tile 1938 skip: 0 stars
+tile 5570 skip: 0 stars
+tile 6005 skip: 0 stars
+tile 8154: 3095 stars, 18885 windows, max z 0.00 (12s)
+tile 8413 skip: 0 stars
+tile 8664: 28087 stars, 18871 windows, max z 8.32 (343s)
+tile 8796: 30344 stars, 18904 windows, max z 4.28 (690s)
