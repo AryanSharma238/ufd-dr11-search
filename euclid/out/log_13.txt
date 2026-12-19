@@ -36,3 +36,6 @@ tile 10077: 32559 stars, 18857 windows, max z 3.90 (628s)
 tile 10195: 26945 stars, 18821 windows, max z 5.77 (678s)
 tile 10312: 23133 stars, 18800 windows, max z 8.01 (416s)
 tile 10330: 31089 stars, 18822 windows, max z 6.93 (710s)
+tile 10444: 29992 stars, 18832 windows, max z 4.88 (585s)
+tile 10555 skip: 0 stars
+tile 10573: 32065 stars, 18843 windows, max z 4.92 (633s)
