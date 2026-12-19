@@ -27,3 +27,6 @@ tile 9185: 2948 stars, 18881 windows, max z 0.00 (12s)
 tile 9305: 28881 stars, 18890 windows, max z 5.89 (598s)
 tile 9425: 25447 stars, 18888 windows, max z 6.25 (418s)
 tile 9533 skip: 0 stars
+tile 9561: 29121 stars, 18888 windows, max z 4.00 (559s)
+tile 9681: 25856 stars, 18902 windows, max z 3.58 (552s)
+tile 9790 skip: 0 stars
