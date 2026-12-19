@@ -1,0 +1,1 @@
+tile 10189: 25228 stars, 18822 windows, max z 11.09 (611s)
