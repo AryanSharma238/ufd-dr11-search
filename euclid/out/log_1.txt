@@ -16,3 +16,5 @@ tile 1175: 34768 stars, 18870 windows, max z 9.87 (1385s)
 tile 1812 skip: 0 stars
 tile 2189 skip: 0 stars
 tile 5750 skip: 0 stars
+tile 8024: 28111 stars, 18876 windows, max z 6.18 (600s)
+tile 8405: 19963 stars, 18970 windows, max z 7.54 (280s)
