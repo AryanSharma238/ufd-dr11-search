@@ -37,3 +37,7 @@ tile 10193: 24508 stars, 18823 windows, max z 15.45 (426s)
 tile 10211: 34631 stars, 18825 windows, max z 10.30 (43s)
 tile 10328: 29701 stars, 18816 windows, max z 3.75 (415s)
 tile 10442: 26619 stars, 18831 windows, max z 5.41 (428s)
+tile 10460: 36422 stars, 18842 windows, max z 19.21 (600s)
+tile 10571: 30834 stars, 18833 windows, max z 3.83 (371s)
+tile 10678: 27549 stars, 18851 windows, max z 3.58 (445s)
+tile 10779 skip: 0 stars
