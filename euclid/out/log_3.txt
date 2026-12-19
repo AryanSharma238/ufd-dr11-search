@@ -1,0 +1,3 @@
+tile 100: 30158 stars, 18890 windows, max z 3.91 (349s)
+tile 159: 29728 stars, 18916 windows, max z 6.23 (453s)
+tile 199: 28701 stars, 18879 windows, max z 4.06 (364s)
