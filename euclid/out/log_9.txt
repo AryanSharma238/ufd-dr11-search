@@ -1,2 +1,4 @@
 tile 11007: 31059 stars, 18872 windows, max z 4.51 (513s)
 tile 11098: 28372 stars, 18875 windows, max z 4.51 (591s)
+tile 11186: 29166 stars, 18874 windows, max z 10.33 (677s)
+tile 11204: 32986 stars, 18870 windows, max z 4.59 (560s)
