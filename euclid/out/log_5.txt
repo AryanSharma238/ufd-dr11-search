@@ -1,0 +1,2 @@
+tile 11003: 28781 stars, 18860 windows, max z 4.10 (486s)
+tile 11094: 28313 stars, 18876 windows, max z 4.01 (492s)
