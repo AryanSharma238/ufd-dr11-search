@@ -1,0 +1,1 @@
+tile 132: 30548 stars, 18904 windows, max z 5.09 (710s)
