@@ -28,3 +28,6 @@ tile 9306: 25664 stars, 18890 windows, max z 9.93 (253s)
 tile 9426: 25597 stars, 18888 windows, max z 4.35 (821s)
 tile 9534 skip: 0 stars
 tile 9562: 29121 stars, 18888 windows, max z 6.64 (753s)
+tile 9682: 25885 stars, 18902 windows, max z 3.91 (812s)
+tile 9803 skip: 0 stars
+tile 9821: 32777 stars, 18887 windows, max z 4.51 (721s)
