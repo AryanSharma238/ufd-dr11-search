@@ -9,3 +9,8 @@ tile 10999: 27907 stars, 18865 windows, max z 4.79 (423s)
 tile 11090: 29009 stars, 18872 windows, max z 9.19 (458s)
 tile 11108: 32764 stars, 18874 windows, max z 12.15 (364s)
 tile 11196: 29677 stars, 18870 windows, max z 11.87 (462s)
+tile 11280: 29551 stars, 18882 windows, max z 3.65 (403s)
+tile 11361 skip: 0 stars
+tile 11379: 34546 stars, 18885 windows, max z 5.83 (427s)
+tile 11457: 30131 stars, 18881 windows, max z 3.70 (288s)
+tile 11532: 20909 stars, 18887 windows, max z 9.25 (373s)
