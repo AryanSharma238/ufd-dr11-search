@@ -8,3 +8,11 @@ tile 387: 23075 stars, 18894 windows, max z 7.91 (265s)
 tile 408: 531 stars, 18875 windows, max z 0.00 (10s)
 tile 463 skip: 0 stars
 tile 518 skip: 0 stars
+tile 594: 33160 stars, 18891 windows, max z 9.31 (343s)
+tile 667: 35733 stars, 18887 windows, max z 8.33 (636s)
+tile 816: 11671 stars, 18879 windows, max z 0.00 (13s)
+tile 989: 33793 stars, 18862 windows, max z 13.05 (263s)
+tile 1178: 16656 stars, 18875 windows, max z 9.33 (42s)
+tile 1816 skip: 0 stars
+tile 2194 skip: 0 stars
+tile 5827 skip: 0 stars
