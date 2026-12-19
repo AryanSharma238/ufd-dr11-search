@@ -1,3 +1,7 @@
 tile 134 skip: 0 stars
 tile 195: 7355 stars, 18884 windows, max z 0.00 (14s)
 tile 238: 29106 stars, 18887 windows, max z 4.28 (699s)
+tile 284: 28469 stars, 18799 windows, max z 4.06 (657s)
+tile 332: 26816 stars, 18884 windows, max z 4.52 (643s)
+tile 353 skip: 0 stars
+tile 401: 2634 stars, 18894 windows, max z 0.00 (14s)
