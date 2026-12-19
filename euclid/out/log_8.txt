@@ -1,0 +1,4 @@
+tile 10190: 25983 stars, 18828 windows, max z 3.56 (358s)
+tile 10208: 36717 stars, 18835 windows, max z 5.46 (282s)
+tile 10325: 28362 stars, 18817 windows, max z 7.65 (356s)
+tile 10439: 11736 stars, 18831 windows, max z 7.80 (68s)
