@@ -45,3 +45,6 @@ tile 10802: 33675 stars, 18886 windows, max z 5.18 (466s)
 tile 10901: 29134 stars, 18874 windows, max z 6.96 (391s)
 tile 10996: 27885 stars, 18855 windows, max z 4.65 (440s)
 tile 11014: 35103 stars, 18869 windows, max z 8.16 (417s)
+tile 11105: 29219 stars, 18830 windows, max z 6.30 (339s)
+tile 11193: 28912 stars, 18878 windows, max z 4.24 (472s)
+tile 11276 skip: 93 stars
