@@ -1,2 +1,4 @@
 tile 104: 13185 stars, 18888 windows, max z 5.29 (19s)
 tile 162: 29002 stars, 18878 windows, max z 3.17 (367s)
+tile 202: 28456 stars, 18888 windows, max z 4.06 (818s)
+tile 245: 28343 stars, 18882 windows, max z 5.62 (658s)
