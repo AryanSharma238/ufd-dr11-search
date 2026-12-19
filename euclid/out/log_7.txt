@@ -1,3 +1,5 @@
 tile 10189: 25228 stars, 18822 windows, max z 11.09 (611s)
 tile 10207: 34839 stars, 18828 windows, max z 4.73 (672s)
 tile 10324: 27514 stars, 18815 windows, max z 10.80 (549s)
+tile 10438: 26596 stars, 18834 windows, max z 6.15 (736s)
+tile 10456: 33290 stars, 18831 windows, max z 7.02 (813s)
