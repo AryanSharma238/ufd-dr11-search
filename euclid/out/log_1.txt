@@ -1,0 +1,2 @@
+tile 97: 16700 stars, 18888 windows, max z 19.58 (470s)
+tile 136: 34470 stars, 18886 windows, max z 8.08 (578s)
