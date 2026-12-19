@@ -8,3 +8,8 @@ tile 10675: 26932 stars, 18849 windows, max z 8.35 (261s)
 tile 10693: 35276 stars, 18837 windows, max z 7.89 (461s)
 tile 10794: 28752 stars, 18853 windows, max z 4.08 (337s)
 tile 10893: 27671 stars, 18861 windows, max z 4.51 (387s)
+tile 10911: 35545 stars, 18868 windows, max z 9.85 (588s)
+tile 11006: 29548 stars, 18891 windows, max z 6.35 (306s)
+tile 11097: 28475 stars, 18879 windows, max z 3.65 (353s)
+tile 11185 skip: 0 stars
+tile 11203: 32358 stars, 18877 windows, max z 8.40 (282s)
