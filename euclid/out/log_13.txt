@@ -3,3 +3,5 @@ tile 169 skip: 0 stars
 tile 210: 34608 stars, 18876 windows, max z 3.58 (684s)
 tile 254: 35485 stars, 18881 windows, max z 7.99 (951s)
 tile 300: 34729 stars, 18888 windows, max z 7.06 (590s)
+tile 346: 29167 stars, 18896 windows, max z 6.84 (668s)
+tile 397: 27630 stars, 18917 windows, max z 4.80 (699s)
