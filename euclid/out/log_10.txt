@@ -1,3 +1,6 @@
 tile 127: 29205 stars, 18859 windows, max z 3.67 (421s)
 tile 166: 30263 stars, 18878 windows, max z 3.84 (345s)
 tile 206: 30716 stars, 18885 windows, max z 5.54 (386s)
+tile 249: 29924 stars, 18887 windows, max z 7.40 (293s)
+tile 295: 29628 stars, 18901 windows, max z 5.14 (434s)
+tile 343: 28442 stars, 18895 windows, max z 4.51 (387s)
