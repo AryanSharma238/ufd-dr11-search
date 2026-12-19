@@ -1,0 +1,2 @@
+tile 10455: 32868 stars, 18828 windows, max z 3.65 (425s)
+tile 10566: 27983 stars, 18837 windows, max z 4.36 (464s)
