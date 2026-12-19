@@ -18,3 +18,6 @@ tile 11368: 29777 stars, 18883 windows, max z 5.29 (321s)
 tile 11445: 7522 stars, 18878 windows, max z 8.09 (27s)
 tile 11465: 32057 stars, 18888 windows, max z 16.66 (131s)
 tile 11539: 30977 stars, 18881 windows, max z 3.77 (316s)
+tile 11614: 31346 stars, 18882 windows, max z 3.39 (250s)
+tile 11689: 32864 stars, 18887 windows, max z 27.97 (463s)
+tile 11925 skip: 0 stars
