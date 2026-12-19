@@ -21,3 +21,4 @@ tile 8533: 806 stars, 18893 windows, max z 0.00 (15s)
 tile 8667: 30133 stars, 18871 windows, max z 7.20 (735s)
 tile 8801: 37662 stars, 18904 windows, max z 9.00 (848s)
 tile 9022 skip: 0 stars
+tile 9056: 36436 stars, 18888 windows, max z 7.83 (1489s)
