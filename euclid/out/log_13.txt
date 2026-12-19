@@ -1,0 +1,2 @@
+tile 130: 29496 stars, 18886 windows, max z 7.23 (767s)
+tile 169 skip: 0 stars
