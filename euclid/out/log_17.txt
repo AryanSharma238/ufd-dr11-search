@@ -1,0 +1,3 @@
+tile 11604: 30956 stars, 18908 windows, max z 8.57 (306s)
+tile 11676: 31390 stars, 18854 windows, max z 9.59 (336s)
+tile 11755: 33292 stars, 18876 windows, max z 3.40 (394s)
