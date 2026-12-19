@@ -55,3 +55,4 @@ tile 11460: 30661 stars, 18887 windows, max z 12.18 (470s)
 tile 11535: 30049 stars, 18871 windows, max z 7.66 (456s)
 tile 11610 skip: 0 stars
 tile 11685: 30809 stars, 18879 windows, max z 11.01 (423s)
+tile 11818: 31939 stars, 18789 windows, max z 3.12 (89s)
