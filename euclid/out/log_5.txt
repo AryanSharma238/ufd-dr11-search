@@ -1,2 +1,4 @@
 tile 11003: 28781 stars, 18860 windows, max z 4.10 (486s)
 tile 11094: 28313 stars, 18876 windows, max z 4.01 (492s)
+tile 11112: 34812 stars, 18814 windows, max z 6.00 (583s)
+tile 11200: 31231 stars, 18925 windows, max z 4.22 (484s)
