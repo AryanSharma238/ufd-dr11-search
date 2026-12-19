@@ -2,3 +2,6 @@ tile 131: 30178 stars, 18942 windows, max z 4.71 (650s)
 tile 170: 33432 stars, 18890 windows, max z 8.93 (762s)
 tile 211: 35101 stars, 18882 windows, max z 3.51 (176s)
 tile 281 skip: 0 stars
+tile 301: 35472 stars, 18877 windows, max z 7.21 (1084s)
+tile 350: 33724 stars, 18885 windows, max z 9.65 (429s)
+tile 398: 27997 stars, 18883 windows, max z 8.01 (482s)
