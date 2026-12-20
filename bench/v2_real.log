@@ -1,0 +1,24 @@
+{'part': 'real', 'kind': 'real', 'name': 'Aquarius IV', 'ra': 330.474, 'dec': -2.575, 'truth': 1, 'count': 5.834614309631258, 'isochrone': 6.744842311983277, 'bump': 1.226873828513348}
+{'part': 'real', 'kind': 'real', 'name': 'Bootes III', 'ra': 209.557, 'dec': 26.553, 'truth': 1, 'count': 6.038891085195287, 'isochrone': 4.965836732817621, 'bump': 3.751009528623017}
+{'part': 'real', 'kind': 'real', 'name': 'Leo V', 'ra': 172.7857, 'dec': 2.2194, 'truth': 1, 'count': 3.2341820233657965, 'isochrone': 3.7438400199716426, 'bump': 4.159430011477633}
+{'part': 'real', 'kind': 'real', 'name': 'Hydra II', 'ra': 185.4286, 'dec': -31.9728, 'truth': 1, 'count': 9.576457487567213, 'isochrone': 12.186985091016235, 'bump': 6.275329302076719}
+{'part': 'real', 'kind': 'real', 'name': 'Grus I', 'ra': 344.166, 'dec': -50.168, 'truth': 1, 'count': 7.492559835658849, 'isochrone': 8.217606071956926, 'bump': 2.6822900531347837}
+{'part': 'real', 'kind': 'real', 'name': 'Phoenix III', 'ra': 26.711, 'dec': -41.428, 'truth': 1, 'count': 3.833316246111607, 'isochrone': 4.564857836136866, 'bump': 2.260197310536689}
+{'part': 'real', 'kind': 'real', 'name': 'Phoenix II', 'ra': 354.9919, 'dec': -54.4019, 'truth': 1, 'count': 10.090372508092361, 'isochrone': 12.584993114351127, 'bump': 5.7151509136430345}
+{'part': 'real', 'kind': 'real', 'name': 'DELVE 2', 'ra': 28.772, 'dec': -68.253, 'truth': 1, 'count': 20.1682351904017, 'isochrone': 13.07289240125655, 'bump': 4.96653896127819}
+{'part': 'real', 'kind': 'real', 'name': 'Horologium II', 'ra': 49.1315, 'dec': -50.0088, 'truth': 1, 'count': 9.391143829721104, 'isochrone': 12.098787992693401, 'bump': 6.7234970880886324}
+{'part': 'real', 'kind': 'real', 'name': 'Leo IV', 'ra': 173.2405, 'dec': -0.5453, 'truth': 1, 'count': 12.465272749528305, 'isochrone': 12.10320003960825, 'bump': 2.684636423290613}
+{'part': 'real', 'kind': 'real', 'name': 'Columba I', 'ra': 82.857, 'dec': -28.0425, 'truth': 1, 'count': 8.329360245139165, 'isochrone': 8.885686952100125, 'bump': 6.0703802412192776}
+{'part': 'real', 'kind': 'real', 'name': 'Tucana IV', 'ra': 0.717, 'dec': -60.83, 'truth': 1, 'count': 8.203628146061357, 'isochrone': 13.013450518326943, 'bump': 12.421714093337862}
+{'part': 'real', 'kind': 'real', 'name': 'Tucana V', 'ra': 354.347, 'dec': -63.266, 'truth': 1, 'count': 10.052718855820132, 'isochrone': 10.991239981782241, 'bump': 6.372547173485746}
+{'part': 'real', 'kind': 'real', 'name': 'Reticulum III', 'ra': 56.36, 'dec': -60.45, 'truth': 1, 'count': 7.348766883132867, 'isochrone': 9.379878527687694, 'bump': 3.5662142929733895}
+{'part': 'real', 'kind': 'real', 'name': 'Segue 2', 'ra': 34.8226, 'dec': 20.1624, 'truth': 1, 'count': 19.78310389245876, 'isochrone': 21.168809404066913, 'bump': 15.284289971852681}
+{'part': 'real', 'kind': 'real', 'name': 'Coma Berenices', 'ra': 186.7454, 'dec': 23.9069, 'truth': 1, 'count': 24.463818646504684, 'isochrone': 25.86701403201425, 'bump': 19.23603657221272}
+{'part': 'real', 'kind': 'real', 'name': 'Pictor I', 'ra': 70.9475, 'dec': -50.283, 'truth': 1, 'count': 0.0, 'isochrone': 3.3641925879311447, 'bump': 0.496545348675106}
+{'part': 'real', 'kind': 'real', 'name': 'Horologium I', 'ra': 43.8755, 'dec': -54.1174, 'truth': 1, 'count': 17.13164134974325, 'isochrone': 21.93932234747417, 'bump': 14.715196200794471}
+{'part': 'real', 'kind': 'real', 'name': 'Grus II', 'ra': 331.0237, 'dec': -46.4509, 'truth': 1, 'count': 12.098331241895957, 'isochrone': 16.194779793136046, 'bump': 15.40903617187852}
+{'part': 'real', 'kind': 'real', 'name': 'Reticulum II', 'ra': 53.9493, 'dec': -54.0466, 'truth': 1, 'count': 25.486929718397793, 'isochrone': 37.0470962993612, 'bump': 34.09323753101082}
+{'part': 'real', 'kind': 'real', 'name': 'Sextans II', 'ra': 156.437, 'dec': -0.631, 'truth': 1, 'count': 12.611105647084317, 'isochrone': 8.770304562232072, 'bump': 1.708994557350704}
+{'part': 'real', 'kind': 'real', 'name': 'Fornax', 'ra': 39.9708333, 'dec': -34.5069444, 'truth': 1, 'count': 37.0470962993612, 'isochrone': 37.0470962993612, 'bump': 37.0470962993612}
+{'part': 'real', 'kind': 'real', 'name': 'Virgo III', 'ra': 186.35, 'dec': 4.442, 'truth': 1, 'count': 12.352877309083162, 'isochrone': 10.841045404448415, 'bump': 2.9212569057190625}
+done real 100

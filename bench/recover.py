@@ -20,7 +20,7 @@ for _, k in K.iloc[job::nj].iterrows():
             if sv == "dr11_north": os.environ["DATASET"] = "north"; A = importlib.import_module("dr11_cone")
             else:
                 os.environ["DATASET"] = "south"; A = importlib.import_module(sv)
-            SC = list(A.SCALES) + BIG
+            SC = list(getattr(A, 'SCALES', None) or [(A.STEP, A.RW, A.R0, A.R1)]) + BIG
             R1 = max(x[3] for x in SC) / 60
             d = A.cone(k.ra, k.dec, min(rs + R1 + 0.1, 2.6))
             if d is None or len(d) < 300: print(k["name"], sv, "no data", flush=True); continue

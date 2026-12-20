@@ -33,7 +33,10 @@ def _z95(p, y):
     pw, pr = p[y == 1], p[y == 0]; k = int((pw > np.quantile(pr, 0.95)).sum()); mu = 0.05 * len(pw)
     return float(norm.isf(np.clip(poisson.sf(k - 1, mu), 1e-300, 1))) if k > mu else 0.0
 
-def window_z6(X, g, eg, win, side, margin=0.3):
+import os as _os
+MARGIN = float(_os.environ.get('CWOLA_MARGIN', '0.3'))   # v2 pipeline uses 0.0 (keeps stars down to the 10-sigma depth)
+def window_z6(X, g, eg, win, side, margin=None):
+    margin = MARGIN if margin is None else margin
     try: return _window_z6(X, g, eg, win, side, margin)
     except ValueError: return 0.0
 

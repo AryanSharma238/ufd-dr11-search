@@ -10,11 +10,11 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: pip install -q numpy pandas scipy scikit-learn==1.9.1 healpy pyvo requests fitsio
+      - run: pip install -q numpy pandas scipy scikit-learn==1.9.1 healpy pyvo requests fitsio pyarrow fsspec aiohttp
       - env: {RSP_TOKEN: "${{ secrets.RSP_TOKEN }}"}
         run: |
           git config user.name inj; git config user.email inj@x
           B=bench/rec-${{ github.run_id }}-${{ matrix.job }}; git checkout -q -b $B
-          python bench/recover.py ${{ matrix.job }} 12 bench/rec_${{ matrix.job }}.csv > /tmp/log.txt 2>&1 &
+          CWOLA_MARGIN=0.0 python bench/recover.py ${{ matrix.job }} 12 bench/rec_${{ matrix.job }}.csv > /tmp/log.txt 2>&1 &
           P=$!; while kill -0 $P 2>/dev/null; do sleep 600; git add -f bench/rec_${{ matrix.job }}.csv 2>/dev/null && git commit -qm part && git push -q -f origin $B; done
           tail -30 /tmp/log.txt; git add -f bench/rec_${{ matrix.job }}.csv; git commit -qm done || true; git push -q -f origin $B
