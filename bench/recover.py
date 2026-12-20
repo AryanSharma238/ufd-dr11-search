@@ -4,17 +4,23 @@ adapter is run with its own SCALES plus extra large scales; result = max z over 
 import os, sys, time, importlib, numpy as np, pandas as pd, healpy as hp
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path[:0] = [ROOT + "/bump", ROOT + "/surveys"]
 from cwola import scan
+from scipy.stats import poisson, norm
+from sklearn.neighbors import BallTree
+import cwola5
+def pz(n, mu): return float(norm.isf(np.clip(poisson.sf(n - 1, mu), 1e-300, 1))) if n > mu else 0.0
 job, nj, out = int(sys.argv[1]), int(sys.argv[2]), sys.argv[3]
 SURV = (sys.argv[4] if len(sys.argv) > 4 else "dr11_cone,dr11_north,rubin_dp2,euclid_dr1,gaia_dr4").split(",")
 BIG = [(8, 15, 30, 60), (15, 30, 60, 120)]
 K = pd.read_csv(ROOT + "/bench/known45.csv")
-done = set(map(tuple, pd.read_csv(out)[["name", "survey"]].values)) if os.path.exists(out) else set()
+done = set()
 for _, k in K.iloc[job::nj].iterrows():
     if k["name"] in ("lmc", "smc", "sagittarius_1"): continue
     t = hp.ang2pix(32, k.ra, k.dec, lonlat=True); ra0, de0 = hp.pix2ang(32, t, lonlat=True); cd = np.cos(np.radians(de0))
     rs = max(float(k.rhalf) if np.isfinite(k.rhalf) else 3, 3) / 60
     for sv in SURV:
         if (k["name"], sv) in done: continue
+        if sv == 'dr11_north' and k.dec < 25: continue
+        if sv == 'dr11_cone' and k.dec > 40: continue
         t0 = time.time()
         try:
             if sv == "dr11_north": os.environ["DATASET"] = "north"; A = importlib.import_module("dr11_cone")
@@ -38,6 +44,16 @@ for _, k in K.iloc[job::nj].iterrows():
                 if not grid: continue
                 Rk = scan(ra_u, d.dec.values, X, step=ST / 60, rw=RW / 60, r0=R0 / 60, r1=R1s / 60, centres=grid, g=d.m1.values, eg=d.e1.values)
                 row[f"z{RW}"] = round(float(np.nanmax(Rk[:, 2])) if len(Rk) else 0, 2)
+                if RW <= 3 and not ex:   # blue-star density channel (template-light: -0.3<g-r<0.9 removes M-dwarf foreground)
+                    Tb = BallTree(np.radians(np.c_[d.dec.values, ra_u]), metric="haversine"); gr = (d.m1 - d.m2).values; zd = 0.0
+                    A_ = RW ** 2 / ((8 * RW) ** 2 - (3 * RW) ** 2)
+                    for a_, dd_ in grid:
+                        c = np.radians([[dd_, a_]]); w = Tb.query_radius(c, np.radians(RW / 60))[0]
+                        rr = np.setdiff1d(Tb.query_radius(c, np.radians(8 * RW / 60))[0], Tb.query_radius(c, np.radians(3 * RW / 60))[0])
+                        w, rr = cwola5._depth_cut(d.m1.values, d.e1.values, w, rr, 0.0)
+                        sel = lambda ix: ix[(gr[ix] > -0.3) & (gr[ix] < 0.9)]
+                        zd = max(zd, pz(len(sel(w)), len(sel(rr)) * A_))
+                    row[f"zd{RW}"] = round(zd, 2)
             row["zmax"] = max(v for kk, v in row.items() if kk.startswith("z") and kk != "zmax"); row["sec"] = int(time.time() - t0)
-            print(row, flush=True); pd.DataFrame([row]).to_csv(out, mode="a", header=not os.path.exists(out), index=False)
+            import json; print(row, flush=True); open(out, "a").write(json.dumps(row) + "\n")
         except Exception as e: print(k["name"], sv, "ERR", repr(e)[:200], flush=True)
