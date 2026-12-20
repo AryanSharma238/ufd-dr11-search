@@ -9,7 +9,7 @@ from sklearn.neighbors import BallTree
 import cwola5
 def pz(n, mu): return float(norm.isf(np.clip(poisson.sf(n - 1, mu), 1e-300, 1))) if n > mu else 0.0
 job, nj, out = int(sys.argv[1]), int(sys.argv[2]), sys.argv[3]
-SURV = (sys.argv[4] if len(sys.argv) > 4 else "dr11_cone,dr11_north,rubin_dp2,euclid_dr1,gaia_dr4").split(",")
+SURV = (sys.argv[4] if len(sys.argv) > 4 else os.environ.get("BENCH_SURV", "dr11_cone,dr11_north,rubin_dp2,euclid_dr1,gaia_dr4")).split(",")
 BIG = [(8, 15, 30, 60), (15, 30, 60, 120)]
 K = pd.read_csv(ROOT + "/bench/known45.csv")
 done = set()

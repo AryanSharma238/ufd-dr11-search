@@ -19,7 +19,7 @@ def cone(ra, dec, r):
         f.close()
     if not out: return None
     a = np.concatenate(out); n = a.dtype.names
-    typ = np.char.strip(a["TYPE"].astype(str)); clean = (a["MASKBITS"].astype(np.int64) & (2 | 2048 | 4096)) == 0
+    typ = np.char.strip(a["TYPE"].astype(str)); clean = (a["MASKBITS"].astype(np.int64) & (2 | 2048)) == 0   # keep SGA-masked (bit 4096): real dwarfs sit inside SGA ellipses
     with np.errstate(all="ignore"):
         snr = {b: a["FLUX_" + b] * np.sqrt(a["FLUX_IVAR_" + b]) if "FLUX_" + b in n else np.zeros(len(a)) for b in "GRI"}
         mag = {b: 22.5 - 2.5 * np.log10(a["FLUX_" + b] / a["MW_TRANSMISSION_" + b]) if "FLUX_" + b in n else np.full(len(a), np.nan) for b in "GRI"}

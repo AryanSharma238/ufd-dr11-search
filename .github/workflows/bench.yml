@@ -15,6 +15,6 @@ jobs:
         run: |
           git config user.name inj; git config user.email inj@x
           B=bench/rec-${{ github.run_id }}-${{ matrix.job }}; git checkout -q -b $B
-          CWOLA_MARGIN=0.0 python bench/recover.py ${{ matrix.job }} 24 bench/rec_${{ matrix.job }}.jsonl > /tmp/log.txt 2>&1 &
+          CWOLA_MARGIN=0.0 BENCH_SURV=dr11_cone,dr11_north python bench/recover.py ${{ matrix.job }} 24 bench/rec_${{ matrix.job }}.jsonl > /tmp/log.txt 2>&1 &
           P=$!; while kill -0 $P 2>/dev/null; do sleep 600; git add -f bench/rec_${{ matrix.job }}.jsonl 2>/dev/null && git commit -qm part && git push -q -f origin $B; done
           tail -30 /tmp/log.txt; git add -f bench/rec_${{ matrix.job }}.jsonl; git commit -qm done || true; git push -q -f origin $B
