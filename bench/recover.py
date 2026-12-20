@@ -1,0 +1,43 @@
+"""Known-dwarf recovery benchmark, blind-equivalent: for each dwarf, the search grid of the nside-32 tile that contains it
+(same lattice as scan_generic), keeping only grid centres within max(r_h, 1.5 step) of the dwarf. Every available survey
+adapter is run with its own SCALES plus extra large scales; result = max z over surveys/scales. usage: recover.py JOB NJ OUT [SURVEYS]"""
+import os, sys, time, importlib, numpy as np, pandas as pd, healpy as hp
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path[:0] = [ROOT + "/bump", ROOT + "/surveys"]
+from cwola import scan
+job, nj, out = int(sys.argv[1]), int(sys.argv[2]), sys.argv[3]
+SURV = (sys.argv[4] if len(sys.argv) > 4 else "dr11_cone,dr11_north,rubin_dp2,euclid_dr1,gaia_dr4").split(",")
+BIG = [(8, 15, 30, 60), (15, 30, 60, 120)]
+K = pd.read_csv(ROOT + "/bench/known45.csv")
+done = set(map(tuple, pd.read_csv(out)[["name", "survey"]].values)) if os.path.exists(out) else set()
+for _, k in K.iloc[job::nj].iterrows():
+    if k["name"] in ("lmc", "smc", "sagittarius_1"): continue
+    t = hp.ang2pix(32, k.ra, k.dec, lonlat=True); ra0, de0 = hp.pix2ang(32, t, lonlat=True); cd = np.cos(np.radians(de0))
+    rs = max(float(k.rhalf) if np.isfinite(k.rhalf) else 3, 3) / 60
+    for sv in SURV:
+        if (k["name"], sv) in done: continue
+        t0 = time.time()
+        try:
+            if sv == "dr11_north": os.environ["DATASET"] = "north"; A = importlib.import_module("dr11_cone")
+            else:
+                os.environ["DATASET"] = "south"; A = importlib.import_module(sv)
+            SC = list(A.SCALES) + BIG
+            R1 = max(x[3] for x in SC) / 60
+            d = A.cone(k.ra, k.dec, min(rs + R1 + 0.1, 2.6))
+            if d is None or len(d) < 300: print(k["name"], sv, "no data", flush=True); continue
+            d = d.reset_index(drop=True); ra_u = ((d.ra.values - k.ra + 180) % 360) - 180 + k.ra
+            ex = getattr(A, "EXTRA", None)
+            X = np.c_[d.m1, d.m1 - d.m2, d.m2 - d.m3] if not ex else np.c_[d.m1, d.m1 - d.m2, d.m2 - d.m3, d[ex].values]
+            row = dict(name=k["name"], survey=sv, n=len(d))
+            for ST, RW, R0, R1s in SC:
+                if R1s / 60 > 2.5: continue
+                lim = max(rs, 1.5 * ST / 60); grid = []
+                for dd in np.clip(np.arange(de0 - 1.5, de0 + 1.5, ST / 60), -89.99, 89.99):
+                    for aa in np.arange(ra0 - 1.5 / cd, ra0 + 1.5 / cd, ST / 60 / max(np.cos(np.radians(dd)), 0.05)):
+                        aa2 = ((aa - k.ra + 180) % 360) - 180 + k.ra
+                        if np.hypot((aa2 - k.ra) * np.cos(np.radians(k.dec)), dd - k.dec) < lim: grid.append((aa2, dd))
+                if not grid: continue
+                Rk = scan(ra_u, d.dec.values, X, step=ST / 60, rw=RW / 60, r0=R0 / 60, r1=R1s / 60, centres=grid, g=d.m1.values, eg=d.e1.values)
+                row[f"z{RW}"] = round(float(np.nanmax(Rk[:, 2])) if len(Rk) else 0, 2)
+            row["zmax"] = max(v for kk, v in row.items() if kk.startswith("z") and kk != "zmax"); row["sec"] = int(time.time() - t0)
+            print(row, flush=True); pd.DataFrame([row]).to_csv(out, mode="a", header=not os.path.exists(out), index=False)
+        except Exception as e: print(k["name"], sv, "ERR", repr(e)[:200], flush=True)

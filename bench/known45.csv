@@ -1,0 +1,46 @@
+name,dist_kpc,MV,surveys,best_z,best_in,key,ra,dec,rhalf
+antlia_2,124,-9.7,"DR11,SMASH",12.1,DR11,antlia_2,143.8079,-36.6991,104.6
+aquarius_2,108,-4.4,Rubin,5.89,Rubin,aquarius_2,338.4813,-9.3274,5.1
+aquarius_3,86,-2.5,Rubin,3.06,Rubin,aquarius_3,357.218,-3.489,2.1
+bootes_1,66,-6.0,Gaia DR4,5.53,Gaia DR4,bootes_1,210.020417,14.5166,14.73
+bootes_3,49,-5.8,Gaia DR4,2.23,Gaia DR4,bootes_3,209.557,26.553,40.6
+bootes_4,209,-5.3,Gaia DR4,1.99,Gaia DR4,bootes_4,233.689,43.726,7.6
+canes_venatici_1,211,-8.7,Gaia DR4,12.29,Gaia DR4,canes_venatici_1,202.0091,33.5521,7.12
+carina_1,104,-9.4,"DR11,Euclid,Euclid-MS,Gaia DR4,SMASH",29.6,Gaia DR4,carina_1,100.4065,-50.9593,10.1
+carina_2,37,-4.6,SMASH,0.0,SMASH,carina_2,114.1066,-57.9991,8.69
+carina_3,28,-2.4,SMASH,0.0,SMASH,carina_3,114.6298,-57.8997,3.75
+centaurus_1,118,-5.4,DR11,5.72,DR11,centaurus_1,189.5908,-40.9043,2.6
+columba_1,183,-4.2,"Euclid,Euclid-MS,Gaia DR4",1.95,Gaia DR4,columba_1,82.857,-28.0425,2.2
+coma_berenices_1,42,-4.3,Gaia DR4,3.51,Gaia DR4,coma_berenices_1,186.7454,23.9069,5.64
+crater_2,117,-8.2,Gaia DR4,2.23,Gaia DR4,crater_2,177.31,-18.413,31.2
+delve_2,71,-2.1,SMASH,0.0,SMASH,delve_2,28.772,-68.253,1.04
+draco_1,82,-8.9,"Euclid,Euclid-MS,Gaia DR4",37.05,Euclid-MS,draco_1,260.064917,57.9196,10.84
+draco_3,130,-4.0,"Euclid,Euclid-MS",2.41,Euclid-MS,draco_3,280.267,75.678,1.4
+eridanus_2,370,-7.1,"Euclid,Euclid-MS",36.1,Euclid-MS,eridanus_2,56.08375,-43.5338056,2.31
+fornax_1,143,-13.4,"Euclid,Euclid-MS,Gaia DR4",37.05,Euclid-MS,fornax_1,39.9708333,-34.5069444,19.9
+grus_2,55,-4.2,Gaia DR4,4.45,Gaia DR4,grus_2,331.0237,-46.4509,6.8
+hercules_1,131,-5.8,Gaia DR4,6.35,Gaia DR4,hercules_1,247.7722,12.7852,5.63
+horologium_1,79,-3.4,"Euclid,Euclid-MS",37.05,Euclid-MS,horologium_1,43.8755,-54.1174,1.61
+horologium_2,78,-2.1,"Euclid,Euclid-MS",22.7,Euclid,horologium_2,49.1315,-50.0088,1.69
+hydra_2,151,-5.1,SMASH,4.36,SMASH,hydra_2,185.4286,-31.9728,2.13
+hydrus_1,28,-4.7,"Gaia DR4,SMASH",7.96,Gaia DR4,hydrus_1,37.389,-79.3089,7.42
+lmc,50,-18.1,"Euclid,Euclid-MS,Gaia DR4,SMASH",37.05,SMASH,lmc,78.76,-69.19,192.9
+pegasus_4,90,-4.2,DR11,9.06,DR11,pegasus_4,328.539,26.62,1.6
+phoenix_3,115,-1.2,"Euclid,Euclid-MS",0.0,Euclid,phoenix_3,26.711,-41.428,0.85
+pictor_1,115,-3.1,"Euclid,Euclid-MS,Gaia DR4",24.32,Euclid-MS,pictor_1,70.9475,-50.283,1.29
+pictor_2,45,-2.7,DR11,2.93,DR11,pictor_2,101.175,-59.901,2.8
+pisces_2,183,-4.3,Rubin,1.91,Rubin,pisces_2,344.6364583,5.9555444,1.34
+reticulum_2,32,-3.1,"Euclid,Euclid-MS",37.05,Euclid-MS,reticulum_2,53.9493,-54.0466,6.3
+reticulum_3,92,-3.3,"Euclid,Euclid-MS",16.69,Euclid-MS,reticulum_3,56.36,-60.45,2.4
+sagittarius_1,26,-13.5,"DR11,Gaia DR4",37.05,DR11,sagittarius_1,284.0951655,-30.5498868,342.0
+sculptor_1,84,-10.8,Gaia DR4,12.26,Gaia DR4,sculptor_1,15.0183,-33.7186,11.17
+sextans_1,86,-8.7,Gaia DR4,6.21,Gaia DR4,sextans_1,153.268,-1.62,22.8
+smc,62,-16.8,"Gaia DR4,SMASH",37.05,SMASH,smc,16.25,-72.42,59.4
+tucana_2,56,-3.8,Gaia DR4,3.27,Gaia DR4,tucana_2,342.9796,-58.5689,12.89
+tucana_3,23,-1.3,"Euclid,Euclid-MS,Gaia DR4",9.35,Euclid-MS,tucana_3,359.1075,-59.5833,5.1
+tucana_4,47,-3.0,"Euclid,Euclid-MS,Gaia DR4",16.96,Euclid-MS,tucana_4,0.717,-60.83,9.3
+tucana_5,55,-1.1,"Euclid,Euclid-MS",0.0,Euclid,tucana_5,354.347,-63.266,2.1
+ursa_major_1,97,-5.1,Gaia DR4,4.49,Gaia DR4,ursa_major_1,158.7706,51.9479,8.31
+ursa_major_2,35,-4.4,"Euclid,Euclid-MS",28.45,Euclid-MS,ursa_major_2,132.8726,63.1335,13.8
+ursa_minor_1,70,-8.9,"Euclid,Euclid-MS,Gaia DR4",4.02,Gaia DR4,ursa_minor_1,227.242,67.2221,18.3
+virgo_3,151,-2.7,Rubin,4.54,Rubin,virgo_3,186.35,4.442,1.68
