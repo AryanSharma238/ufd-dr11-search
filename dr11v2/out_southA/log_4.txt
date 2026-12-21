@@ -1,3 +1,7 @@
 tile 6087: 167676 stars, 4785 windows, max z 3.68 (382s)
 tile 6086: 166127 stars, 4785 windows, max z 6.23 (308s)
 tile 5959: 165328 stars, 4785 windows, max z 3.93 (310s)
+tile 6213: 157357 stars, 4785 windows, max z 3.59 (346s)
+tile 6085: 171445 stars, 4785 windows, max z 4.20 (310s)
+tile 6084: 160466 stars, 4785 windows, max z 4.83 (306s)
+tile 5957: 167228 stars, 4785 windows, max z 4.13 (311s)
