@@ -1,0 +1,2 @@
+tile 9806: 160499 stars, 4785 windows, max z 5.44 (407s)
+tile 10556: 163811 stars, 4781 windows, max z 3.77 (410s)
