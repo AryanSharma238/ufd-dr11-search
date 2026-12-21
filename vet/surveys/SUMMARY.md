@@ -252,3 +252,5 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 
 ### DR11 v2 blind re-search (improved pipeline), Dec 21
 - Phase A batch 1: 403 south tiles → 168 above null-calibrated limits → 150 after Abell/PGC filter → vetgen: 110 vetted (40 NERSC timeouts, re-queued). Pass G1–G5: v1 = NGC 7793 (galaxy), v3 = NGC 4147 (GC), v36 (29.594, −56.773). v36 CMD: excess only at g>23.5 and blue, not centrally concentrated (inner 2' density below 2–4') → faint unresolved background galaxies, NOT a dwarf. Batch 1 new dwarfs: 0.
+- Batch 1 retry (40; 13 timed out again): v2 = NGC 4147 region; v166 (47.510, +8.736) PASS G1–G6-free. CMD: excess at BRIGHT mags (g 17–22: 40 vs 15 expected within 3'), centrally concentrated (inner 1' density 3.6× background); but DR11 here is shallow (no stars g>23), objects mixed: a few blue g≈21–22 (g−r 0.2–0.4, possible MSTO at ~30 kpc) plus red M-dwarf-like; no Gaia co-motion (pm z 0.4); no PGC/Abell/WHL/redMaPPer/MCXC within 10'. Status: WEAK LEAD needing deeper imaging; not a claim.
+- Cycle 2 launched (6572 tiles left incl. 96 error tiles). Batch 2: 871 tiles total → 344 cands → 303 after filters → 158 new (cands_A2.csv) → vetgen v2A2.
