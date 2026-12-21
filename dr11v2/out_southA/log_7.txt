@@ -1,3 +1,7 @@
 tile 6280: 252504 stars, 4785 windows, max z 7.25 (335s)
 tile 7052: 287325 stars, 4789 windows, max z 10.80 (367s)
 tile 6924: 293365 stars, 4783 windows, max z 6.23 (346s)
+tile 6923: 277123 stars, 4783 windows, max z 10.91 (313s)
+tile 6796: 286707 stars, 4781 windows, max z 3.80 (315s)
+tile 6797: 307063 stars, 4781 windows, max z 27.14 (318s)
+tile 6669: 310130 stars, 4790 windows, max z 4.99 (345s)
