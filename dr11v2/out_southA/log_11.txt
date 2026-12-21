@@ -1,0 +1,5 @@
+tile 10193: 162913 stars, 4768 windows, max z 16.56 (256s)
+tile 10192: 161040 stars, 4771 windows, max z 10.77 (218s)
+tile 10065: 157907 stars, 4781 windows, max z 4.58 (204s)
+tile 10066: 160828 stars, 4781 windows, max z 5.10 (201s)
+tile 9938: 156823 stars, 4778 windows, max z 3.99 (200s)
