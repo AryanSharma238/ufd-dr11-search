@@ -54,3 +54,73 @@ tile 4560 skip: 0 stars
 tile 4433 skip: 0 stars
 tile 4687: 130028 stars, 4786 windows, max z 7.96 (181s)
 tile 4559: 57725 stars, 4784 windows, max z 7.59 (56s)
+tile 4558: 183257 stars, 4784 windows, max z 5.73 (183s)
+tile 4431: 134115 stars, 4783 windows, max z 7.38 (177s)
+tile 4432: 11504 stars, 4783 windows, max z 0.00 (2s)
+tile 4304: 2162 stars, 4786 windows, max z 0.00 (2s)
+tile 4303: 75868 stars, 4786 windows, max z 5.93 (149s)
+tile 4176: 25162 stars, 4784 windows, max z 3.50 (28s)
+tile 4948: 5668 stars, 4791 windows, max z 0.00 (33s)
+tile 4820: 11390 stars, 4787 windows, max z 0.00 (2s)
+tile 4819: 17660 stars, 4787 windows, max z 4.55 (40s)
+tile 4692: 29911 stars, 4786 windows, max z 5.92 (135s)
+tile 4693: 18568 stars, 4786 windows, max z 9.48 (28s)
+tile 4565: 11608 stars, 4784 windows, max z 37.05 (53s)
+tile 4564: 23666 stars, 4784 windows, max z 6.53 (137s)
+tile 4437: 13381 stars, 4783 windows, max z 8.83 (11s)
+tile 4691: 9643 stars, 4786 windows, max z 4.14 (6s)
+tile 4563: 19575 stars, 4784 windows, max z 5.67 (30s)
+tile 4562: 597 stars, 4784 windows, max z 0.00 (2s)
+tile 4435 skip: 0 stars
+tile 4436: 17620 stars, 4783 windows, max z 2.83 (9s)
+tile 4308: 5306 stars, 4786 windows, max z 0.00 (1s)
+tile 4307 skip: 0 stars
+tile 4180 skip: 0 stars
+tile 4438: 4482 stars, 4783 windows, max z 0.00 (2s)
+tile 4310 skip: 0 stars
+tile 4309 skip: 0 stars
+tile 4182 skip: 0 stars
+tile 4183 skip: 0 stars
+tile 4055 skip: 0 stars
+tile 4054 skip: 0 stars
+tile 3927 skip: 0 stars
+tile 4181 skip: 0 stars
+tile 4053 skip: 0 stars
+tile 4052 skip: 0 stars
+tile 3925 skip: 0 stars
+tile 3926 skip: 0 stars
+tile 3798 skip: 0 stars
+tile 3797 skip: 0 stars
+tile 3670 skip: 0 stars
+tile 4434 skip: 0 stars
+tile 4306 skip: 0 stars
+tile 4305 skip: 0 stars
+tile 4178 skip: 0 stars
+tile 4179 skip: 0 stars
+tile 4051 skip: 0 stars
+tile 4050 skip: 0 stars
+tile 3923 skip: 0 stars
+tile 4177 skip: 0 stars
+tile 4049 skip: 0 stars
+tile 4048 skip: 0 stars
+tile 3921 skip: 0 stars
+tile 3922 skip: 0 stars
+tile 3794 skip: 0 stars
+tile 3793 skip: 0 stars
+tile 3666 skip: 0 stars
+tile 3924 skip: 0 stars
+tile 3796 skip: 0 stars
+tile 3795 skip: 0 stars
+tile 3668 skip: 0 stars
+tile 3669 skip: 0 stars
+tile 3541 skip: 0 stars
+tile 3540 skip: 0 stars
+tile 3413 skip: 0 stars
+tile 3667 skip: 0 stars
+tile 3539 skip: 0 stars
+tile 3538 skip: 0 stars
+tile 3411 skip: 0 stars
+tile 3412 skip: 0 stars
+tile 3284 skip: 0 stars
+tile 3283 skip: 0 stars
+tile 3156 skip: 0 stars
