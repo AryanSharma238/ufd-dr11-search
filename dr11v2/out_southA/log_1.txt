@@ -1,0 +1,2 @@
+tile 2812: 141117 stars, 4781 windows, max z 6.56 (346s)
+tile 2811: 123493 stars, 4781 windows, max z 8.46 (394s)
