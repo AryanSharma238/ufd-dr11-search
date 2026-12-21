@@ -1,0 +1,2 @@
+name,ra,dec,z_scan,scale,z_star,n_win,exp_win,cov_win,cov_ring,local_frac_higher,ddepth,z_bright,G1,G2,G3,G4,G5,gaia_n_win,gaia_pm_z,gaia_pm_excess,G6_gaia_support,known,known_sep,ned_clusters,PASS
+v46,186.6919634361909,23.72431835216408,12.392537991105518,12.0,4.5848704448445945,1654,1474.1647440014256,0.9923896499238966,0.977083937023085,0.025,-0.03778266906738281,4.169088040705498,True,False,True,True,True,179,2.577553463733344,11.380952380952381,True,coma_berenices_1,11.340783680503945,,False
