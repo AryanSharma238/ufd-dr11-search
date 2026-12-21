@@ -1,0 +1,3 @@
+tile 3656: 200654 stars, 4759 windows, max z 9.80 (439s)
+tile 3657: 190166 stars, 4759 windows, max z 4.16 (304s)
+tile 3529: 181298 stars, 4754 windows, max z 3.52 (286s)
