@@ -12,9 +12,11 @@ job, nj, out = int(sys.argv[1]), int(sys.argv[2]), sys.argv[3]
 SURV = (sys.argv[4] if len(sys.argv) > 4 else os.environ.get("BENCH_SURV", "dr11_cone,dr11_north,rubin_dp2,euclid_dr1,gaia_dr4")).split(",")
 BIG = [(8, 15, 30, 60), (15, 30, 60, 120)]
 K = pd.read_csv(ROOT + "/bench/known45.csv")
+if os.environ.get("BENCH_NULL"):   # null control: same pipeline at blank fields 2 deg north/south of each dwarf
+    K = K.copy(); K["dec"] = np.where(K.dec < 0, K.dec + 2.0, K.dec - 2.0); K["name"] = K["name"] + "_null"
 done = set()
 for _, k in K.iloc[job::nj].iterrows():
-    if k["name"] in ("lmc", "smc", "sagittarius_1"): continue
+    if k["name"].split("_null")[0] in ("lmc", "smc", "sagittarius_1", "antlia_2"): continue
     t = hp.ang2pix(32, k.ra, k.dec, lonlat=True); ra0, de0 = hp.pix2ang(32, t, lonlat=True); cd = np.cos(np.radians(de0))
     rs = max(float(k.rhalf) if np.isfinite(k.rhalf) else 3, 3) / 60
     for sv in SURV:
