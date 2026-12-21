@@ -4,6 +4,7 @@ import os, sys, numpy as np, pandas as pd, fitsio
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "run2", "dr11")); import sweep
 SCALES = [(2, 1.5, 3, 7.5), (3, 3, 6, 12), (6, 6, 12, 24), (12, 12, 24, 48)]
 COLS = ["RA", "DEC", "TYPE", "FLUX_G", "FLUX_R", "FLUX_I", "FLUX_IVAR_G", "FLUX_IVAR_R", "FLUX_IVAR_I", "MW_TRANSMISSION_G", "MW_TRANSMISSION_R", "MW_TRANSMISSION_I", "MASKBITS"]
+CHUNK = True   # contiguous tiles per worker so sweep files get reused
 def cone(ra, dec, r):
     cd = max(np.cos(np.radians(dec)), 0.05); names = set()
     for a in np.linspace(ra - r / cd, ra + r / cd, 3 + int(2 * r / cd / 2.5)):

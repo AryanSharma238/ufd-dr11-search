@@ -4,6 +4,10 @@ import sys, os, json, time, traceback, importlib, numpy as np, pandas as pd
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path[:0] = [ROOT + "/bump", ROOT + "/surveys"]
 import healpy as hp
 from cwola import scan
+import cwola5
+from sklearn.neighbors import BallTree
+from scipy.stats import poisson, norm
+def pz(n, mu): return float(norm.isf(np.clip(poisson.sf(n - 1, mu), 1e-300, 1))) if n > mu else 0.0
 A = importlib.import_module(sys.argv[1]); job, nj = int(sys.argv[2]), int(sys.argv[3])
 _all = json.load(open(sys.argv[4]))
 if getattr(A, "CHUNK", False):                      # contiguous sky blocks per worker (region cache reuse)
@@ -32,6 +36,15 @@ for t in tiles:
                     if hp.ang2pix(32, aa % 360, dd, lonlat=True) == t: grid.append((aa, dd))
             Rk = scan(ra_u, d.dec.values, X, step=ST/60, rw=RW/60, r0=R0/60, r1=R1/60, centres=grid, g=d.m1.values, eg=d.e1.values)
             pk = pd.DataFrame(Rk, columns=["ra", "dec", "z", "n_window"]); pk["scale"] = RW; parts.append(pk)
+            if RW <= 3 and not getattr(A, "EXTRA", None):   # blue-star density channel (benchmark fix); scale stored as -RW
+                Tb = BallTree(np.radians(np.c_[d.dec.values, ra_u]), metric="haversine"); gr = (d.m1 - d.m2).values; A_ = 1 / (64 - 9); rows = []
+                for a_, dd_ in grid:
+                    c = np.radians([[dd_, ((a_ - ra0 + 180) % 360) - 180 + ra0]]); w = Tb.query_radius(c, np.radians(RW / 60))[0]
+                    rr = np.setdiff1d(Tb.query_radius(c, np.radians(8 * RW / 60))[0], Tb.query_radius(c, np.radians(3 * RW / 60))[0])
+                    w, rr = cwola5._depth_cut(d.m1.values, d.e1.values, w, rr, 0.0)
+                    sw = w[(gr[w] > -0.3) & (gr[w] < 0.9)]; sr = rr[(gr[rr] > -0.3) & (gr[rr] < 0.9)]
+                    rows.append((a_, dd_, pz(len(sw), len(sr) * A_), len(sw)))
+                pk = pd.DataFrame(rows, columns=["ra", "dec", "z", "n_window"]); pk["scale"] = -RW; parts.append(pk)
         R = pd.concat(parts, ignore_index=True).values
         df = pd.concat(parts, ignore_index=True); df["ra"] %= 360; df["tile"] = t
         # coverage: fraction of nside-4096 (~0.86') pixels holding >=1 star, in window (<3') and ring (6-15'); flags survey holes/edges
@@ -39,8 +52,8 @@ for t in tiles:
         ns = int(np.clip(2 ** np.round(np.log2(np.sqrt(4 * np.pi * 3437.75 ** 2 / 12 / (3 / rho)))), 128, 8192))   # ~3 stars/pixel
         occ = set(hp.ang2pix(ns, d.ra.values % 360, d.dec.values, lonlat=True).tolist()); cw, cr = [], []
         for a, b, sc in zip(df.ra, df.dec, df.scale):
-            v = hp.ang2vec(a, b, lonlat=True); pw = hp.query_disc(ns, v, np.radians(sc / 60), inclusive=True)
-            p15 = hp.query_disc(ns, v, np.radians(min(5 * sc, 100) / 60)); p6 = set(hp.query_disc(ns, v, np.radians(2 * sc / 60), inclusive=True).tolist())
+            v = hp.ang2vec(a, b, lonlat=True); pw = hp.query_disc(ns, v, np.radians(abs(sc) / 60), inclusive=True)
+            p15 = hp.query_disc(ns, v, np.radians(min(5 * abs(sc), 100) / 60)); p6 = set(hp.query_disc(ns, v, np.radians(2 * abs(sc) / 60), inclusive=True).tolist())
             pr = [p for p in p15.tolist() if p not in p6]
             cw.append(np.mean([p in occ for p in pw.tolist()])); cr.append(np.mean([p in occ for p in pr]))
         cw, cr = np.array(cw), np.array(cr); ref = max(np.percentile(cr[cr > 0], 90) if (cr > 0).any() else 1, 1e-9)   # fully-covered reference level

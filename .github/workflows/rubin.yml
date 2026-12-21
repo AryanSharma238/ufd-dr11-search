@@ -5,6 +5,7 @@ on:
       adapter: {required: true}
       tiles: {required: true}
       out: {required: true}
+      dataset: {default: south}
 permissions: {contents: write, actions: write}
 concurrency: {group: "rubin-${{ inputs.out }}", cancel-in-progress: false}
 jobs:
@@ -18,13 +19,13 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: pip install -q numpy pandas scipy scikit-learn==1.9.1 healpy pyarrow fsspec aiohttp pyvo requests
+      - run: pip install -q numpy pandas scipy scikit-learn==1.9.1 healpy pyarrow fsspec aiohttp pyvo requests fitsio
       - name: Scan (pushes partial results every 20 min)
-        env: {OMP_NUM_THREADS: "4", RSP_TOKEN: "${{ secrets.RSP_TOKEN }}"}
+        env: {OMP_NUM_THREADS: "4", SWEEP_KEEP: "16", RSP_TOKEN: "${{ secrets.RSP_TOKEN }}"}
         run: |
           git config user.name "survey-bot"; git config user.email "actions@users.noreply.github.com"
           B=sv/${{ inputs.adapter }}/${{ github.run_id }}-${{ matrix.job }}; git checkout -q -b $B
-          python surveys/scan_generic.py ${{ inputs.adapter }} ${{ matrix.job }} 18 ${{ inputs.tiles }} ${{ inputs.out }} > /tmp/log.txt 2>&1 &
+          CWOLA_MARGIN=0.0 DATASET=${{ inputs.dataset || 'south' }} python surveys/scan_generic.py ${{ inputs.adapter }} ${{ matrix.job }} 18 ${{ inputs.tiles }} ${{ inputs.out }} > /tmp/log.txt 2>&1 &
           P=$!
           T=0
           while kill -0 $P 2>/dev/null; do
