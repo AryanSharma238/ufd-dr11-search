@@ -1,0 +1,1 @@
+tile 8961: 311554 stars, 9155 windows, max z 4.73 (1810s)
