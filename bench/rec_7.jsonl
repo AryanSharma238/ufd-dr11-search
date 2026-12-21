@@ -1,2 +1,4 @@
 {"name": "carina_1_null", "survey": "euclid_dr1", "n": 36889, "z0.5": 0.0, "zd0.5": 0.0, "z1": 0.0, "zd1": 0.0, "z2": 0.0, "zd2": 0.0, "z4": 0.0, "z15": 0.0, "z30": 0.0, "zmax": 0.0, "sec": 10}
 {"name": "carina_1_null", "survey": "gaia_dr4", "n": 127493, "z6": 2.54, "z15": 0.83, "z30": 2.67, "zmax": 2.67, "sec": 31}
+{"name": "reticulum_2_null", "survey": "euclid_dr1", "n": 27868, "z0.5": 0.0, "zd0.5": 0.0, "z1": 0.0, "zd1": 0.0, "z2": 0.0, "zd2": 0.0, "z4": 0.0, "z15": 0.65, "z30": 4.86, "zmax": 4.86, "sec": 15}
+{"name": "reticulum_2_null", "survey": "gaia_dr4", "n": 28697, "z6": 1.54, "z15": 2.82, "z30": 1.84, "zmax": 2.82, "sec": 20}
