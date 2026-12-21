@@ -1,0 +1,14 @@
+tile 2996 skip: 0 stars
+tile 2868 skip: 0 stars
+tile 2867 skip: 0 stars
+tile 3108 skip: 0 stars
+tile 2981 skip: 0 stars
+tile 2853 skip: 0 stars
+tile 2980 skip: 0 stars
+tile 2852 skip: 0 stars
+tile 2851: 4262 stars, 4781 windows, max z 0.00 (1s)
+tile 10048: 162937 stars, 4781 windows, max z 7.93 (255s)
+tile 9920: 183215 stars, 4778 windows, max z 3.90 (199s)
+tile 10047: 173379 stars, 4778 windows, max z 3.52 (196s)
+tile 9792: 168534 stars, 4785 windows, max z 3.54 (214s)
+tile 9793: 168636 stars, 4785 windows, max z 3.44 (229s)
