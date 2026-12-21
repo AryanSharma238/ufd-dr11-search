@@ -1,0 +1,3 @@
+tile 5332: 78891 stars, 4783 windows, max z 5.21 (384s)
+tile 5331: 49214 stars, 4783 windows, max z 4.95 (283s)
+tile 5204: 38706 stars, 4789 windows, max z 4.38 (198s)
