@@ -1,0 +1,8 @@
+tile 6428: 890198 stars, 4786 windows, max z 29.89 (259s)
+tile 6427: 748418 stars, 4786 windows, max z 12.61 (226s)
+tile 6300: 791206 stars, 4785 windows, max z 30.33 (267s)
+tile 6558: 60043 stars, 4788 windows, max z 0.00 (77s)
+tile 6430: 1696 stars, 4786 windows, max z 0.00 (6s)
+tile 6429: 417355 stars, 4786 windows, max z 18.57 (67s)
+tile 6302: 202805 stars, 4785 windows, max z 1.67 (34s)
+tile 6303: 379915 stars, 4785 windows, max z 28.43 (68s)
