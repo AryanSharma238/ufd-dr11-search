@@ -1,3 +1,6 @@
 tile 3656: 200654 stars, 4759 windows, max z 9.80 (439s)
 tile 3657: 190166 stars, 4759 windows, max z 4.16 (304s)
 tile 3529: 181298 stars, 4754 windows, max z 3.52 (286s)
+tile 3528: 190776 stars, 4754 windows, max z 5.52 (307s)
+tile 3401: 187183 stars, 4784 windows, max z 4.26 (291s)
+tile 3655: 197497 stars, 4759 windows, max z 12.71 (451s)
