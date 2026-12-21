@@ -1,3 +1,7 @@
 tile 8158: 318647 stars, 4786 windows, max z 4.56 (397s)
 tile 8031: 325892 stars, 4784 windows, max z 5.54 (334s)
 tile 8285: 258141 stars, 4789 windows, max z 7.95 (362s)
+tile 8157: 277443 stars, 4786 windows, max z 4.93 (333s)
+tile 8156: 245820 stars, 4786 windows, max z 4.74 (331s)
+tile 8029: 262414 stars, 4784 windows, max z 3.70 (330s)
+tile 8030: 299025 stars, 4784 windows, max z 5.91 (334s)
