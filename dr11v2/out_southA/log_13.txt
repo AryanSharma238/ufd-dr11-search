@@ -1,2 +1,4 @@
 tile 11469: 472814 stars, 4778 windows, max z 10.83 (564s)
 tile 11468: 625946 stars, 4802 windows, max z 37.05 (554s)
+tile 11386: 421956 stars, 4775 windows, max z 9.00 (496s)
+tile 11387: 403467 stars, 4779 windows, max z 21.55 (495s)
