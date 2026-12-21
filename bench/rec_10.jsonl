@@ -1,0 +1,4 @@
+{"name": "centaurus_1_null", "survey": "dr11_cone", "n": 440903, "z1.5": 0.0, "zd1.5": 3.16, "z3": 0.0, "zd3": 5.44, "z6": 0.93, "z12": 1.52, "z15": 2.74, "z30": 6.25, "zmax": 6.25, "sec": 67}
+{"name": "centaurus_1_null", "survey": "gaia_dr4", "n": 188166, "z6": 1.39, "z15": 2.47, "z30": 1.43, "zmax": 2.47, "sec": 21}
+{"name": "sculptor_1_null", "survey": "dr11_cone", "n": 263011, "z1.5": 1.99, "zd1.5": 2.1, "z3": 2.3, "zd3": 2.52, "z6": 1.78, "z12": 1.98, "z15": 2.98, "z30": 13.99, "zmax": 13.99, "sec": 112}
+{"name": "sculptor_1_null", "survey": "gaia_dr4", "n": 29136, "z6": 2.51, "z15": 2.35, "z30": 4.04, "zmax": 4.04, "sec": 16}
