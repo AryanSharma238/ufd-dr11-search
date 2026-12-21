@@ -1,0 +1,1 @@
+tile 4100: 182266 stars, 9152 windows, max z 3.80 (929s)
