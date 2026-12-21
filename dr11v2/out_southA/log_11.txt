@@ -1,0 +1,2 @@
+tile 11282: 178242 stars, 4781 windows, max z 15.36 (503s)
+tile 11191: 187181 stars, 4721 windows, max z 12.14 (485s)
