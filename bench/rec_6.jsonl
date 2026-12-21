@@ -1,0 +1,6 @@
+{"name": "canes_venatici_1_null", "survey": "dr11_cone", "n": 173044, "z1.5": 1.91, "zd1.5": 1.55, "z3": 1.42, "zd3": 1.7, "z6": 3.19, "z12": 1.67, "z15": 1.35, "z30": 3.2, "zmax": 3.2, "sec": 74}
+{"name": "canes_venatici_1_null", "survey": "dr11_north", "n": 67560, "z1.5": 0.0, "zd1.5": 2.05, "z3": 1.4, "zd3": 1.83, "z6": 2.08, "z12": 3.64, "z15": 0.87, "z30": 5.1, "zmax": 5.1, "sec": 29}
+{"name": "canes_venatici_1_null", "survey": "gaia_dr4", "n": 23858, "z6": 2.08, "z15": 1.58, "z30": 4.14, "zmax": 4.14, "sec": 25}
+{"name": "pisces_2_null", "survey": "dr11_cone", "n": 198355, "z1.5": 1.74, "zd1.5": 0.06, "z3": 4.62, "zd3": 0.49, "z6": 1.32, "z12": 2.32, "z15": 2.76, "z30": 2.47, "zmax": 4.62, "sec": 78}
+{"name": "pisces_2_null", "survey": "rubin_dp2", "n": 126050, "z1": 0.0, "zd1": 0.98, "z2": 2.21, "zd2": 0.23, "z4": 0.35, "z8": 2.75, "z15": 3.68, "z30": 5.74, "zmax": 5.74, "sec": 54}
+{"name": "pisces_2_null", "survey": "gaia_dr4", "n": 33110, "z6": 1.66, "z15": 0.48, "z30": 2.27, "zmax": 2.27, "sec": 32}
