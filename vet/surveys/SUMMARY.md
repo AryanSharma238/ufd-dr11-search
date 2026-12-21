@@ -249,3 +249,6 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 - 06:15 UTC: added zh (split-half Hess-diagram test, ≥6' windows; CMD cells chosen on half the window stars, tested on the other half). Launched bench v6 (all surveys) + multi-offset nulls (dr11_cone, rubin_dp2). Cancelled slow v5 (rows kept).
 - 06:45 UTC: zh (split-half Hess) FAILED calibration — blank DR11 fields reach zh12 17, zh15 20, zh30 37; Rubin zh15 20. Ring-based expectations are not good enough at large scales (depth/galaxy-clustering structure). Channel abandoned; runs cancelled.
 - VERDICT: null-calibrated ceiling of this pipeline on the 45 known dwarfs = 39/45. Misses (Boötes IV, Draco III, Boötes III, Pisces II, Centaurus I, Phoenix III) are all faint, distant or very extended; every large-window statistic tried (CWoLa 30', Rubin-specific 30', split-half Hess) is matched by blank sky. 43/45 not reachable honestly with current data.
+
+### DR11 v2 blind re-search (improved pipeline), Dec 21
+- Phase A batch 1: 403 south tiles → 168 above null-calibrated limits → 150 after Abell/PGC filter → vetgen: 110 vetted (40 NERSC timeouts, re-queued). Pass G1–G5: v1 = NGC 7793 (galaxy), v3 = NGC 4147 (GC), v36 (29.594, −56.773). v36 CMD: excess only at g>23.5 and blue, not centrally concentrated (inner 2' density below 2–4') → faint unresolved background galaxies, NOT a dwarf. Batch 1 new dwarfs: 0.
