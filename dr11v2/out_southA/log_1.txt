@@ -34,3 +34,6 @@ tile 2795: 207863 stars, 4781 windows, max z 3.58 (300s)
 tile 2916 skip: 0 stars
 tile 2788 skip: 0 stars
 tile 6032: 296589 stars, 4785 windows, max z 14.48 (533s)
+tile 5904: 290736 stars, 4786 windows, max z 21.29 (476s)
+tile 5903: 275456 stars, 4786 windows, max z 10.77 (481s)
+tile 5776: 268520 stars, 4788 windows, max z 13.07 (507s)
