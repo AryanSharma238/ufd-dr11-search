@@ -1,1 +1,3 @@
 tile 5180: 198550 stars, 6135 windows, max z 6.43 (769s)
+tile 5053: 195994 stars, 6135 windows, max z 7.28 (712s)
+tile 5054: 191419 stars, 6135 windows, max z 21.44 (690s)
