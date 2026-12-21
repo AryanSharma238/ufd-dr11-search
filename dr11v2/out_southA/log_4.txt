@@ -1,0 +1,3 @@
+tile 5559: 260632 stars, 4781 windows, max z 28.70 (377s)
+tile 5560: 237405 stars, 4781 windows, max z 11.43 (312s)
+tile 5432: 234308 stars, 4783 windows, max z 28.46 (343s)
