@@ -1,0 +1,5 @@
+tile 9444: 649197 stars, 4781 windows, max z 14.61 (249s)
+tile 9443: 525278 stars, 4781 windows, max z 22.11 (212s)
+tile 9316: 599674 stars, 4789 windows, max z 21.18 (249s)
+tile 9445: 825080 stars, 4781 windows, max z 6.80 (218s)
+tile 9317: 776149 stars, 4789 windows, max z 16.59 (217s)
