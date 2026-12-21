@@ -1,0 +1,2 @@
+tile 3983: 199344 stars, 4789 windows, max z 7.28 (488s)
+tile 4237: 193824 stars, 4784 windows, max z 12.08 (454s)
