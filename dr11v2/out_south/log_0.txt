@@ -1,0 +1,1 @@
+tile 5968: 188487 stars, 6128 windows, max z 6.83 (1129s)
