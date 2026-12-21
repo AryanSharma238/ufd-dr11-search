@@ -1,2 +1,4 @@
 tile 6352: 170044 stars, 4786 windows, max z 4.84 (448s)
 tile 6351: 171341 stars, 4786 windows, max z 3.51 (448s)
+tile 6224: 173363 stars, 4785 windows, max z 3.84 (457s)
+tile 12042: 1121591 stars, 4770 windows, max z 9.27 (547s)
