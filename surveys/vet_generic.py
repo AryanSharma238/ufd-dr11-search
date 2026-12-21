@@ -66,7 +66,7 @@ def gaia_pm(ra, dec):
 rows = []
 RW0, R00, R10 = RW, R0, R1
 for _, c in C.iterrows():
-    if "scale" in C and pd.notna(c.get("scale")): RW = float(c.scale); R0, R1 = 2 * RW, min(5 * RW, 64)   # verify at the scale it was found
+    if "scale" in C and pd.notna(c.get("scale")): RW = abs(float(c.scale)); R0, R1 = 2 * RW, min(5 * RW, 64)   # verify at the scale it was found
     else: RW, R0, R1 = RW0, R00, R10
     o = dict(name=c.get("name", ""), ra=c.ra, dec=c.dec, z_scan=c.z, scale=RW)
     try:
