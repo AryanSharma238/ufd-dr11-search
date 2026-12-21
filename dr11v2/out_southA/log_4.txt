@@ -1,0 +1,3 @@
+tile 6087: 167676 stars, 4785 windows, max z 3.68 (382s)
+tile 6086: 166127 stars, 4785 windows, max z 6.23 (308s)
+tile 5959: 165328 stars, 4785 windows, max z 3.93 (310s)
