@@ -1,0 +1,1 @@
+tile 6864: 159341 stars, 6125 windows, max z 4.16 (1411s)
