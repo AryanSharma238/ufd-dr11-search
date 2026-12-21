@@ -68,6 +68,21 @@ for _, k in K.iloc[job::nj].iterrows():
                         sel = lambda ix: ix[(gr[ix] > -0.3) & (gr[ix] < 0.9)]
                         zd = max(zd, pz(len(sel(w)), len(sel(rr)) * A_))
                     row[f"zd{RW}"] = round(zd, 2)
+                if RW >= 6:   # split-half Hess test: pick CMD cells with excess in half A of window stars, test them on half B (template-free, honest p)
+                    Tb = BallTree(np.radians(np.c_[d.dec.values, ra_u]), metric="haversine"); m1 = d.m1.values; gr = (d.m1 - d.m2).values; zh = 0.0
+                    A_ = RW ** 2 / (R1s ** 2 - R0 ** 2); rng = np.random.default_rng(0)
+                    for a_, dd_ in grid:
+                        c = np.radians([[dd_, a_]]); w = Tb.query_radius(c, np.radians(RW / 60))[0]
+                        rr = np.setdiff1d(Tb.query_radius(c, np.radians(R1s / 60))[0], Tb.query_radius(c, np.radians(R0 / 60))[0])
+                        w, rr = cwola5._depth_cut(m1, d.e1.values, w, rr, 0.0)
+                        if len(w) < 20 or len(rr) < 50: continue
+                        lo, hi = np.nanpercentile(m1[rr], 1), np.nanmax(m1[rr]) + 1e-6
+                        bins = [np.arange(-0.6, 1.8, 0.15), np.linspace(lo, hi, 9)]
+                        H = lambda ix: np.histogram2d(gr[ix], m1[ix], bins=bins)[0]
+                        Hr = H(rr) * A_ / 2; h = rng.random(len(w)) < 0.5; Ha, Hb = H(w[h]), H(w[~h])
+                        cell = Ha > Hr + 2 * np.sqrt(Hr + 1)
+                        if cell.any(): zh = max(zh, pz(int(Hb[cell].sum()), float(Hr[cell].sum())))
+                    row[f"zh{RW}"] = round(zh, 2)
             row["zmax"] = max(v for kk, v in row.items() if kk.startswith("z") and kk != "zmax"); row["sec"] = int(time.time() - t0)
             import json; print(row, flush=True); open(out, "a").write(json.dumps(row) + "\n")
         except Exception as e: print(k["name"], sv, "ERR", repr(e)[:200], flush=True)
