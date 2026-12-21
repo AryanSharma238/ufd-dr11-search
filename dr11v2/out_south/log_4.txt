@@ -1,0 +1,1 @@
+tile 6468: 153409 stars, 6133 windows, max z 4.49 (1291s)
