@@ -1,0 +1,6 @@
+tile 5839: 191434 stars, 4786 windows, max z 4.18 (217s)
+tile 5712: 182926 stars, 4788 windows, max z 6.94 (206s)
+tile 5713: 139500 stars, 4788 windows, max z 3.73 (211s)
+tile 5585: 99161 stars, 4790 windows, max z 5.48 (147s)
+tile 5584: 142614 stars, 4790 windows, max z 9.15 (179s)
+tile 5457: 88383 stars, 4781 windows, max z 4.02 (170s)
