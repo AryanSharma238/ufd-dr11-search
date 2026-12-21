@@ -16,7 +16,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: pip install -q numpy pandas scipy scikit-learn==1.9.1 healpy pyarrow fsspec aiohttp
+      - run: pip install -q numpy pandas scipy scikit-learn==1.9.1 healpy pyarrow fsspec aiohttp fitsio
       - name: Clone LVDB (known-object catalogue)
         run: git clone -q --depth 1 https://github.com/apace7/local_volume_database /tmp/lvdb && mkdir -p lvdb && cp /tmp/lvdb/data/*.csv lvdb/
       - run: |
