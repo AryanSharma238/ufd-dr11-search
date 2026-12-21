@@ -1,0 +1,2 @@
+tile 6985: 172635 stars, 4789 windows, max z 5.11 (542s)
+tile 6986: 160548 stars, 4789 windows, max z 3.94 (496s)
