@@ -1,0 +1,1 @@
+tile 5180: 198550 stars, 6135 windows, max z 6.43 (769s)
