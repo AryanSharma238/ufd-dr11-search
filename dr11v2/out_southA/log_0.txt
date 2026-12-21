@@ -182,3 +182,48 @@ tile 3532: 192909 stars, 4754 windows, max z 3.92 (118s)
 tile 3405: 204195 stars, 4784 windows, max z 4.10 (120s)
 tile 3659: 180847 stars, 4759 windows, max z 10.07 (115s)
 tile 3531: 182848 stars, 4754 windows, max z 10.91 (120s)
+tile 3530: 184475 stars, 4754 windows, max z 3.93 (120s)
+tile 3403: 194599 stars, 4784 windows, max z 3.66 (119s)
+tile 3404: 198246 stars, 4784 windows, max z 3.98 (120s)
+tile 3276: 208469 stars, 4787 windows, max z 4.02 (121s)
+tile 3275: 208047 stars, 4787 windows, max z 4.04 (120s)
+tile 3148: 218268 stars, 4786 windows, max z 4.34 (147s)
+tile 3920: 12843 stars, 4789 windows, max z 3.54 (14s)
+tile 3792 skip: 0 stars
+tile 3791: 21689 stars, 4822 windows, max z 3.85 (6s)
+tile 3664 skip: 0 stars
+tile 3665 skip: 0 stars
+tile 3537 skip: 0 stars
+tile 3536 skip: 0 stars
+tile 3409 skip: 0 stars
+tile 3663: 30662 stars, 4759 windows, max z 2.95 (3s)
+tile 3535 skip: 0 stars
+tile 3534: 84459 stars, 4754 windows, max z 5.03 (45s)
+tile 3407: 26026 stars, 4784 windows, max z 4.05 (8s)
+tile 3408 skip: 0 stars
+tile 3280 skip: 0 stars
+tile 3279: 775 stars, 4787 windows, max z 0.00 (1s)
+tile 3152 skip: 0 stars
+tile 3410 skip: 0 stars
+tile 3282 skip: 0 stars
+tile 3281 skip: 0 stars
+tile 3154 skip: 0 stars
+tile 3155 skip: 0 stars
+tile 3027 skip: 0 stars
+tile 3026 skip: 0 stars
+tile 2899 skip: 0 stars
+tile 3153 skip: 0 stars
+tile 3025 skip: 0 stars
+tile 3024 skip: 0 stars
+tile 2897 skip: 0 stars
+tile 2898 skip: 0 stars
+tile 2770 skip: 0 stars
+tile 2769 skip: 0 stars
+tile 3406: 161072 stars, 4784 windows, max z 5.20 (121s)
+tile 3278: 93029 stars, 4787 windows, max z 5.35 (83s)
+tile 3277: 204518 stars, 4787 windows, max z 4.13 (122s)
+tile 3150: 113435 stars, 4786 windows, max z 6.13 (102s)
+tile 3151: 17821 stars, 4786 windows, max z 0.00 (2s)
+tile 3023 skip: 0 stars
+tile 3022: 20212 stars, 4782 windows, max z 0.00 (2s)
+tile 2895 skip: 0 stars
