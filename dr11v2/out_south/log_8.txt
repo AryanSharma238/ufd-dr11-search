@@ -1,0 +1,1 @@
+tile 5508: 217424 stars, 6123 windows, max z 5.41 (1638s)
