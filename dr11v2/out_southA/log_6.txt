@@ -1,2 +1,4 @@
 tile 6125: 308793 stars, 4785 windows, max z 5.11 (533s)
 tile 6124: 354620 stars, 4785 windows, max z 4.13 (509s)
+tile 5997: 323744 stars, 4785 windows, max z 6.34 (478s)
+tile 5998: 282012 stars, 4785 windows, max z 21.80 (474s)
