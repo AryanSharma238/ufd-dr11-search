@@ -1,1 +1,3 @@
 tile 10317: 166503 stars, 6100 windows, max z 4.98 (760s)
+tile 10318: 162030 stars, 6103 windows, max z 4.21 (741s)
+tile 10191: 160261 stars, 6099 windows, max z 3.88 (726s)
