@@ -237,3 +237,9 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 - 1034/1037 nside-32 tiles over Euclid DR1 wide (~2,750 deg²; 3 tiles still running at close), stars from the VIS mumax−mag locus to VIS 25.3, features VIS, VIS−Y, Y−J.
 - Known objects recovered without a template: Ret II, Ret III, Hor I, Hor II, Pictor I, Eri III, Eridanus I, AM 1, NGC 1851, Phoenix GC-3, LMC GC Reticulum, ESO 245-005, Holmberg I, UGC 6456, IKN, NGC 4236, DDO 82, KK77, DDO 165, F8D1-GC1.
 - Unknowns: 130 + 107 + 68 = 305 vetted with Euclid-native checks (point-source vs galaxy excess, profile, PGC galaxies); 15 passed star/galaxy/peak gates; all 15 failed the depth gate (window/ring median VIS error 1.2–3.4 vs 0.92–1.09 for real objects) = shallow-exposure mosaic patches. 0 new dwarfs or old star clusters.
+
+### Known-dwarf recovery benchmark (2026-12-20/21)
+- bench/recover.py: blind-equivalent (search grid of the dwarf's tile, centres within max(r_h, 1.5 step)), every survey (DR11 south/north via sweeps, Rubin, Euclid, Gaia DR4).
+- Fixes: (1) use DR11 wherever it covers (many dwarfs had only been tried in Gaia); (2) depth margin 0 (keep stars to 10σ); (3) DR11 no longer drops SGA-masked stars (bit 4096) — Hydra II 3.2→9.2, Centaurus I window had 661/780 stars SGA-flagged; (4) blue-star density channel (−0.3<g−r<0.9) for tiny dwarfs; (5) 15' windows.
+- Null control (bench_null.yml, blank fields 2° away): 37% of blank fields exceed z=5 somewhere, almost all via 30' windows (null max 24) and 12' windows (null max 7.3). Calibrated thresholds: 30' dropped; 12' 7.26; 15' 6.03; 3' 5.21; others 5.
+- Calibrated tally before v5: 38/45. Misses: Tucana V, Boötes IV, Draco III, Pisces II, Boötes III, Centaurus I, Phoenix III (several DR11 rows incomplete because NERSC downloads timed out). v5 rerun launched with retries.
