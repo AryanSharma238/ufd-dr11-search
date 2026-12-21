@@ -1,2 +1,4 @@
 {"name": "aquarius_2", "survey": "rubin_dp2", "n": 71372, "z1": 1.91, "zd1": 3.62, "z2": 2.75, "zd2": 6.22, "z4": 7.09, "z8": 7.16, "z15": 5.87, "zmax": 7.16, "sec": 37}
 {"name": "aquarius_2", "survey": "gaia_dr4", "n": 10876, "z6": 4.99, "z15": 4.71, "zmax": 4.99, "sec": 34}
+{"name": "eridanus_2", "survey": "euclid_dr1", "n": 27115, "z0.5": 1.95, "zd0.5": 8.25, "z1": 1.19, "zd1": 18.77, "z2": 6.91, "zd2": 31.66, "z4": 19.9, "z15": 23.55, "zmax": 31.66, "sec": 21}
+{"name": "eridanus_2", "survey": "gaia_dr4", "n": 7011, "z6": 6.48, "z15": 4.33, "zmax": 6.48, "sec": 22}
