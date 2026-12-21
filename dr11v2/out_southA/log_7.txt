@@ -1,0 +1,3 @@
+tile 6280: 252504 stars, 4785 windows, max z 7.25 (335s)
+tile 7052: 287325 stars, 4789 windows, max z 10.80 (367s)
+tile 6924: 293365 stars, 4783 windows, max z 6.23 (346s)
