@@ -1,0 +1,5 @@
+tile 11091: 180091 stars, 4785 windows, max z 4.39 (269s)
+tile 11090: 178731 stars, 4776 windows, max z 4.58 (213s)
+tile 10991: 176872 stars, 4780 windows, max z 3.97 (211s)
+tile 11184: 184067 stars, 4817 windows, max z 3.54 (258s)
+tile 11089: 179066 stars, 4773 windows, max z 4.07 (204s)
