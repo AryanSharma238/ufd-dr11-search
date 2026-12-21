@@ -1,0 +1,3 @@
+tile 8158: 318647 stars, 4786 windows, max z 4.56 (397s)
+tile 8031: 325892 stars, 4784 windows, max z 5.54 (334s)
+tile 8285: 258141 stars, 4789 windows, max z 7.95 (362s)
