@@ -1,1 +1,3 @@
 {"name": "delve_2", "survey": "gaia_dr4", "n": 12915, "z6": 1.52, "z15": 1.64, "zmax": 1.64, "sec": 15}
+{"name": "pisces_2", "survey": "rubin_dp2", "n": 13753, "z1": 0.0, "zd1": 1.65, "z2": 2.53, "zd2": 2.73, "z4": 0.44, "z8": 2.18, "z15": 2.05, "zmax": 2.73, "sec": 17}
+{"name": "pisces_2", "survey": "gaia_dr4", "n": 9771, "z6": 1.04, "z15": 1.31, "zmax": 1.31, "sec": 38}
