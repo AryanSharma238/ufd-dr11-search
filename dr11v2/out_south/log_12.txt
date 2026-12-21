@@ -1,0 +1,1 @@
+tile 10317: 166503 stars, 6100 windows, max z 4.98 (760s)
