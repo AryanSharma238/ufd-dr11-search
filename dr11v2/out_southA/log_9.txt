@@ -1,0 +1,5 @@
+tile 4099: 178696 stars, 4786 windows, max z 3.49 (237s)
+tile 4098: 179621 stars, 4786 windows, max z 3.57 (225s)
+tile 3971: 179719 stars, 4789 windows, max z 6.94 (192s)
+tile 4225: 179261 stars, 4784 windows, max z 37.05 (197s)
+tile 4097: 179931 stars, 4786 windows, max z 3.87 (195s)
