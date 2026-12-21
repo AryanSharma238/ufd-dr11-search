@@ -10,7 +10,7 @@ import cwola5
 def pz(n, mu): return float(norm.isf(np.clip(poisson.sf(n - 1, mu), 1e-300, 1))) if n > mu else 0.0
 job, nj, out = int(sys.argv[1]), int(sys.argv[2]), sys.argv[3]
 SURV = (sys.argv[4] if len(sys.argv) > 4 else os.environ.get("BENCH_SURV", "dr11_cone,dr11_north,rubin_dp2,euclid_dr1,gaia_dr4")).split(",")
-BIG = [(8, 15, 30, 60), (15, 30, 60, 120)]
+BIG = [(8, 15, 30, 60)]   # 30' windows dropped: blank fields reach z~24 there
 K = pd.read_csv(ROOT + "/bench/known45.csv")
 if os.environ.get("BENCH_NULL"):   # null control: same pipeline at blank fields 2 deg north/south of each dwarf
     K = K.copy(); K["dec"] = np.where(K.dec < 0, K.dec + 2.0, K.dec - 2.0); K["name"] = K["name"] + "_null"
@@ -30,7 +30,11 @@ for _, k in K.iloc[job::nj].iterrows():
                 os.environ["DATASET"] = "south"; A = importlib.import_module(sv)
             SC = list(getattr(A, 'SCALES', None) or [(A.STEP, A.RW, A.R0, A.R1)]) + BIG
             R1 = max(x[3] for x in SC) / 60
-            d = A.cone(k.ra, k.dec, min(rs + R1 + 0.1, 2.6))
+            for att in range(6):
+                try: d = A.cone(k.ra, k.dec, min(rs + R1 + 0.1, 2.6)); break
+                except Exception as e:
+                    if att == 5: raise
+                    print('retry', k['name'], sv, repr(e)[:80], flush=True); time.sleep(60 * (att + 1))
             if d is None or len(d) < 300: print(k["name"], sv, "no data", flush=True); continue
             d = d.reset_index(drop=True); ra_u = ((d.ra.values - k.ra + 180) % 360) - 180 + k.ra
             ex = getattr(A, "EXTRA", None)
