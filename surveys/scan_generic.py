@@ -34,8 +34,9 @@ for t in tiles:
             for dd in np.clip(np.arange(de0 - 1.5, de0 + 1.5, ST / 60), -89.99, 89.99):
                 for aa in np.arange(ra0 - 1.5 / cd, ra0 + 1.5 / cd, ST / 60 / max(np.cos(np.radians(dd)), 0.05)):
                     if hp.ang2pix(32, aa % 360, dd, lonlat=True) == t: grid.append((aa, dd))
-            Rk = scan(ra_u, d.dec.values, X, step=ST/60, rw=RW/60, r0=R0/60, r1=R1/60, centres=grid, g=d.m1.values, eg=d.e1.values)
-            pk = pd.DataFrame(Rk, columns=["ra", "dec", "z", "n_window"]); pk["scale"] = RW; parts.append(pk)
+            if str(RW) not in os.environ.get("DENS_ONLY", "").split(","):   # DENS_ONLY=1.5: skip CWoLa at that scale (density channel only; speed)
+                Rk = scan(ra_u, d.dec.values, X, step=ST/60, rw=RW/60, r0=R0/60, r1=R1/60, centres=grid, g=d.m1.values, eg=d.e1.values)
+                pk = pd.DataFrame(Rk, columns=["ra", "dec", "z", "n_window"]); pk["scale"] = RW; parts.append(pk)
             if RW <= 3 and not getattr(A, "EXTRA", None):   # blue-star density channel (benchmark fix); scale stored as -RW
                 Tb = BallTree(np.radians(np.c_[d.dec.values, ra_u]), metric="haversine"); gr = (d.m1 - d.m2).values; A_ = 1 / (64 - 9); rows = []
                 for a_, dd_ in grid:

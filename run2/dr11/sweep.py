@@ -36,14 +36,14 @@ def _ensure(name):
     with open(p + ".lock", "w") as lk:
         fcntl.flock(lk, fcntl.LOCK_EX)
         if not (os.path.exists(p) and os.path.exists(p + ".ok")):
-            for attempt in range(4):
+            for attempt in range(8):
                 try:
                     urllib.request.urlretrieve(BASE.format(reg=region()) + name, p + ".part")
                     if _sha(p + ".part") != sums[name]: raise IOError("checksum mismatch " + name)
                     os.replace(p + ".part", p); open(p + ".ok", "w").close(); break
                 except Exception:
-                    if attempt == 3: raise
-                    time.sleep(30)
+                    if attempt == 7: raise
+                    time.sleep(30 * (attempt + 1))
             fs = sorted((f for f in os.listdir(DIR) if f.endswith(".fits")), key=lambda f: os.path.getmtime(os.path.join(DIR, f)))
             for f in fs[:-KEEP]:
                 try: os.remove(os.path.join(DIR, f)); os.remove(os.path.join(DIR, f) + ".ok")
