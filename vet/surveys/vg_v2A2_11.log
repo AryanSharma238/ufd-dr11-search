@@ -1,0 +1,5 @@
+{'name': 'w11', 'ra': 26.08, 'dec': 19.17, 'z_scan': 13.67, 'scale': 6.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'w41', 'ra': 38.17, 'dec': 16.46, 'z_scan': 10.13, 'scale': 6.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'w71', 'ra': 37.51, 'dec': 18.01, 'z_scan': 8.14, 'scale': 6.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'w101', 'ra': 22.72, 'dec': 21.92, 'z_scan': 6.36, 'scale': 6.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'w131', 'ra': 223.39, 'dec': 22.72, 'z_scan': 5.58, 'scale': 6.0, 'error': "URLError(TimeoutError('timed out'))"}
