@@ -1,0 +1,1 @@
+tile 7832: 738767 stars, 4783 windows, max z 22.48 (1029s)
