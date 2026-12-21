@@ -1,1 +1,2 @@
 tile 5968: 188487 stars, 6128 windows, max z 6.83 (1129s)
+tile 5840: 177252 stars, 6130 windows, max z 8.46 (1003s)
