@@ -1,2 +1,6 @@
 tile 9806: 160499 stars, 4785 windows, max z 5.44 (407s)
 tile 10556: 163811 stars, 4781 windows, max z 3.77 (410s)
+tile 10437: 162184 stars, 4781 windows, max z 37.05 (386s)
+tile 10436: 164796 stars, 4780 windows, max z 12.06 (351s)
+tile 10313: 157485 stars, 4765 windows, max z 37.05 (358s)
+tile 10314: 158137 stars, 4763 windows, max z 3.95 (352s)
