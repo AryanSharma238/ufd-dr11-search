@@ -1,0 +1,2 @@
+name,ra,dec,z_scan,scale,z_star,n_win,exp_win,cov_win,cov_ring,local_frac_higher,ddepth,z_bright,G1,G2,G3,G4,G5,gaia_n_win,gaia_pm_z,gaia_pm_excess,G6_gaia_support,known,known_sep,ned_clusters,PASS
+v108,38.8693383696784,8.285538647081314,6.281628134343931,6.0,0.0,327,335.74492504124527,1.0,0.9908315565031982,0.9910714285714286,0.008962631225585938,0.0,False,False,True,False,True,36,-0.363250307516004,1.7142857142857144,False,galfa_dw3,471.27832087559153,,False
