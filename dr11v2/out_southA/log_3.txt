@@ -1,3 +1,7 @@
 tile 7624: 156248 stars, 4784 windows, max z 3.63 (387s)
 tile 7497: 155339 stars, 4786 windows, max z 3.34 (307s)
 tile 7751: 161536 stars, 4783 windows, max z 3.77 (344s)
+tile 7623: 156913 stars, 4784 windows, max z 4.65 (309s)
+tile 7622: 168086 stars, 4784 windows, max z 4.17 (309s)
+tile 7495: 168939 stars, 4786 windows, max z 4.15 (307s)
+tile 7496: 157430 stars, 4786 windows, max z 3.63 (307s)
