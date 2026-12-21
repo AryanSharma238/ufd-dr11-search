@@ -1,0 +1,2 @@
+tile 4786: 533027 stars, 4786 windows, max z 8.45 (540s)
+tile 5550: 593549 stars, 4781 windows, max z 9.81 (559s)
