@@ -1,0 +1,2 @@
+tile 6125: 308793 stars, 4785 windows, max z 5.11 (533s)
+tile 6124: 354620 stars, 4785 windows, max z 4.13 (509s)
