@@ -12,7 +12,15 @@ job, nj, out = int(sys.argv[1]), int(sys.argv[2]), sys.argv[3]
 SURV = (sys.argv[4] if len(sys.argv) > 4 else os.environ.get("BENCH_SURV", "dr11_cone,dr11_north,rubin_dp2,euclid_dr1,gaia_dr4")).split(",")
 BIG = [(8, 15, 30, 60)]   # 30' windows dropped: blank fields reach z~24 there
 K = pd.read_csv(ROOT + "/bench/known45.csv")
-if os.environ.get("BENCH_NULL"):   # null control: same pipeline at blank fields 2 deg north/south of each dwarf
+if os.environ.get("BENCH_NULL") == "multi":   # many blank fields per dwarf (ring of offsets at 1.2 and 2 deg) for per-survey calibration
+    rows = []
+    for _, k in K.iterrows():
+        for rad in (1.2, 2.0):
+            for i, th in enumerate(np.arange(8) * np.pi / 4):
+                q = k.copy(); q["dec"] = k.dec + rad * np.sin(th); q["ra"] = k.ra + rad * np.cos(th) / np.cos(np.radians(k.dec))
+                q["name"] = f"{k['name']}_null{rad}_{i}"; rows.append(q)
+    K = pd.DataFrame(rows).reset_index(drop=True)
+elif os.environ.get("BENCH_NULL"):   # null control: same pipeline at blank fields 2 deg north/south of each dwarf
     K = K.copy(); K["dec"] = np.where(K.dec < 0, K.dec + 2.0, K.dec - 2.0); K["name"] = K["name"] + "_null"
 done = set()
 for _, k in K.iloc[job::nj].iterrows():
