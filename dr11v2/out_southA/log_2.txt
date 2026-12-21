@@ -1,2 +1,5 @@
 tile 3983: 199344 stars, 4789 windows, max z 7.28 (488s)
 tile 4237: 193824 stars, 4784 windows, max z 12.08 (454s)
+tile 4109: 198980 stars, 4786 windows, max z 4.54 (434s)
+tile 4108: 173664 stars, 4786 windows, max z 9.32 (403s)
+tile 3981: 192910 stars, 4789 windows, max z 4.97 (427s)
