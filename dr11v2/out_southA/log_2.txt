@@ -4,3 +4,14 @@ tile 5422: 590413 stars, 4783 windows, max z 8.86 (472s)
 tile 5421: 199154 stars, 4783 windows, max z 18.52 (177s)
 tile 5294: 232227 stars, 4789 windows, max z 13.23 (88s)
 tile 5295: 606063 stars, 4789 windows, max z 4.80 (495s)
+tile 5167: 574105 stars, 4790 windows, max z 6.75 (503s)
+tile 5166: 243832 stars, 4790 windows, max z 10.82 (269s)
+tile 5039: 263266 stars, 4791 windows, max z 9.90 (187s)
+tile 5293: 1633 stars, 4789 windows, max z 0.00 (13s)
+tile 5165 skip: 0 stars
+tile 5164 skip: 0 stars
+tile 5037 skip: 0 stars
+tile 5038: 16052 stars, 4791 windows, max z 0.00 (7s)
+tile 4910: 14224 stars, 4787 windows, max z 0.00 (7s)
+tile 4909 skip: 0 stars
+tile 4782 skip: 0 stars
