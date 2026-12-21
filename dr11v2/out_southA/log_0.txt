@@ -124,3 +124,10 @@ tile 3412 skip: 0 stars
 tile 3284 skip: 0 stars
 tile 3283 skip: 0 stars
 tile 3156 skip: 0 stars
+tile 4940: 170858 stars, 4791 windows, max z 6.96 (292s)
+tile 4812: 171818 stars, 4787 windows, max z 6.06 (185s)
+tile 4811: 161377 stars, 4787 windows, max z 7.45 (182s)
+tile 4684: 167810 stars, 4786 windows, max z 16.36 (217s)
+tile 4685: 178947 stars, 4786 windows, max z 12.66 (185s)
+tile 4557: 180699 stars, 4784 windows, max z 11.88 (191s)
+tile 4556: 178835 stars, 4784 windows, max z 8.88 (183s)
