@@ -1,0 +1,4 @@
+tile 2998: 120420 stars, 6135 windows, max z 7.69 (107s)
+tile 2870: 70823 stars, 6121 windows, max z 9.49 (42s)
+tile 2869 skip: 0 stars
+tile 3000: 382427 stars, 6135 windows, max z 11.34 (586s)
