@@ -1,0 +1,2 @@
+tile 3178: 286913 stars, 4786 windows, max z 11.35 (520s)
+tile 3179: 280103 stars, 4786 windows, max z 9.48 (480s)
