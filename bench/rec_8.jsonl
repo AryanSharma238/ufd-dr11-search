@@ -1,1 +1,3 @@
 {"name": "carina_2_null", "survey": "gaia_dr4", "n": 244114, "z6": 1.61, "z15": 1.7, "z30": 2.47, "zmax": 2.47, "sec": 35}
+{"name": "reticulum_3_null", "survey": "euclid_dr1", "n": 30374, "z0.5": 0.0, "zd0.5": 1.43, "z1": 0.0, "zd1": 0.81, "z2": 3.03, "zd2": 1.36, "z4": 2.09, "z15": 2.09, "z30": 1.44, "zmax": 3.03, "sec": 23}
+{"name": "reticulum_3_null", "survey": "gaia_dr4", "n": 32894, "z6": 0.18, "z15": 2.75, "z30": 0.81, "zmax": 2.75, "sec": 30}
