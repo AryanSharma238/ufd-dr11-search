@@ -1,0 +1,5 @@
+tile 9232: 648704 stars, 4782 windows, max z 6.83 (277s)
+tile 9105: 641717 stars, 4786 windows, max z 8.76 (244s)
+tile 9106: 671829 stars, 4786 windows, max z 11.13 (221s)
+tile 8978: 707155 stars, 4787 windows, max z 10.70 (217s)
+tile 8977: 641368 stars, 4787 windows, max z 6.66 (211s)
