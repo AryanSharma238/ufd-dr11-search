@@ -1,3 +1,7 @@
 tile 2808: 190866 stars, 4781 windows, max z 7.38 (292s)
 tile 2807: 156656 stars, 4781 windows, max z 6.43 (284s)
 tile 2940: 164966 stars, 4789 windows, max z 10.56 (320s)
+tile 5389: 249833 stars, 4783 windows, max z 6.18 (356s)
+tile 5262: 245438 stars, 4789 windows, max z 8.44 (329s)
+tile 5263: 245292 stars, 4789 windows, max z 16.24 (305s)
+tile 5135: 243813 stars, 4790 windows, max z 7.83 (334s)
