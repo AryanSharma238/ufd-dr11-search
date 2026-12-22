@@ -1,0 +1,2 @@
+tile 4595: 174451 stars, 4784 windows, max z 4.40 (493s)
+tile 4594: 177534 stars, 4784 windows, max z 4.10 (480s)
