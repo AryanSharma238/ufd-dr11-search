@@ -1,0 +1,5 @@
+tile 6584: 229488 stars, 4788 windows, max z 8.04 (231s)
+tile 6456: 219461 stars, 4786 windows, max z 7.39 (211s)
+tile 6455: 233021 stars, 4786 windows, max z 14.31 (218s)
+tile 6328: 224243 stars, 4785 windows, max z 3.65 (218s)
+tile 7100: 204880 stars, 4789 windows, max z 4.53 (226s)
