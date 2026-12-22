@@ -1,0 +1,2 @@
+tile 10121: 784141 stars, 4781 windows, max z 4.88 (582s)
+tile 10122: 842216 stars, 4781 windows, max z 15.90 (559s)
