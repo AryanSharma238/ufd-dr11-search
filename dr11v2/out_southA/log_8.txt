@@ -1,0 +1,5 @@
+tile 9033: 145297 stars, 4786 windows, max z 4.00 (258s)
+tile 9034: 142750 stars, 4786 windows, max z 4.26 (224s)
+tile 8906: 146361 stars, 4787 windows, max z 4.24 (194s)
+tile 8905: 145092 stars, 4787 windows, max z 4.39 (191s)
+tile 8778: 145733 stars, 4784 windows, max z 3.42 (226s)
