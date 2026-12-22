@@ -1,0 +1,3 @@
+tile 4875: 217495 stars, 4787 windows, max z 6.18 (395s)
+tile 4748: 208977 stars, 4786 windows, max z 9.89 (415s)
+tile 4749: 209072 stars, 4786 windows, max z 4.97 (376s)
