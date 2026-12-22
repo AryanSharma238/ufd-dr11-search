@@ -1,0 +1,14 @@
+{'name': 'y51', 'ra': 15.48, 'dec': -70.12, 'z_scan': 23.33, 'scale': 3.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'y428', 'ra': 72.15, 'dec': -65.5, 'z_scan': 10.05, 'scale': 3.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'y879', 'ra': 274.65, 'dec': 33.5, 'z_scan': 7.43, 'scale': 3.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'y1545', 'ra': 28.87, 'dec': -72.97, 'z_scan': 5.76, 'scale': 3.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'y18', 'ra': 78.35, 'dec': -39.93, 'z_scan': 37.05, 'scale': 12.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'y53', 'ra': 15.16, 'dec': 9.69, 'z_scan': 31.06, 'scale': 12.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'y88', 'ra': 49.63, 'dec': -66.74, 'z_scan': 26.31, 'scale': 12.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'y121', 'ra': 75.93, 'dec': -63.35, 'z_scan': 16.96, 'scale': 6.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'x51', 'ra': 249.31, 'dec': -7.28, 'z_scan': 14.56, 'scale': 6.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'x163', 'ra': 331.87, 'dec': 12.55, 'z_scan': 9.21, 'scale': 6.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'x281', 'ra': 247.4, 'dec': -15.71, 'z_scan': 7.44, 'scale': 6.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'x396', 'ra': 243.56, 'dec': -13.35, 'z_scan': 8.92, 'scale': 12.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'x501', 'ra': 344.33, 'dec': 11.82, 'z_scan': 5.7, 'scale': 6.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'w36', 'ra': 27.88, 'dec': 19.27, 'z_scan': 10.6, 'scale': 6.0, 'error': "URLError(TimeoutError('timed out'))"}
