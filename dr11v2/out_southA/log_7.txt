@@ -1,0 +1,5 @@
+tile 6005: 185869 stars, 4785 windows, max z 10.23 (229s)
+tile 6006: 190596 stars, 4785 windows, max z 11.20 (199s)
+tile 5878: 194035 stars, 4786 windows, max z 14.16 (207s)
+tile 5877: 186144 stars, 4786 windows, max z 13.99 (197s)
+tile 5750: 188325 stars, 4788 windows, max z 26.32 (221s)
