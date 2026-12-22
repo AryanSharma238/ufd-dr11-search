@@ -1,0 +1,2 @@
+tile 9083: 316812 stars, 4786 windows, max z 5.01 (425s)
+tile 9337: 353798 stars, 4789 windows, max z 14.95 (406s)
