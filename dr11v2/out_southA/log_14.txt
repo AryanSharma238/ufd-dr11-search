@@ -1,0 +1,2 @@
+tile 8852: 849163 stars, 4784 windows, max z 15.04 (580s)
+tile 8853: 984356 stars, 4784 windows, max z 37.05 (546s)
