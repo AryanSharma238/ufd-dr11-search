@@ -16,3 +16,12 @@ tile 6188: 635342 stars, 4785 windows, max z 8.98 (321s)
 tile 6061: 685925 stars, 4785 windows, max z 7.46 (319s)
 tile 6062: 775716 stars, 4785 windows, max z 12.29 (334s)
 tile 5934: 724468 stars, 4786 windows, max z 5.91 (330s)
+tile 5933: 766261 stars, 4786 windows, max z 6.91 (332s)
+tile 5806: 781797 stars, 4788 windows, max z 5.32 (374s)
+tile 6570 skip: 219 stars
+tile 6442: 54709 stars, 4786 windows, max z 0.00 (9s)
+tile 6441 skip: 0 stars
+tile 6314: 1009 stars, 4785 windows, max z 0.00 (30s)
+tile 6315: 186582 stars, 4785 windows, max z 19.72 (19s)
+tile 6187: 313918 stars, 4785 windows, max z 13.83 (27s)
+tile 6186: 302138 stars, 4785 windows, max z 17.80 (116s)
