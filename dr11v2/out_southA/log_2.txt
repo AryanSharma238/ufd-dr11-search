@@ -1,0 +1,2 @@
+tile 9020: 205225 stars, 4787 windows, max z 4.35 (438s)
+tile 9019: 204386 stars, 4787 windows, max z 7.30 (441s)
