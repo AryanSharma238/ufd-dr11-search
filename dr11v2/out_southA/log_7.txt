@@ -1,0 +1,6 @@
+tile 4000: 751488 stars, 4789 windows, max z 7.89 (284s)
+tile 3872: 460355 stars, 4822 windows, max z 14.63 (146s)
+tile 3871: 742697 stars, 4822 windows, max z 5.57 (226s)
+tile 3744: 632849 stars, 4759 windows, max z 12.70 (245s)
+tile 3745: 206888 stars, 4759 windows, max z 22.78 (91s)
+tile 3617: 101002 stars, 4754 windows, max z 15.17 (10s)
