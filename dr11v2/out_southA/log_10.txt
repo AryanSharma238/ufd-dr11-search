@@ -1,2 +1,5 @@
 tile 9698: 353434 stars, 4793 windows, max z 11.77 (422s)
 tile 9571: 418085 stars, 4785 windows, max z 21.21 (423s)
+tile 9572: 563430 stars, 4785 windows, max z 14.98 (396s)
+tile 8047: 418207 stars, 4784 windows, max z 4.25 (451s)
+tile 8046: 578972 stars, 4784 windows, max z 4.09 (416s)
