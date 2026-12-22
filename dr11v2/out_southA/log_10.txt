@@ -1,0 +1,2 @@
+tile 9698: 353434 stars, 4793 windows, max z 11.77 (422s)
+tile 9571: 418085 stars, 4785 windows, max z 21.21 (423s)
