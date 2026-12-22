@@ -1,3 +1,6 @@
 tile 5656: 495924 stars, 4790 windows, max z 24.96 (429s)
 tile 5529: 509367 stars, 4781 windows, max z 6.58 (368s)
 tile 5783: 433470 stars, 4788 windows, max z 11.52 (392s)
+tile 5655: 443383 stars, 4790 windows, max z 23.46 (365s)
+tile 5654: 391147 stars, 4790 windows, max z 4.97 (364s)
+tile 5527: 408046 stars, 4781 windows, max z 11.15 (364s)
