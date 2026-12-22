@@ -1,0 +1,3 @@
+tile 4354: 179556 stars, 4786 windows, max z 8.41 (341s)
+tile 4353: 178697 stars, 4786 windows, max z 3.75 (295s)
+tile 4226: 175235 stars, 4784 windows, max z 14.92 (314s)
