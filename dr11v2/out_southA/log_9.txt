@@ -67,3 +67,7 @@ tile 3492 skip: 0 stars
 tile 3364 skip: 0 stars
 tile 3363 skip: 0 stars
 tile 3236 skip: 0 stars
+tile 5020: 685173 stars, 4791 windows, max z 5.74 (392s)
+tile 4892: 684343 stars, 4787 windows, max z 8.05 (355s)
+tile 4891: 604302 stars, 4787 windows, max z 8.95 (337s)
+tile 4764: 593216 stars, 4786 windows, max z 11.23 (364s)
