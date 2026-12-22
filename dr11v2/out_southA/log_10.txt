@@ -1,2 +1,4 @@
 tile 10333: 255190 stars, 4763 windows, max z 4.26 (555s)
 tile 10334: 274766 stars, 4765 windows, max z 4.10 (520s)
+tile 10207: 272663 stars, 4768 windows, max z 4.10 (512s)
+tile 10206: 255855 stars, 4770 windows, max z 4.08 (499s)
