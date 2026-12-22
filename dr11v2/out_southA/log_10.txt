@@ -1,0 +1,2 @@
+tile 8530: 146275 stars, 4759 windows, max z 4.56 (435s)
+tile 8402: 151220 stars, 4822 windows, max z 15.92 (402s)
