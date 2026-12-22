@@ -1,3 +1,6 @@
 tile 6607: 171007 stars, 4790 windows, max z 3.59 (365s)
 tile 6606: 173369 stars, 4790 windows, max z 3.78 (344s)
 tile 6479: 172057 stars, 4788 windows, max z 3.92 (304s)
+tile 6480: 170185 stars, 4788 windows, max z 7.60 (301s)
+tile 11828: 677371 stars, 4796 windows, max z 6.36 (397s)
+tile 11829: 806714 stars, 4779 windows, max z 7.04 (351s)
