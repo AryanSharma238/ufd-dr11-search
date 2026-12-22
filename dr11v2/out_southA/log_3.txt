@@ -1,0 +1,3 @@
+tile 5836: 186335 stars, 4786 windows, max z 4.19 (346s)
+tile 5835: 178352 stars, 4786 windows, max z 4.51 (303s)
+tile 5708: 179690 stars, 4788 windows, max z 3.72 (338s)
