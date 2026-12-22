@@ -1,2 +1,4 @@
 tile 6513: 235388 stars, 4788 windows, max z 14.29 (517s)
 tile 6767: 292437 stars, 4781 windows, max z 4.85 (535s)
+tile 6639: 271227 stars, 4790 windows, max z 4.68 (478s)
+tile 6638: 297986 stars, 4790 windows, max z 3.86 (479s)
