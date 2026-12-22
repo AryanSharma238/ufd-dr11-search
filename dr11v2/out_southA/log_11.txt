@@ -1,0 +1,3 @@
+tile 9336: 372613 stars, 4789 windows, max z 5.33 (401s)
+tile 9594: 387430 stars, 4785 windows, max z 23.88 (359s)
+tile 9466: 354404 stars, 4781 windows, max z 32.69 (319s)
