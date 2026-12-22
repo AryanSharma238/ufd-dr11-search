@@ -1,0 +1,3 @@
+tile 4424: 172774 stars, 4783 windows, max z 23.53 (393s)
+tile 4296: 179092 stars, 4786 windows, max z 15.02 (396s)
+tile 4295: 172150 stars, 4786 windows, max z 11.92 (393s)
