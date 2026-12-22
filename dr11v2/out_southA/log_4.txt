@@ -1,0 +1,2 @@
+tile 5099: 319593 stars, 4790 windows, max z 4.78 (591s)
+tile 5098: 362823 stars, 4790 windows, max z 3.93 (590s)
