@@ -1,2 +1,4 @@
 tile 10121: 784141 stars, 4781 windows, max z 4.88 (582s)
 tile 10122: 842216 stars, 4781 windows, max z 15.90 (559s)
+tile 9994: 774310 stars, 4778 windows, max z 21.55 (518s)
+tile 9993: 718520 stars, 4778 windows, max z 13.37 (511s)
