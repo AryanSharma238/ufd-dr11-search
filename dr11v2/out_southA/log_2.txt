@@ -1,2 +1,5 @@
 tile 9020: 205225 stars, 4787 windows, max z 4.35 (438s)
 tile 9019: 204386 stars, 4787 windows, max z 7.30 (441s)
+tile 8892: 217494 stars, 4784 windows, max z 3.96 (454s)
+tile 8893: 213316 stars, 4784 windows, max z 3.54 (436s)
+tile 8765: 214258 stars, 4754 windows, max z 3.58 (452s)
