@@ -1,0 +1,2 @@
+tile 6513: 235388 stars, 4788 windows, max z 14.29 (517s)
+tile 6767: 292437 stars, 4781 windows, max z 4.85 (535s)
