@@ -1,3 +1,7 @@
 tile 4354: 179556 stars, 4786 windows, max z 8.41 (341s)
 tile 4353: 178697 stars, 4786 windows, max z 3.75 (295s)
 tile 4226: 175235 stars, 4784 windows, max z 14.92 (314s)
+tile 4227: 180504 stars, 4784 windows, max z 3.75 (316s)
+tile 3200: 172767 stars, 4786 windows, max z 3.35 (331s)
+tile 3458: 171983 stars, 4784 windows, max z 4.06 (300s)
+tile 3330: 166817 stars, 4787 windows, max z 4.51 (291s)
