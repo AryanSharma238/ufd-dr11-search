@@ -1,3 +1,8 @@
 tile 3445: 174236 stars, 4784 windows, max z 4.75 (326s)
 tile 3699: 183073 stars, 4759 windows, max z 3.85 (310s)
 tile 3571: 188643 stars, 4754 windows, max z 3.39 (292s)
+tile 3570: 186670 stars, 4754 windows, max z 4.70 (311s)
+tile 3443: 190779 stars, 4784 windows, max z 4.62 (297s)
+tile 3444: 183052 stars, 4784 windows, max z 4.62 (296s)
+tile 3316: 187229 stars, 4787 windows, max z 3.52 (298s)
+tile 3315: 193760 stars, 4787 windows, max z 3.72 (298s)
