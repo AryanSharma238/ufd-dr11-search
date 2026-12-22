@@ -1,0 +1,2 @@
+tile 5043: 421650 stars, 4791 windows, max z 9.00 (464s)
+tile 5297: 504907 stars, 4789 windows, max z 8.14 (445s)
