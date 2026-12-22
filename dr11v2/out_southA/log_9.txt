@@ -40,3 +40,8 @@ tile 4767: 935203 stars, 4786 windows, max z 11.22 (362s)
 tile 4639: 949004 stars, 4784 windows, max z 6.41 (369s)
 tile 4638: 921319 stars, 4784 windows, max z 7.00 (375s)
 tile 4511: 928736 stars, 4783 windows, max z 5.97 (377s)
+tile 4512: 713975 stars, 4783 windows, max z 10.18 (371s)
+tile 4384: 490857 stars, 4786 windows, max z 15.83 (229s)
+tile 4383: 910282 stars, 4786 windows, max z 5.68 (366s)
+tile 4256: 830615 stars, 4784 windows, max z 9.33 (394s)
+tile 4514 skip: 0 stars
