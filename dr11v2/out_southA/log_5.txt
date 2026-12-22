@@ -1,0 +1,3 @@
+tile 7156: 225959 stars, 4790 windows, max z 3.42 (335s)
+tile 7029: 216528 stars, 4789 windows, max z 12.08 (328s)
+tile 7030: 206790 stars, 4789 windows, max z 12.25 (307s)
