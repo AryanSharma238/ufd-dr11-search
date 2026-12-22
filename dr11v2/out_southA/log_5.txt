@@ -1,0 +1,3 @@
+tile 7041: 222722 stars, 4789 windows, max z 6.49 (365s)
+tile 7042: 225541 stars, 4789 windows, max z 19.31 (310s)
+tile 6914: 225280 stars, 4783 windows, max z 37.05 (335s)
