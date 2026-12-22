@@ -1,3 +1,7 @@
 tile 6621: 138627 stars, 4790 windows, max z 19.58 (214s)
 tile 6620: 264902 stars, 4790 windows, max z 28.21 (341s)
 tile 6493: 236430 stars, 4788 windows, max z 16.67 (315s)
+tile 6747: 248047 stars, 4781 windows, max z 32.42 (341s)
+tile 6619: 265706 stars, 4790 windows, max z 5.78 (316s)
+tile 6618: 239018 stars, 4790 windows, max z 37.05 (315s)
+tile 6491: 261336 stars, 4788 windows, max z 31.18 (320s)
