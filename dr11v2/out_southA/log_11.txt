@@ -1,0 +1,2 @@
+tile 8018: 154026 stars, 4784 windows, max z 3.75 (514s)
+tile 7890: 160990 stars, 4786 windows, max z 3.63 (489s)
