@@ -1,3 +1,7 @@
 tile 7041: 222722 stars, 4789 windows, max z 6.49 (365s)
 tile 7042: 225541 stars, 4789 windows, max z 19.31 (310s)
 tile 6914: 225280 stars, 4783 windows, max z 37.05 (335s)
+tile 6913: 224232 stars, 4783 windows, max z 4.87 (312s)
+tile 6786: 219613 stars, 4781 windows, max z 9.72 (312s)
+tile 7550: 210168 stars, 4786 windows, max z 15.15 (364s)
+tile 6922: 266602 stars, 4783 windows, max z 8.38 (364s)
