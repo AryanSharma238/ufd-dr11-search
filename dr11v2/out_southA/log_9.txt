@@ -1,3 +1,7 @@
 tile 10690: 251170 stars, 4773 windows, max z 3.72 (377s)
 tile 10575: 251788 stars, 4772 windows, max z 4.05 (357s)
 tile 10800: 250167 stars, 4777 windows, max z 3.88 (356s)
+tile 10689: 242675 stars, 4778 windows, max z 4.49 (327s)
+tile 10688: 236280 stars, 4777 windows, max z 4.93 (325s)
+tile 10573: 231003 stars, 4775 windows, max z 3.90 (338s)
+tile 10574: 236337 stars, 4774 windows, max z 3.88 (325s)
