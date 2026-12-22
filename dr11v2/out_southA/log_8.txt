@@ -36,3 +36,13 @@ tile 2813: 160426 stars, 4781 windows, max z 10.24 (256s)
 tile 2944: 179081 stars, 4789 windows, max z 12.87 (292s)
 tile 2816: 165274 stars, 4781 windows, max z 6.91 (272s)
 tile 2815: 164004 stars, 4781 windows, max z 5.64 (273s)
+tile 8869: 476670 stars, 4784 windows, max z 28.51 (230s)
+tile 8741 skip: 0 stars
+tile 8614 skip: 0 stars
+tile 8486 skip: 0 stars
+tile 8485 skip: 0 stars
+tile 8358 skip: 0 stars
+tile 8359: 1646 stars, 4789 windows, max z 0.00 (57s)
+tile 8231: 334478 stars, 4786 windows, max z 13.31 (74s)
+tile 8230: 144531 stars, 4786 windows, max z 0.00 (68s)
+tile 8103: 699699 stars, 4784 windows, max z 27.61 (135s)
