@@ -1,2 +1,4 @@
 tile 6075: 192631 stars, 4785 windows, max z 4.44 (519s)
 tile 6329: 215400 stars, 4785 windows, max z 3.47 (494s)
+tile 6201: 209595 stars, 4785 windows, max z 4.66 (462s)
+tile 6200: 218809 stars, 4785 windows, max z 3.59 (467s)
