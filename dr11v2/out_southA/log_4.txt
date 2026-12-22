@@ -1,0 +1,3 @@
+tile 6621: 138627 stars, 4790 windows, max z 19.58 (214s)
+tile 6620: 264902 stars, 4790 windows, max z 28.21 (341s)
+tile 6493: 236430 stars, 4788 windows, max z 16.67 (315s)
