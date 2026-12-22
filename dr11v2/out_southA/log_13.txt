@@ -1,0 +1,3 @@
+tile 8838: 345500 stars, 4784 windows, max z 10.56 (365s)
+tile 9096: 421111 stars, 4786 windows, max z 30.44 (389s)
+tile 8968: 388141 stars, 4787 windows, max z 4.83 (313s)
