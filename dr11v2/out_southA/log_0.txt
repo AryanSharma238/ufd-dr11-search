@@ -1,0 +1,3 @@
+tile 5743: 244023 stars, 4788 windows, max z 14.49 (357s)
+tile 5615: 223343 stars, 4790 windows, max z 17.70 (331s)
+tile 5614: 244123 stars, 4790 windows, max z 4.06 (311s)
