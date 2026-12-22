@@ -1,0 +1,3 @@
+tile 10690: 251170 stars, 4773 windows, max z 3.72 (377s)
+tile 10575: 251788 stars, 4772 windows, max z 4.05 (357s)
+tile 10800: 250167 stars, 4777 windows, max z 3.88 (356s)
