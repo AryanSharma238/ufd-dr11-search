@@ -11,3 +11,7 @@ tile 5281: 770522 stars, 4789 windows, max z 18.51 (147s)
 tile 5152: 430484 stars, 4790 windows, max z 37.05 (228s)
 tile 5025: 111462 stars, 4791 windows, max z 0.06 (15s)
 tile 4897 skip: 0 stars
+tile 4770 skip: 0 stars
+tile 5534: 886891 stars, 4781 windows, max z 15.60 (346s)
+tile 5406: 890222 stars, 4783 windows, max z 20.58 (338s)
+tile 5405: 810477 stars, 4783 windows, max z 8.86 (343s)
