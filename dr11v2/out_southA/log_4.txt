@@ -1,2 +1,4 @@
 tile 5099: 319593 stars, 4790 windows, max z 4.78 (591s)
 tile 5098: 362823 stars, 4790 windows, max z 3.93 (590s)
+tile 4971: 327050 stars, 4791 windows, max z 5.58 (567s)
+tile 5225: 371072 stars, 4789 windows, max z 7.53 (582s)
