@@ -1,3 +1,6 @@
 tile 11827: 614609 stars, 4784 windows, max z 9.33 (368s)
 tile 11765: 697649 stars, 4787 windows, max z 6.54 (372s)
 tile 11764: 628708 stars, 4784 windows, max z 7.80 (359s)
+tile 11698: 656376 stars, 4787 windows, max z 5.57 (333s)
+tile 11699: 802378 stars, 4779 windows, max z 11.99 (342s)
+tile 11629: 992312 stars, 4779 windows, max z 7.16 (370s)
