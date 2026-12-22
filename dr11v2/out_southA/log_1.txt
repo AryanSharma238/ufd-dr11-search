@@ -1,3 +1,6 @@
 tile 4875: 217495 stars, 4787 windows, max z 6.18 (395s)
 tile 4748: 208977 stars, 4786 windows, max z 9.89 (415s)
 tile 4749: 209072 stars, 4786 windows, max z 4.97 (376s)
+tile 4621: 201129 stars, 4784 windows, max z 6.77 (397s)
+tile 4620: 201347 stars, 4784 windows, max z 8.59 (373s)
+tile 4493: 199307 stars, 4783 windows, max z 11.40 (375s)
