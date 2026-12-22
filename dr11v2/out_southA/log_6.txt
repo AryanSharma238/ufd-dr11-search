@@ -1,2 +1,5 @@
 tile 8960: 288872 stars, 4787 windows, max z 32.06 (497s)
 tile 8959: 284104 stars, 4787 windows, max z 8.28 (442s)
+tile 8832: 300118 stars, 4784 windows, max z 5.15 (502s)
+tile 8833: 299764 stars, 4784 windows, max z 4.43 (494s)
+tile 8705: 290461 stars, 4754 windows, max z 4.02 (465s)
