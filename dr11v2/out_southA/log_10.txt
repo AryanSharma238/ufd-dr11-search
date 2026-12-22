@@ -1,2 +1,6 @@
 tile 8530: 146275 stars, 4759 windows, max z 4.56 (435s)
 tile 8402: 151220 stars, 4822 windows, max z 15.92 (402s)
+tile 8401: 144186 stars, 4822 windows, max z 4.02 (368s)
+tile 8274: 146989 stars, 4789 windows, max z 10.65 (371s)
+tile 8275: 153696 stars, 4789 windows, max z 5.64 (414s)
+tile 8147: 157138 stars, 4786 windows, max z 37.05 (370s)
