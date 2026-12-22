@@ -1,0 +1,3 @@
+tile 6405: 236443 stars, 4786 windows, max z 17.76 (335s)
+tile 6278: 245775 stars, 4785 windows, max z 4.35 (334s)
+tile 6279: 244984 stars, 4785 windows, max z 5.13 (338s)
