@@ -1,0 +1,2 @@
+tile 9111: 1476749 stars, 4786 windows, max z 31.21 (465s)
+tile 9365: 1441526 stars, 4789 windows, max z 10.01 (403s)
