@@ -1,0 +1,6 @@
+tile 3268: 220933 stars, 4787 windows, max z 8.21 (191s)
+tile 3267: 226023 stars, 4787 windows, max z 13.97 (202s)
+tile 3140: 227908 stars, 4786 windows, max z 7.34 (148s)
+tile 5052: 205841 stars, 4791 windows, max z 6.34 (236s)
+tile 4924: 204111 stars, 4787 windows, max z 5.23 (195s)
+tile 4923: 212660 stars, 4787 windows, max z 13.21 (195s)
