@@ -1,3 +1,7 @@
 tile 4970: 375597 stars, 4791 windows, max z 4.04 (373s)
 tile 4842: 340186 stars, 4787 windows, max z 3.51 (334s)
 tile 4841: 374904 stars, 4787 windows, max z 4.36 (360s)
+tile 4714: 353049 stars, 4786 windows, max z 4.71 (358s)
+tile 4968: 400709 stars, 4791 windows, max z 4.75 (320s)
+tile 4840: 366909 stars, 4787 windows, max z 4.32 (315s)
+tile 4839: 416622 stars, 4787 windows, max z 4.39 (334s)
