@@ -1,0 +1,3 @@
+tile 6572: 809597 stars, 4788 windows, max z 8.69 (410s)
+tile 6444: 844802 stars, 4786 windows, max z 5.28 (335s)
+tile 6443: 480053 stars, 4786 windows, max z 14.09 (241s)
