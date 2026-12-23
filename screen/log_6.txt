@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/runner/work/ufd-dr11-search/ufd-dr11-search/screen/screen.py", line 7, in <module>
+    C = pd.read_csv(CF); C['cell'] = [sweep.fname(r.ra, r.dec) for r in C.itertuples()]
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/ufd-dr11-search/ufd-dr11-search/run2/dr11/sweep.py", line 13, in fname
+    return f"sweep-{ra0:03d}{s(dec0)}-{ra0+5:03d}{s(dec0+5)}.fits"
+                   ^^^^^^^^^
+ValueError: Unknown format code 'd' for object of type 'float'
