@@ -1,0 +1,40 @@
+cell sweep-000m035-005m030.fits done 1
+cell sweep-005p020-010p025.fits done 8
+cell sweep-015p010-020p015.fits done 8
+cell sweep-025m070-030m065.fits done 1
+cell sweep-035p010-040p015.fits done 1
+cell sweep-050m075-055m070.fits done 4
+cell sweep-065m010-070m005.fits done 1
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/screen/screen.py:24: RuntimeWarning: divide by zero encountered in divide
+  g = 22.5 - 2.5 * np.log10(np.clip(a['FLUX_G'] / a['MW_TRANSMISSION_G'], 1e-9, None))
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/screen/screen.py:24: RuntimeWarning: overflow encountered in divide
+  g = 22.5 - 2.5 * np.log10(np.clip(a['FLUX_G'] / a['MW_TRANSMISSION_G'], 1e-9, None))
+/home/runner/work/ufd-dr11-search/ufd-dr11-search/screen/screen.py:24: RuntimeWarning: invalid value encountered in divide
+  g = 22.5 - 2.5 * np.log10(np.clip(a['FLUX_G'] / a['MW_TRANSMISSION_G'], 1e-9, None))
+cell sweep-080m010-085m005.fits done 15
+cell sweep-110p020-115p025.fits done 1
+cell sweep-130m015-135m010.fits done 2
+cell sweep-140m005-145p000.fits done 11
+cell sweep-150m020-155m015.fits done 1
+cell sweep-160m035-165m030.fits done 22
+cell sweep-170m035-175m030.fits done 1
+cell sweep-175p030-180p035.fits done 4
+cell sweep-185m040-190m035.fits done 3
+cell sweep-190p005-195p010.fits done 1
+cell sweep-195p025-200p030.fits done 3
+cell sweep-205p005-210p010.fits done 1
+cell sweep-215m030-220m025.fits done 4
+cell sweep-220p010-225p015.fits done 9
+cell sweep-230m005-235p000.fits done 9
+cell sweep-235p000-240p005.fits done 7
+cell sweep-240p025-245p030.fits done 10
+cell sweep-250p005-255p010.fits done 29
+cell sweep-260p015-265p020.fits done 6
+cell sweep-280m055-285m050.fits done 4
+cell sweep-295m025-300m020.fits done 5
+cell sweep-310m050-315m045.fits done 1
+cell sweep-320p010-325p015.fits done 15
+cell sweep-330p010-335p015.fits done 7
+cell sweep-340m025-345m020.fits done 1
+cell sweep-345p015-350p020.fits done 13
+cell sweep-355p010-360p015.fits done 10
