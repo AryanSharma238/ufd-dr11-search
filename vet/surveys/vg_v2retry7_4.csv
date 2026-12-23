@@ -1,0 +1,2 @@
+name,ra,dec,z_scan,scale,z_star,n_win,exp_win,cov_win,cov_ring,local_frac_higher,ddepth,z_bright,G1,G2,G3,G4,G5,gaia_n_win,gaia_pm_z,gaia_pm_excess,G6_gaia_support,known,known_sep,ned_clusters,PASS
+retry6_A9_n469,314.6466224459351,-48.60239032663067,5.276813362463639,6.0,0.14295019579789314,761,756.731051962788,0.9800995024875622,0.9775491113189897,0.4375,-0.027708053588867188,0.17515104631864975,False,False,True,False,True,198,-1.6977643930643624,2.7142857142857144,False,kim_2,182.7882165409846,SFCG 187; [TDW2021] Peak 21,False
