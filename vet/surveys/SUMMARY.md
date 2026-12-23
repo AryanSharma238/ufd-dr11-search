@@ -290,3 +290,9 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 - z9 (Orion dust, E(B-V)=0.46), g66 (all colours, 3.7% of random windows as high), n1584 (Oph dust E(B-V)=1.1, 20%) rejected.
 - n1181 (241.730,-20.476; z=5.3, E(B-V)=0.33): 2.2x in sweeps, visible in cutout, but Gaia DR3 G<20.5 only 57 vs 44 and no proper-motion clump (75% of random windows as clumped). Unconfirmed, likely extinction structure.
 - Batch 7: 283 new positions; vetting 128 (cands_A7p.csv, tag v2A7).
+
+### DR11 v2 south: batch 6+7 verdicts (2026-12-23 ~06:55 UTC)
+- A6p: 113/170 read; A7p: 89/128 read. 118 unread (incl. 22 from retry3) -> cands_retry4.csv (tag v2retry4, queued).
+- New passes n1377, n1383, n1250, n698 (Sco/Oph, b=20-30): excess in red and blue alike (1.35-1.8x), n698 galaxies 2x. No satellite; likely extinction/depth structure.
+- Scan: 5301/7443, 2142 left. Run 51177529052: 11 shards hit time limit, 1 lost its runner, 6 still running.
+- Batch 8: 111 new positions, all being vetted (tag v2A8).
