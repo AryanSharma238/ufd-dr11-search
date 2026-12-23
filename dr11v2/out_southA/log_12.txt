@@ -1,0 +1,3 @@
+tile 11602: 225661 stars, 4781 windows, max z 8.27 (385s)
+tile 11603: 223702 stars, 4782 windows, max z 3.98 (341s)
+tile 11527: 215542 stars, 4781 windows, max z 5.17 (315s)
