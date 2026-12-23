@@ -1,3 +1,7 @@
 tile 9314: 379316 stars, 4789 windows, max z 9.47 (369s)
 tile 9315: 480820 stars, 4789 windows, max z 22.49 (360s)
 tile 9187: 565631 stars, 4782 windows, max z 25.20 (338s)
+tile 9186: 432918 stars, 4782 windows, max z 14.70 (338s)
+tile 9059: 507257 stars, 4786 windows, max z 11.86 (338s)
+tile 9313: 354030 stars, 4789 windows, max z 4.19 (333s)
+tile 9185: 375617 stars, 4782 windows, max z 4.64 (325s)
