@@ -1,2 +1,5 @@
 tile 7120: 161003 stars, 4790 windows, max z 3.80 (559s)
 tile 6993: 155753 stars, 4789 windows, max z 7.30 (446s)
+tile 6994: 154331 stars, 4789 windows, max z 7.50 (409s)
+tile 6866: 156850 stars, 4783 windows, max z 11.48 (441s)
+tile 6865: 153430 stars, 4783 windows, max z 4.15 (409s)
