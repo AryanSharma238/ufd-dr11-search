@@ -1,0 +1,5 @@
+tile 8855: 1034385 stars, 4784 windows, max z 37.05 (332s)
+tile 8727: 684243 stars, 4754 windows, max z 37.01 (200s)
+tile 8726: 1116932 stars, 4754 windows, max z 37.05 (236s)
+tile 8599: 987616 stars, 4759 windows, max z 37.05 (230s)
+tile 8600: 621225 stars, 4759 windows, max z 37.05 (184s)
