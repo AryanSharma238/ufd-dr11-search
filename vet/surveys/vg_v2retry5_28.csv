@@ -1,0 +1,2 @@
+name,ra,dec,z_scan,scale,z_star,n_win,exp_win,cov_win,cov_ring,local_frac_higher,ddepth,z_bright,G1,G2,G3,G4,G5,gaia_n_win,gaia_pm_z,gaia_pm_excess,G6_gaia_support,known,known_sep,ned_clusters,PASS
+A8_n218,224.09974737782963,-0.8937484371410802,9.353175401241938,6.0,0.0,692,707.6894854755839,0.9901746724890829,0.9905425067553522,0.9910714285714286,-0.00885009765625,0.5208188093781856,False,False,True,False,True,121,0.4170840712971053,3.428571428571429,False,palomar_05,298.7708645646292,,False
