@@ -1,0 +1,2 @@
+tile 9765: 1753754 stars, 4793 windows, max z 37.05 (438s)
+tile 9764: 1409441 stars, 4793 windows, max z 26.63 (409s)
