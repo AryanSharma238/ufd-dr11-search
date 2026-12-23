@@ -57,3 +57,6 @@ tile 8870 skip: 0 stars
 tile 9128: 1521976 stars, 4786 windows, max z 17.16 (365s)
 tile 9000: 1264837 stars, 4787 windows, max z 8.50 (336s)
 tile 8999: 1109308 stars, 4787 windows, max z 19.13 (331s)
+tile 8872: 1190305 stars, 4784 windows, max z 11.86 (368s)
+tile 8873: 1115332 stars, 4784 windows, max z 8.92 (348s)
+tile 8745: 1027546 stars, 4754 windows, max z 5.93 (344s)
