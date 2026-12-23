@@ -20,3 +20,10 @@ tile 7465: 435811 stars, 4787 windows, max z 14.70 (173s)
 tile 7338: 645389 stars, 4791 windows, max z 15.25 (375s)
 tile 7339: 926662 stars, 4791 windows, max z 6.97 (419s)
 tile 7211: 921770 stars, 4790 windows, max z 11.30 (415s)
+tile 7210: 885667 stars, 4790 windows, max z 10.65 (420s)
+tile 7083: 984206 stars, 4789 windows, max z 7.96 (423s)
+tile 7337: 22983 stars, 4791 windows, max z 0.00 (22s)
+tile 7209: 176733 stars, 4790 windows, max z 16.08 (66s)
+tile 7208 skip: 0 stars
+tile 7081 skip: 0 stars
+tile 7082: 470297 stars, 4789 windows, max z 23.13 (198s)
