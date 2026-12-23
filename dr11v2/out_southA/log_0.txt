@@ -1,2 +1,5 @@
 tile 3437: 225833 stars, 4784 windows, max z 10.31 (510s)
 tile 3691: 270306 stars, 4759 windows, max z 3.66 (492s)
+tile 3563: 261120 stars, 4754 windows, max z 4.76 (464s)
+tile 3562: 285027 stars, 4754 windows, max z 3.93 (467s)
+tile 3435: 274771 stars, 4784 windows, max z 4.70 (473s)
