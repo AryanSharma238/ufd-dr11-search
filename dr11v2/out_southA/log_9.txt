@@ -1,0 +1,4 @@
+tile 9107: 838930 stars, 4786 windows, max z 10.32 (299s)
+tile 9361: 718568 stars, 4789 windows, max z 12.45 (243s)
+tile 9233: 670610 stars, 4782 windows, max z 22.17 (209s)
+tile 7573: 581875 stars, 4786 windows, max z 20.23 (286s)
