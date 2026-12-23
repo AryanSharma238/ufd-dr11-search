@@ -1,0 +1,2 @@
+tile 9479: 475531 stars, 4781 windows, max z 15.25 (520s)
+tile 9352: 461790 stars, 4789 windows, max z 6.40 (564s)
