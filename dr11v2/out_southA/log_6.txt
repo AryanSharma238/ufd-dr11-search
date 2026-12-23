@@ -1,0 +1,2 @@
+tile 3485: 476757 stars, 4784 windows, max z 5.89 (552s)
+tile 3739: 416730 stars, 4759 windows, max z 4.20 (501s)
