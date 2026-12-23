@@ -296,3 +296,11 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 - New passes n1377, n1383, n1250, n698 (Sco/Oph, b=20-30): excess in red and blue alike (1.35-1.8x), n698 galaxies 2x. No satellite; likely extinction/depth structure.
 - Scan: 5301/7443, 2142 left. Run 51177529052: 11 shards hit time limit, 1 lost its runner, 6 still running.
 - Batch 8: 111 new positions, all being vetted (tag v2A8).
+
+### DR11 v2 south: batches 8/9, scan relaunch, n342 (2026-12-23 ~10:15 UTC)
+- retry4: 98/118 read; A8p: 86/111 read. Batch 9 (A9, 41 new) -> tag v2A9; unread from before -> cands_retry5.csv (45, tag v2retry5). Both queued.
+- Scan relaunched: run 51297697889, 2023 tiles left (5420/7443 done); 12 shards running, 6 queued.
+- Triage rejects: n495 (1.3x all colours, 1.4% random), n432 (1.5x all colours, galaxies 1.25x), A7_n583 / A6_n764 / A6_n577 (Sco/Oph, E(B-V) lower in window than ring), A5_z7 (stars 2.2x AND galaxies 2x).
+- n342 (221.542, -5.385): real overdensity, NOT claimed as a satellite. Blue g 22.3-24.3: 201 vs 107 (r<4'), 71 vs 27 (r<2'); DR10 sweep gives the same (202 vs 106; top 0.05% of the 5x5 deg brick region; mostly the same exposures, so not independent data). Centre not sharply peaked.
+  Lies 0.7 deg from the Sgr orbital plane; 2 PS1 RR Lyrae ~4.6' away at DM 17.7-18.4; Gaia PM (-0.9,-0.9). Hunt & Reffert 2023 HSC_2933 (1622 members, half-radius 77', centre 53' away, PM (-1.07,-0.54), Sgr offset 0.0 deg) covers it.
+  Reading: most likely a clump in the Sagittarius stream (HSC_2933 looks like stream debris; my inference, its catalogue type was not retrieved). A bound object inside the stream is not excluded; would need deeper imaging or spectra.
