@@ -1,0 +1,2 @@
+tile 3437: 225833 stars, 4784 windows, max z 10.31 (510s)
+tile 3691: 270306 stars, 4759 windows, max z 3.66 (492s)
