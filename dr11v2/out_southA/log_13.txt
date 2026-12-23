@@ -1,0 +1,3 @@
+tile 9788: 156469 stars, 4793 windows, max z 3.37 (363s)
+tile 9661: 167184 stars, 4785 windows, max z 4.61 (325s)
+tile 9915: 196180 stars, 4785 windows, max z 4.05 (359s)
