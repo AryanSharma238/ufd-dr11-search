@@ -1,0 +1,4 @@
+tile 6640: 250109 stars, 4790 windows, max z 7.20 (259s)
+tile 11723: 2037278 stars, 4788 windows, max z 18.42 (354s)
+tile 11724: 1720603 stars, 4782 windows, max z 12.55 (281s)
+tile 11655: 1906497 stars, 4787 windows, max z 16.82 (257s)
