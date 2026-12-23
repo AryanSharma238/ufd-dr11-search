@@ -1,0 +1,2 @@
+tile 7564: 270762 stars, 4786 windows, max z 4.59 (468s)
+tile 7436: 306901 stars, 4787 windows, max z 5.29 (391s)
