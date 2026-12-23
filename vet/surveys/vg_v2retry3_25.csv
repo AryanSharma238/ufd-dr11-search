@@ -1,0 +1,3 @@
+name,ra,dec,z_scan,scale,error
+A5_z85,335.4536848313477,25.34447977237001,16.50292225273801,6.0,URLError(TimeoutError('timed out'))
+gap1_g9,0.3316685424563315,-30.48816646434851,8.466040053401011,12.0,URLError(TimeoutError('timed out'))

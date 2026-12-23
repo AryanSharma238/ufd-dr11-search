@@ -1,0 +1,2 @@
+{'name': 'A5_z85', 'ra': 335.45, 'dec': 25.34, 'z_scan': 16.5, 'scale': 6.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'gap1_g9', 'ra': 0.33, 'dec': -30.49, 'z_scan': 8.47, 'scale': 12.0, 'error': "URLError(TimeoutError('timed out'))"}
