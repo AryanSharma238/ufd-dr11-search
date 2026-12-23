@@ -42,3 +42,13 @@ tile 3635: 357032 stars, 4754 windows, max z 35.30 (367s)
 tile 3634: 57568 stars, 4754 windows, max z 0.00 (4s)
 tile 3507: 182213 stars, 4784 windows, max z 10.11 (211s)
 tile 3508: 448177 stars, 4784 windows, max z 11.81 (402s)
+tile 3380: 334305 stars, 4787 windows, max z 36.65 (316s)
+tile 3379: 300732 stars, 4787 windows, max z 11.74 (370s)
+tile 3252: 187806 stars, 4786 windows, max z 9.71 (119s)
+tile 5036 skip: 0 stars
+tile 4908 skip: 0 stars
+tile 4781 skip: 0 stars
+tile 4653 skip: 0 stars
+tile 4652 skip: 0 stars
+tile 4525 skip: 0 stars
+tile 7618: 192819 stars, 4784 windows, max z 3.69 (429s)
