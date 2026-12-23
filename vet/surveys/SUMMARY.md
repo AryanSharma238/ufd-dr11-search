@@ -315,3 +315,9 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 - Batch 10: 93/121 read; retry6 14/19. No passes. 33 unread -> cands_retry7.csv (tag v2retry7, queued).
 - Batch 11: 304 new filtered positions, 132 queued (12 small-scale + top 120 large; tag v2A11); 172 large-scale not vetted.
 - Scan: 6015/7443, 1428 left. Run 51297697889: 12 shards hit the time limit, 6 still running; relaunch when they end.
+
+### DR11 v2 south: batch 11/12 (2026-12-23 evening)
+- Batch 11: 97/132 read; retry7 26/33. 42 unread -> cands_retry8.csv (tag v2retry8, queued).
+- Passes, all rejected or weak: A11_n309 (296.344, -35.385; inside the Sgr dwarf body near Terzan 8, E(B-V) lower in window), A11_n692 (158.640, -34.635; 1.67x but 7.6% of random windows), A11_n145 (198.638, -40.128; 6', 1.17x, weak).
+- Run 51297697889 ended (cancelled/time limit). 6156/7443 done; relaunched on 1287 tiles.
+- Batch 12: 187 new filtered positions (67 small-scale + 120 large), all queued (tag v2A12).
