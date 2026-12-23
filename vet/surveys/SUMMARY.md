@@ -275,3 +275,10 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 - Batch 5 passes so far: z11, z12 (all colours + galaxies up, ~3% of random windows as high), z13 (8.165,-19.638; blue faint stars 22 vs 10.5, colours between stars and galaxies, within chance for ~6e6 windows), z15 (5.580,-64.948; 1.4x, SMC outskirts). No new lead.
 - Gap1 passes so far: g63 (26.999,-69.989, z=8.3) = BS196 (0.9'); g64 (33.242,-74.065, z=7.1) = BS236 (0.8'), both Bica+2020 SMC/Bridge -> known recoveries. g70, g71 not yet examined.
 - Pipeline: added vet/bica2020.psv to surveys/v2filter.py; rebuilt missing vet/pgc_big.psv (HyperLEDA VII/237, logD25>1.1) so the filter runs from a fresh clone.
+
+### DR11 v2 south: batch 5 + gap1 verdicts (2026-12-23 ~02:15 UTC)
+- v2A5: 115/167 read; v2gap1: 53/79 read. 78 NERSC timeouts -> cands_retry3.csv (tag v2retry3, running).
+- Passes: g55 = ESO 51-9 (0.7'); g63 = BS196; g64 = BS236; g58 inside BS222. z11/z12/z13/z15 as above -> no lead. g70 (all colours, 4.7% of random windows as high; LMC outskirts) and g71 (b=+20 bulge side, window E(B-V) below ring) rejected.
+- g54 (22.346,-71.657; z=16.9): real blue excess (PSF 1636 vs 858 in 3'), extends past 6', nearest Bica+2020 entry 19' away. Interpreted as SMC-wing structure, possibly an uncatalogued young association; NOT a satellite. SIMBAD not checked (CDS unavailable).
+- Scan: partial results of run 51177529052 collected; 4935/7443 tiles, 2508 left.
+- Batch 6 from new tiles: 1303 new positions (1253 at 6'/12'); vetting 170 (all small-scale + top 120 large) as v2A6 (cands_A6p.csv). Rest of cands_A6.csv unvetted.
