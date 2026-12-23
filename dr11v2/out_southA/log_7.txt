@@ -1,3 +1,7 @@
 tile 6738: 159258 stars, 4781 windows, max z 12.07 (340s)
 tile 7502: 160503 stars, 4786 windows, max z 4.22 (370s)
 tile 7374: 163648 stars, 4787 windows, max z 3.74 (333s)
+tile 7373: 165071 stars, 4787 windows, max z 4.27 (297s)
+tile 7246: 170806 stars, 4791 windows, max z 4.10 (293s)
+tile 7247: 167909 stars, 4791 windows, max z 3.63 (293s)
+tile 7119: 172847 stars, 4790 windows, max z 3.90 (304s)
