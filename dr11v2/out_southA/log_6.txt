@@ -1,0 +1,2 @@
+tile 7120: 161003 stars, 4790 windows, max z 3.80 (559s)
+tile 6993: 155753 stars, 4789 windows, max z 7.30 (446s)
