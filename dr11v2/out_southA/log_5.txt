@@ -27,3 +27,14 @@ tile 7209: 176733 stars, 4790 windows, max z 16.08 (66s)
 tile 7208 skip: 0 stars
 tile 7081 skip: 0 stars
 tile 7082: 470297 stars, 4789 windows, max z 23.13 (198s)
+tile 6954: 617451 stars, 4783 windows, max z 14.82 (421s)
+tile 6953: 56977 stars, 4783 windows, max z 0.00 (39s)
+tile 6826: 163852 stars, 4781 windows, max z 0.00 (23s)
+tile 7080 skip: 0 stars
+tile 6952 skip: 0 stars
+tile 6825 skip: 0 stars
+tile 6697 skip: 0 stars
+tile 6696 skip: 0 stars
+tile 6569 skip: 0 stars
+tile 7084: 884186 stars, 4789 windows, max z 6.25 (488s)
+tile 6956: 823016 stars, 4783 windows, max z 10.37 (446s)
