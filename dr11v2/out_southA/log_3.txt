@@ -1,0 +1,2 @@
+tile 7675: 221043 stars, 4784 windows, max z 3.16 (408s)
+tile 7674: 226914 stars, 4784 windows, max z 3.92 (414s)
