@@ -1,2 +1,4 @@
 tile 3867: 456600 stars, 4822 windows, max z 8.53 (534s)
 tile 3740: 455090 stars, 4759 windows, max z 9.56 (516s)
+tile 3741: 526553 stars, 4759 windows, max z 3.87 (480s)
+tile 3613: 537687 stars, 4754 windows, max z 3.64 (512s)
