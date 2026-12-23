@@ -1,0 +1,3 @@
+tile 9314: 379316 stars, 4789 windows, max z 9.47 (369s)
+tile 9315: 480820 stars, 4789 windows, max z 22.49 (360s)
+tile 9187: 565631 stars, 4782 windows, max z 25.20 (338s)
