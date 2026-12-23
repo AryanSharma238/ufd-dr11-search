@@ -310,3 +310,8 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 - Two passes, neither a candidate: A9_n221 (286.013, -50.556; 1.15x, 4% of random windows); A9_n473 (289.133, -45.327; 1.6x, 0.6% of random, galaxies below ring, no Gaia PM clump) = unconfirmed, low priority. SIMBAD was unavailable.
 - Batch 10: 130 new positions, 121 queued (tag v2A10). Large-scale ones beyond the top 120 not vetted.
 - Scan: 5815/7443 done, 1628 left (run 51297697889).
+
+### DR11 v2 south: batch 10/11 (2026-12-23 ~17:00 UTC)
+- Batch 10: 93/121 read; retry6 14/19. No passes. 33 unread -> cands_retry7.csv (tag v2retry7, queued).
+- Batch 11: 304 new filtered positions, 132 queued (12 small-scale + top 120 large; tag v2A11); 172 large-scale not vetted.
+- Scan: 6015/7443, 1428 left. Run 51297697889: 12 shards hit the time limit, 6 still running; relaunch when they end.
