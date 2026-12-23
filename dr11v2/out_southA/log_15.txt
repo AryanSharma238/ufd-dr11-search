@@ -53,3 +53,7 @@ tile 9125: 776697 stars, 4786 windows, max z 35.79 (143s)
 tile 9126: 515808 stars, 4786 windows, max z 28.16 (68s)
 tile 8998: 222444 stars, 4787 windows, max z 0.00 (15s)
 tile 8997: 56914 stars, 4787 windows, max z 0.00 (42s)
+tile 8870 skip: 0 stars
+tile 9128: 1521976 stars, 4786 windows, max z 17.16 (365s)
+tile 9000: 1264837 stars, 4787 windows, max z 8.50 (336s)
+tile 8999: 1109308 stars, 4787 windows, max z 19.13 (331s)
