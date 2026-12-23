@@ -1,0 +1,3 @@
+name,ra,dec,z_scan,scale,error
+A6_n22,331.1270499685417,20.84237995448716,30.312501447465973,6.0,URLError(TimeoutError('timed out'))
+A8_n308,274.54949642581624,-67.73492864899151,7.162229738068221,6.0,URLError(TimeoutError('timed out'))
