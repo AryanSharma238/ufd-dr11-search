@@ -4,7 +4,7 @@ import sys, os, json, time, numpy as np, pandas as pd, fitsio
 sys.path.insert(0, 'run2/dr11'); import sweep
 from scipy.stats import poisson, norm
 J, NJ, CF, OUT = int(sys.argv[1]), int(sys.argv[2]), sys.argv[3], sys.argv[4]
-C = pd.read_csv(CF); C['cell'] = [sweep.fname(r.ra, r.dec) for r in C.itertuples()]
+C = pd.read_csv(CF); C['cell'] = [sweep.fname(int(5 * np.floor(r.ra / 5)), int(5 * np.floor(r.dec / 5))) for r in C.itertuples()]
 cells = sorted(C.cell.unique()); mine = cells[J::NJ]
 COLS = ['RA', 'DEC', 'TYPE', 'FLUX_G', 'FLUX_R', 'FLUX_IVAR_G', 'FLUX_IVAR_R', 'MW_TRANSMISSION_G', 'MW_TRANSMISSION_R', 'MASKBITS']
 def pz(n, mu): return float(norm.isf(np.clip(poisson.sf(n - 1, mu), 1e-300, 1))) if n > mu else 0.0
