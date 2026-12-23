@@ -1,0 +1,3 @@
+tile 5371: 174029 stars, 4783 windows, max z 4.00 (315s)
+tile 5244: 175040 stars, 4789 windows, max z 5.46 (323s)
+tile 7028: 227269 stars, 4789 windows, max z 3.95 (355s)
