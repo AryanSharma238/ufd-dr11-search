@@ -1,0 +1,5 @@
+tile 8632: 208189 stars, 4759 windows, max z 3.58 (200s)
+tile 8504: 188771 stars, 4822 windows, max z 9.80 (215s)
+tile 8503: 196409 stars, 4822 windows, max z 3.52 (215s)
+tile 8376: 181807 stars, 4789 windows, max z 19.38 (182s)
+tile 11727: 788333 stars, 4777 windows, max z 30.35 (272s)
