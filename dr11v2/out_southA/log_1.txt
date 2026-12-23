@@ -1,3 +1,7 @@
 tile 2965: 243770 stars, 4789 windows, max z 4.58 (343s)
 tile 2966: 263293 stars, 4789 windows, max z 4.11 (303s)
 tile 2838: 229862 stars, 4781 windows, max z 5.84 (309s)
+tile 2837: 219089 stars, 4781 windows, max z 4.18 (300s)
+tile 2968: 287147 stars, 4789 windows, max z 3.98 (342s)
+tile 2840: 242272 stars, 4781 windows, max z 4.98 (300s)
+tile 2839: 227077 stars, 4781 windows, max z 4.35 (288s)
