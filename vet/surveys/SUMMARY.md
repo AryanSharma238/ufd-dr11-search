@@ -282,3 +282,11 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 - g54 (22.346,-71.657; z=16.9): real blue excess (PSF 1636 vs 858 in 3'), extends past 6', nearest Bica+2020 entry 19' away. Interpreted as SMC-wing structure, possibly an uncatalogued young association; NOT a satellite. SIMBAD not checked (CDS unavailable).
 - Scan: partial results of run 51177529052 collected; 4935/7443 tiles, 2508 left.
 - Batch 6 from new tiles: 1303 new positions (1253 at 6'/12'); vetting 170 (all small-scale + top 120 large) as v2A6 (cands_A6p.csv). Rest of cands_A6.csv unvetted.
+
+### DR11 v2 south: retry3 + batch 6 (partial) (2026-12-23 ~04:25 UTC)
+- Scan: 5174/7443 tiles, 2269 left (run 51177529052 still going; last 6 shards end ~09:15 UTC).
+- retry3: 56/78 read (22 still NERSC timeouts, to retry). A6p: 54/170 read so far.
+- g52 (15.480,-70.123; z=14.9): PSF and galaxies both ~2x over ring, extended past 6'; SMC structure (like g54), not a satellite.
+- z9 (Orion dust, E(B-V)=0.46), g66 (all colours, 3.7% of random windows as high), n1584 (Oph dust E(B-V)=1.1, 20%) rejected.
+- n1181 (241.730,-20.476; z=5.3, E(B-V)=0.33): 2.2x in sweeps, visible in cutout, but Gaia DR3 G<20.5 only 57 vs 44 and no proper-motion clump (75% of random windows as clumped). Unconfirmed, likely extinction structure.
+- Batch 7: 283 new positions; vetting 128 (cands_A7p.csv, tag v2A7).
