@@ -1,3 +1,7 @@
 tile 9788: 156469 stars, 4793 windows, max z 3.37 (363s)
 tile 9661: 167184 stars, 4785 windows, max z 4.61 (325s)
 tile 9915: 196180 stars, 4785 windows, max z 4.05 (359s)
+tile 9787: 197180 stars, 4793 windows, max z 3.71 (348s)
+tile 9786: 206864 stars, 4793 windows, max z 16.76 (343s)
+tile 9659: 205222 stars, 4785 windows, max z 4.38 (336s)
+tile 9660: 173049 stars, 4785 windows, max z 3.89 (332s)
