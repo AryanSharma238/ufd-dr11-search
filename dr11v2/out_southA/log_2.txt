@@ -1,0 +1,2 @@
+tile 7743: 196448 stars, 4784 windows, max z 3.75 (474s)
+tile 3524: 207544 stars, 4754 windows, max z 11.81 (483s)
