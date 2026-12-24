@@ -1,0 +1,1 @@
+tile 10400: 2078813 stars, 4772 windows, max z 14.49 (504s)
