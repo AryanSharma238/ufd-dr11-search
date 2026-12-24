@@ -1,3 +1,7 @@
 tile 6064: 553016 stars, 4785 windows, max z 34.12 (389s)
 tile 5936: 517815 stars, 4786 windows, max z 7.97 (319s)
 tile 5935: 602355 stars, 4786 windows, max z 19.52 (323s)
+tile 5808: 569250 stars, 4788 windows, max z 7.15 (360s)
+tile 5809: 477008 stars, 4788 windows, max z 7.08 (367s)
+tile 5681: 448518 stars, 4790 windows, max z 8.50 (336s)
+tile 5680: 524196 stars, 4790 windows, max z 10.53 (323s)
