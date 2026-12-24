@@ -358,3 +358,8 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 - v2retry13: 15 of 22 read, no passes; 7 re-queued (v2retry14).
 - Batch 17: 185 new candidates, 129 sent to vetting (v2A17).
 - Cross-match to newly reported objects (within 3'): in candidates = Virgo IV, SCOUT 3, Aquarius E, PsA I; scanned but not candidates = Indus C (z 4.7), SCOUT 1 (4.7), Legacy 1 (2.9), SCOUT 4 (1.8), SCOUT 2 (1.7), SCOUT 5 (1.6).
+
+## Re-review of rejected candidates (2026-12-24)
+- vg_v2* files: 1,512 distinct rejected positions. Failing exactly one test: G2 57, G4 28, G3 10, G1 4, known-object 12, cluster 1.
+- Aquarius E (A5_z3) was rejected by G4 (bright-star excess, z_bright 1.03) ONLY. G4 penalises faint, distant systems.
+- 23 near-misses outside Magellanic/Sgr/dust regions (dr11v2/rereview_nearmiss.csv); 14 screened with screen/screen.py, unchanged (rereview_screen.jsonl). Only Aquarius E is strongly concentrated (4.0); others show large galaxy excess or a deeper window. No new lead. vet_generic.py not changed.
