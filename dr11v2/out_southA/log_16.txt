@@ -1,3 +1,6 @@
 tile 7722: 862771 stars, 4784 windows, max z 19.55 (409s)
 tile 7595: 865493 stars, 4786 windows, max z 8.92 (338s)
 tile 7596: 753994 stars, 4786 windows, max z 12.92 (364s)
+tile 7468: 722673 stars, 4787 windows, max z 8.76 (379s)
+tile 7467: 845550 stars, 4787 windows, max z 6.36 (349s)
+tile 7340: 823828 stars, 4791 windows, max z 8.53 (344s)
