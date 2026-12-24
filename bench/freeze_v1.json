@@ -1,0 +1,10 @@
+{"frozen_utc": "2026-12-24T01:00Z",
+ "code_commit": "c6e84470228d99cbf3d011fe1c3f933e8af96b66",
+ "survey": "Legacy Surveys DR11 south sweeps, PSF, S/N>5 g&r, g<24.5, MW-dereddened, MASKBITS & (2|2048)==0 (SGA bit 4096 NOT masked)",
+ "cwola": {"script": "bump/cwola.py scan() via surveys/scan_generic.py", "depth_margin": 0.0, "classifier_scales_arcmin": [3, 6, 12], "steps": "dr11_cone.SCALES"},
+ "density_channel": {"scales_arcmin": [1.5, 3], "colour_cut": "-0.3<g-r<0.9", "ring": "3RW-8RW", "stat": "Poisson z after depth cut margin 0"},
+ "blind_run_mode": "dens_only=1.5,3 (CWoLa at 6,12; density at 1.5,3) for out_southA; full for out_south",
+ "coverage_rule": "cov_win>0.75 and cov_ring>0.75",
+ "decision_rule_pre_registered": "Primary statistic = per-tile maximum of channel-wise calibrated tail probabilities across all channels; thresholds set from null tail model validated on held-out half of tiles; independent test objects not opened until calibration finished; no retuning after opening.",
+ "holdouts_unopened": ["SCOUT 1","SCOUT 2","SCOUT 4","SCOUT 5","Indus C","faint halo clusters and LG dwarfs not in bench/known45.csv"],
+ "non_independent": ["bench/known45.csv (tuning set)","SCOUT 3","Aquarius E"]}
