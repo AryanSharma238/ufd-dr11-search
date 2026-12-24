@@ -1,0 +1,2 @@
+tile 7633: 155651 stars, 4784 windows, max z 3.48 (443s)
+tile 7632: 152550 stars, 4784 windows, max z 9.45 (408s)
