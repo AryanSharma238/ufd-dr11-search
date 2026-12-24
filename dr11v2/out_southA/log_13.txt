@@ -1,0 +1,3 @@
+tile 9648: 318129 stars, 4785 windows, max z 4.42 (368s)
+tile 9520: 318972 stars, 4781 windows, max z 21.47 (321s)
+tile 9519: 370047 stars, 4781 windows, max z 15.94 (324s)
