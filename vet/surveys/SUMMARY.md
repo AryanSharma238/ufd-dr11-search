@@ -327,3 +327,10 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 - 14 passes, all RA 290-302, Dec -22 to -35 (Sgr dwarf body, b -20 to -29). All triaged: stars 1.15-2.0x ring. Highest blue excesses: n428 (297.213, -28.598; 2.3x, 0.7% of random windows), n409 (297.725, -30.722; 2.15x, 0.5%), n359 (301.881, -29.900; 2.15x, 3%). None claimed: random windows in the same fields match them often enough given the number of windows; only n554 (12', 1.15x) had no random match. Sgr is a known contaminant (see bench/null_pilot_step2.md). Parked, not rejected individually.
 - Batch 13: 481 filtered positions, 135 queued (15 small-scale + top 120 large; tag v2A13); 346 large-scale not queued here.
 - Scan: 6892/7443 done, 551 left (run 51439988153).
+
+### DR11 v2 south: batch 13/14 (2026-12-24 ~09:30 UTC)
+- Batch 13: 90/135 read; retry9 42/61. 64 unread -> cands_retry10.csv (tag v2retry10, queued).
+- Passes: retry9_A12_n198 (288.813, -37.469; 12', Sgr body, galaxies below ring), n352 (288.802, -36.619; 19% of random windows), n623 (296.249, -22.951; 5.5% of random) = not candidates.
+- A13_n823 (165.451, -23.768; 3'): PSF 1.76x, blue 2.15x, 0.03% of random windows, galaxies 1.25x; no common Gaia PM, PGC 797446 lies in the field. Unconfirmed; background galaxies not excluded.
+- Run 51439988153 ended (cancelled/time limit): 6980/7443, 463 left; relaunched as run 51553136414.
+- Batch 14: 191 new filtered positions, 124 queued (4 small-scale + top 120 large; tag v2A14).
