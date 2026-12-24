@@ -1,0 +1,5 @@
+tile 7375: 160765 stars, 4787 windows, max z 3.36 (259s)
+tile 7248: 163188 stars, 4791 windows, max z 3.86 (195s)
+tile 7506: 159670 stars, 4786 windows, max z 3.46 (245s)
+tile 7378: 164138 stars, 4787 windows, max z 4.50 (203s)
+tile 7377: 161659 stars, 4787 windows, max z 3.99 (188s)
