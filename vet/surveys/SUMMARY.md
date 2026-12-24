@@ -352,3 +352,9 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 - n342 (221.533, -5.379) matches Virgo IV (Wechsler et al., arXiv 2612.15439, 2026-12-10; 56 kpc, spectroscopic members). The earlier "Sagittarius stream clump" reading above is wrong. Match by position and size, not member stars.
 - n688 (329.513, -32.717) matches the Piscis Austrinus I candidate (arXiv 2612.17300).
 - No unreported strong lead from this search at present. Check SCOUT list, arXiv 2612.15439 and 2612.17300 before calling anything new.
+
+## DR11 v2 check, 2026-12-24 ~22:15 UTC
+- Scan: 7,441/7,443 south tiles done; tiles 10164, 10400 relaunched.
+- v2retry13: 15 of 22 read, no passes; 7 re-queued (v2retry14).
+- Batch 17: 185 new candidates, 129 sent to vetting (v2A17).
+- Cross-match to newly reported objects (within 3'): in candidates = Virgo IV, SCOUT 3, Aquarius E, PsA I; scanned but not candidates = Indus C (z 4.7), SCOUT 1 (4.7), Legacy 1 (2.9), SCOUT 4 (1.8), SCOUT 2 (1.7), SCOUT 5 (1.6).

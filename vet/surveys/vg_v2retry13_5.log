@@ -1,0 +1,1 @@
+{'name': 'retry12_A15_n443', 'ra': 321.03, 'dec': 8.99, 'z_scan': 6.65, 'scale': 6.0, 'error': "URLError(TimeoutError('timed out'))"}
