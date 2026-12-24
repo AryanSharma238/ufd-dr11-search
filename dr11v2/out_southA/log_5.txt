@@ -1,0 +1,3 @@
+tile 6995: 153847 stars, 4789 windows, max z 3.96 (423s)
+tile 7249: 163087 stars, 4791 windows, max z 3.64 (401s)
+tile 7121: 158488 stars, 4790 windows, max z 21.12 (372s)
