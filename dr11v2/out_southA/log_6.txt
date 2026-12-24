@@ -1,3 +1,7 @@
 tile 6641: 232021 stars, 4790 windows, max z 4.29 (352s)
 tile 11964: 713740 stars, 4781 windows, max z 13.85 (382s)
 tile 11965: 624273 stars, 4786 windows, max z 4.88 (388s)
+tile 11913: 569875 stars, 4784 windows, max z 4.93 (336s)
+tile 11912: 663531 stars, 4781 windows, max z 8.52 (325s)
+tile 11856: 597630 stars, 4788 windows, max z 6.26 (318s)
+tile 11967: 487394 stars, 4782 windows, max z 7.81 (342s)
