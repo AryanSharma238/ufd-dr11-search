@@ -1,0 +1,2 @@
+name,ra,dec,z_scan,scale,z_star,n_win,exp_win,cov_win,cov_ring,local_frac_higher,ddepth,z_bright,G1,G2,G3,G4,G5,gaia_n_win,gaia_pm_z,gaia_pm_excess,G6_gaia_support,known,known_sep,ned_clusters,PASS
+A11_n209,186.26079991588708,-39.72818472806105,11.223252150997157,6.0,3.930346333178339,1389,1247.3091799030617,0.9905897114178169,0.9671994523320535,0.0,0.27510643005371094,2.006212896776711,True,True,False,True,True,454,-0.2973895063306709,6.761904761904762,False,eso_321-014,158.64228933435484,AM 1222-392; NGC 4373 GROUP,False
