@@ -363,3 +363,8 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 - vg_v2* files: 1,512 distinct rejected positions. Failing exactly one test: G2 57, G4 28, G3 10, G1 4, known-object 12, cluster 1.
 - Aquarius E (A5_z3) was rejected by G4 (bright-star excess, z_bright 1.03) ONLY. G4 penalises faint, distant systems.
 - 23 near-misses outside Magellanic/Sgr/dust regions (dr11v2/rereview_nearmiss.csv); 14 screened with screen/screen.py, unchanged (rereview_screen.jsonl). Only Aquarius E is strongly concentrated (4.0); others show large galaxy excess or a deeper window. No new lead. vet_generic.py not changed.
+
+## DR11 v2 south scan COMPLETE, 2026-12-24 ~23:50 UTC
+- 7,443/7,443 tiles scanned. The last 2 tiles (10164, 10400) gave no candidates above thresholds.
+- v2retry14: 5 of 7 read, no passes; the other 2 re-queued (tag v2A18).
+- Pending: v2A17 (129 candidates) and v2A18 vetting. 6'/12' candidates outside the top 120 per batch remain unvetted.
