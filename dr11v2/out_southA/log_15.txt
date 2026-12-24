@@ -1,2 +1,5 @@
 tile 9008: 363728 stars, 4787 windows, max z 4.04 (492s)
 tile 9007: 399058 stars, 4787 windows, max z 12.90 (473s)
+tile 8880: 393923 stars, 4784 windows, max z 4.04 (501s)
+tile 8881: 355940 stars, 4784 windows, max z 5.64 (497s)
+tile 8753: 349605 stars, 4754 windows, max z 3.91 (467s)
