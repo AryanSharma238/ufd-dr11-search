@@ -1,0 +1,2 @@
+name,ra,dec,z_scan,scale,error
+A15_n389,258.8697809086463,21.842379954487125,9.933493585085678,12.0,URLError(TimeoutError('timed out'))
