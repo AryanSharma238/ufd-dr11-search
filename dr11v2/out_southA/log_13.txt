@@ -1,3 +1,7 @@
 tile 9648: 318129 stars, 4785 windows, max z 4.42 (368s)
 tile 9520: 318972 stars, 4781 windows, max z 21.47 (321s)
 tile 9519: 370047 stars, 4781 windows, max z 15.94 (324s)
+tile 9392: 377974 stars, 4789 windows, max z 21.46 (356s)
+tile 9650: 296596 stars, 4785 windows, max z 6.23 (344s)
+tile 9522: 308161 stars, 4781 windows, max z 6.48 (319s)
+tile 9521: 290226 stars, 4781 windows, max z 4.47 (320s)
