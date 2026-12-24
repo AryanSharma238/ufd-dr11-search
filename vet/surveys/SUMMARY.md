@@ -334,3 +334,10 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 - A13_n823 (165.451, -23.768; 3'): PSF 1.76x, blue 2.15x, 0.03% of random windows, galaxies 1.25x; no common Gaia PM, PGC 797446 lies in the field. Unconfirmed; background galaxies not excluded.
 - Run 51439988153 ended (cancelled/time limit): 6980/7443, 463 left; relaunched as run 51553136414.
 - Batch 14: 191 new filtered positions, 124 queued (4 small-scale + top 120 large; tag v2A14).
+
+### DR11 v2 south: batch 14/15, A14_n688 = Piscis Austrinus I candidate (2026-12-24 ~14:30 UTC)
+- A14_n688 (window 329.516, -32.697; blue-faint centroid 329.513, -32.717). Blue g>22 stars 109 vs 43 (r<3'); red 47 vs 47; galaxies 164 vs 154; E(B-V) 0.029 vs 0.031; 2 of 20000 random windows in the brick as dense. CMD: turnoff-like excess g~23-24, g-r 0.1-0.5.
+- ALREADY REPORTED: arXiv 2612.17300 (R. Wechsler) lists LSDR11 J2157-3242 / "Piscis Austrinus I" candidate (81 kpc, M_V -3.1, r_h 54 pc; 11/18 Gaia DR4 co-moving, 3 BHB candidates). Match by name-precision coordinates (within ~1'). NOT our discovery; an independent recovery. y1068 is not among the paper's eight named candidates (152 others unnamed).
+- Batch 14: 83/124 read; retry10 52/64. 53 unread -> cands_retry11.csv (queued).
+- Other passes, not candidates: retry10_A13_n911 (209.051, -19.021; galaxies 1.8x) and A14_n565 (307.587, -34.129; galaxies 2x) = likely background galaxy clusters; retry10 n381 (293.853, -30.250) = Sgr body, parked.
+- Batch 15: 160 filtered positions, 122 queued (tag v2A15). Scan: 7266/7443, 177 left (run 51553136414).
