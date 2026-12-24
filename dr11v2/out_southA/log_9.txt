@@ -1,0 +1,2 @@
+tile 9914: 200744 stars, 4785 windows, max z 4.40 (494s)
+tile 10172: 207659 stars, 4781 windows, max z 3.87 (522s)
