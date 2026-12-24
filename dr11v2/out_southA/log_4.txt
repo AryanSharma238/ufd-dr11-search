@@ -1,3 +1,8 @@
 tile 5629: 196685 stars, 4790 windows, max z 4.41 (388s)
 tile 5628: 183710 stars, 4790 windows, max z 21.64 (343s)
 tile 5501: 179863 stars, 4781 windows, max z 5.21 (289s)
+tile 5755: 198806 stars, 4788 windows, max z 3.76 (322s)
+tile 5627: 183760 stars, 4790 windows, max z 5.46 (288s)
+tile 5626: 187037 stars, 4790 windows, max z 3.84 (286s)
+tile 5499: 176684 stars, 4781 windows, max z 4.25 (286s)
+tile 5500: 174931 stars, 4781 windows, max z 5.01 (307s)
