@@ -346,3 +346,9 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 - Batch 15: 98/122 read; retry11 50/53. No passes. 27 unread -> cands_retry12.csv (queued).
 - Run 51553136414 ended (cancelled/time limit): 7292/7443, 151 left; relaunched.
 - Batch 16: 56 filtered positions, 56 queued (tag v2A16).
+
+### CORRECTION: attributions (2026-12-24)
+- y1068 (356.6386, +27.9577) = SCOUT 3 (Cerny et al., Zenodo 25443689, 2026-12-21; 356.636, +27.960). NOT a new lead.
+- n342 (221.533, -5.379) matches Virgo IV (Wechsler et al., arXiv 2612.15439, 2026-12-10; 56 kpc, spectroscopic members). The earlier "Sagittarius stream clump" reading above is wrong. Match by position and size, not member stars.
+- n688 (329.513, -32.717) matches the Piscis Austrinus I candidate (arXiv 2612.17300).
+- No unreported strong lead from this search at present. Check SCOUT list, arXiv 2612.15439 and 2612.17300 before calling anything new.
