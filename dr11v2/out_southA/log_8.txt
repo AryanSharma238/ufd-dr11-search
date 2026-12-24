@@ -1,0 +1,1 @@
+tile 10639: 1416946 stars, 4769 windows, max z 11.25 (468s)
