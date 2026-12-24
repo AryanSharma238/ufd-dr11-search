@@ -1,2 +1,5 @@
 tile 9914: 200744 stars, 4785 windows, max z 4.40 (494s)
 tile 10172: 207659 stars, 4781 windows, max z 3.87 (522s)
+tile 10044: 192080 stars, 4778 windows, max z 5.85 (434s)
+tile 10043: 193250 stars, 4778 windows, max z 3.22 (472s)
+tile 9916: 186049 stars, 4785 windows, max z 4.08 (444s)
