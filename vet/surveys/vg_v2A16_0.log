@@ -1,0 +1,2 @@
+{'name': 'n361', 'ra': 296.88, 'dec': -20.07, 'z_scan': 7.3, 'scale': 3.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'n363', 'ra': 295.21, 'dec': -21.24, 'z_scan': 6.91, 'scale': 6.0, 'error': "URLError(TimeoutError('timed out'))"}
