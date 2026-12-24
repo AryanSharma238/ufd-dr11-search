@@ -1,0 +1,1 @@
+tile 9906: 322090 stars, 4785 windows, max z 8.20 (386s)
