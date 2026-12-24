@@ -1,0 +1,1 @@
+tile 10035: 283799 stars, 4778 windows, max z 11.74 (381s)
