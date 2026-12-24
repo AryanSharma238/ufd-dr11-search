@@ -1,2 +1,6 @@
 tile 8000: 187513 stars, 4784 windows, max z 3.83 (421s)
 tile 7872: 181017 stars, 4786 windows, max z 3.88 (408s)
+tile 7999: 181590 stars, 4786 windows, max z 3.95 (372s)
+tile 7744: 184235 stars, 4783 windows, max z 37.05 (374s)
+tile 7745: 172717 stars, 4783 windows, max z 6.32 (381s)
+tile 7617: 184344 stars, 4784 windows, max z 4.13 (374s)
