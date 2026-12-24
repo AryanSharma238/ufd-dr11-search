@@ -1,0 +1,2 @@
+tile 8000: 187513 stars, 4784 windows, max z 3.83 (421s)
+tile 7872: 181017 stars, 4786 windows, max z 3.88 (408s)
