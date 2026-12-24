@@ -1,0 +1,5 @@
+tile 7984: 310669 stars, 4786 windows, max z 8.06 (226s)
+tile 7983: 420924 stars, 4786 windows, max z 7.26 (203s)
+tile 7856: 382658 stars, 4783 windows, max z 7.22 (200s)
+tile 7857: 342271 stars, 4783 windows, max z 4.64 (226s)
+tile 7729: 351929 stars, 4784 windows, max z 4.13 (208s)
