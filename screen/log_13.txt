@@ -1,0 +1,3 @@
+FAIL sweep-005p005-010p010.fits <urlopen error timed out>
+FAIL sweep-015m075-020m070.fits <urlopen error timed out>
+FAIL sweep-020p030-025p035.fits <urlopen error timed out>
