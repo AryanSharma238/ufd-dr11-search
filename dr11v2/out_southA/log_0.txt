@@ -1,0 +1,1 @@
+tile 10164: 275449 stars, 4781 windows, max z 5.99 (1107s)
