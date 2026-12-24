@@ -1,0 +1,3 @@
+tile 10523: 1284625 stars, 4770 windows, max z 7.07 (405s)
+tile 10522: 1545633 stars, 4779 windows, max z 11.52 (345s)
+tile 10402: 1426053 stars, 4765 windows, max z 11.74 (343s)
