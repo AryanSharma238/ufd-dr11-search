@@ -1,2 +1,5 @@
 tile 7859: 301003 stars, 4783 windows, max z 6.66 (462s)
 tile 7731: 307287 stars, 4784 windows, max z 3.79 (408s)
+tile 7730: 321166 stars, 4784 windows, max z 4.87 (436s)
+tile 7603: 322023 stars, 4786 windows, max z 8.15 (404s)
+tile 7604: 300218 stars, 4786 windows, max z 3.43 (407s)
