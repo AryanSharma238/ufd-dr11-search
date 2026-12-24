@@ -1,0 +1,2 @@
+tile 8493: 554653 stars, 4822 windows, max z 4.54 (552s)
+tile 8366: 517887 stars, 4789 windows, max z 3.73 (485s)
