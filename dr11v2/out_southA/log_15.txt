@@ -1,0 +1,2 @@
+tile 7859: 301003 stars, 4783 windows, max z 6.66 (462s)
+tile 7731: 307287 stars, 4784 windows, max z 3.79 (408s)
