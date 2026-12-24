@@ -1,2 +1,5 @@
 tile 7743: 196448 stars, 4784 windows, max z 3.75 (474s)
 tile 3524: 207544 stars, 4754 windows, max z 11.81 (483s)
+tile 3397: 216035 stars, 4784 windows, max z 15.78 (455s)
+tile 3651: 207723 stars, 4759 windows, max z 9.13 (448s)
+tile 3523: 211002 stars, 4754 windows, max z 8.83 (448s)
