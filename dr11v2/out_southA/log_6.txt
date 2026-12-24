@@ -1,3 +1,8 @@
 tile 9826: 331680 stars, 4785 windows, max z 8.67 (387s)
 tile 10084: 416637 stars, 4781 windows, max z 11.00 (368s)
 tile 9956: 525598 stars, 4778 windows, max z 9.86 (269s)
+tile 9955: 407895 stars, 4778 windows, max z 11.52 (283s)
+tile 9828: 490502 stars, 4785 windows, max z 16.21 (283s)
+tile 9829: 620543 stars, 4785 windows, max z 11.15 (270s)
+tile 9701: 706707 stars, 4793 windows, max z 18.16 (315s)
+tile 9700: 585239 stars, 4793 windows, max z 37.05 (222s)
