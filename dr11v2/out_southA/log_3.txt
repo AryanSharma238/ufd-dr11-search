@@ -1,2 +1,4 @@
 tile 10080: 292722 stars, 4781 windows, max z 4.24 (559s)
 tile 9952: 315986 stars, 4778 windows, max z 4.14 (495s)
+tile 9951: 282517 stars, 4778 windows, max z 4.04 (495s)
+tile 9824: 300017 stars, 4785 windows, max z 4.60 (511s)
