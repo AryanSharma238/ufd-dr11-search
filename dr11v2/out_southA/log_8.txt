@@ -1,0 +1,4 @@
+tile 11910: 876370 stars, 4785 windows, max z 6.63 (268s)
+tile 11854: 800745 stars, 4788 windows, max z 6.32 (234s)
+tile 11855: 696964 stars, 4782 windows, max z 6.97 (242s)
+tile 11795: 621526 stars, 4786 windows, max z 5.08 (264s)
