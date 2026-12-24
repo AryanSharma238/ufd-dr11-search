@@ -1,0 +1,3 @@
+tile 10546: 182500 stars, 4768 windows, max z 4.23 (385s)
+tile 10426: 179464 stars, 4763 windows, max z 4.41 (319s)
+tile 10427: 168202 stars, 4765 windows, max z 3.84 (350s)
