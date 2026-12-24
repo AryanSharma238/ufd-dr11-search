@@ -1,0 +1,2 @@
+tile 10080: 292722 stars, 4781 windows, max z 4.24 (559s)
+tile 9952: 315986 stars, 4778 windows, max z 4.14 (495s)
