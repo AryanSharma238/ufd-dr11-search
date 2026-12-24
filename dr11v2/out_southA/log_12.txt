@@ -1,0 +1,5 @@
+tile 9909: 278574 stars, 4785 windows, max z 4.87 (241s)
+tile 9781: 276852 stars, 4793 windows, max z 4.23 (195s)
+tile 9780: 290519 stars, 4793 windows, max z 5.83 (226s)
+tile 9653: 284467 stars, 4785 windows, max z 3.80 (193s)
+tile 9907: 297494 stars, 4785 windows, max z 4.33 (197s)
