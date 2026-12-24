@@ -1,0 +1,1 @@
+tile 10520: 2285977 stars, 4770 windows, max z 19.72 (577s)
