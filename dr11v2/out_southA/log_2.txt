@@ -1,0 +1,1 @@
+tile 10036: 276743 stars, 4778 windows, max z 8.65 (258s)
