@@ -1,0 +1,2 @@
+{'name': 'retry8_A11_n25', 'ra': 211.51, 'dec': 28.73, 'z_scan': 37.05, 'scale': 12.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'A12_n135', 'ra': 292.72, 'dec': -32.8, 'z_scan': 12.26, 'scale': 6.0, 'error': "URLError(TimeoutError('timed out'))"}

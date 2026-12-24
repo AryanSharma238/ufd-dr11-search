@@ -1,0 +1,3 @@
+name,ra,dec,z_scan,scale,error
+retry8_A11_n25,211.5093318338641,28.730989836924337,37.0470962993612,12.0,URLError(TimeoutError('timed out'))
+A12_n135,292.7166141669681,-32.79716829582362,12.26072043597708,6.0,URLError(TimeoutError('timed out'))
