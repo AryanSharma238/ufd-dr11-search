@@ -1,0 +1,4 @@
+tile 7980: 653574 stars, 4786 windows, max z 7.94 (340s)
+tile 7979: 749857 stars, 4786 windows, max z 9.47 (210s)
+tile 7852: 716602 stars, 4783 windows, max z 6.43 (207s)
+tile 7853: 616004 stars, 4783 windows, max z 4.71 (205s)
