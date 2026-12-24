@@ -1,0 +1,5 @@
+tile 7613: 199127 stars, 4786 windows, max z 4.97 (241s)
+tile 7867: 196944 stars, 4783 windows, max z 37.05 (204s)
+tile 7739: 197045 stars, 4784 windows, max z 36.50 (190s)
+tile 7738: 207019 stars, 4784 windows, max z 4.75 (191s)
+tile 7611: 220173 stars, 4786 windows, max z 7.18 (188s)
