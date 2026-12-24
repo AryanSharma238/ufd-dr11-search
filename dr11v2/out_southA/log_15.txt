@@ -1,0 +1,2 @@
+tile 9008: 363728 stars, 4787 windows, max z 4.04 (492s)
+tile 9007: 399058 stars, 4787 windows, max z 12.90 (473s)
