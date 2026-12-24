@@ -321,3 +321,9 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 - Passes, all rejected or weak: A11_n309 (296.344, -35.385; inside the Sgr dwarf body near Terzan 8, E(B-V) lower in window), A11_n692 (158.640, -34.635; 1.67x but 7.6% of random windows), A11_n145 (198.638, -40.128; 6', 1.17x, weak).
 - Run 51297697889 ended (cancelled/time limit). 6156/7443 done; relaunched on 1287 tiles.
 - Batch 12: 187 new filtered positions (67 small-scale + 120 large), all queued (tag v2A12).
+
+### DR11 v2 south: batch 12/13 (2026-12-24)
+- Batch 12: 137/187 read; retry8 31/42. 61 unread -> cands_retry9.csv (tag v2retry9, queued).
+- 14 passes, all RA 290-302, Dec -22 to -35 (Sgr dwarf body, b -20 to -29). All triaged: stars 1.15-2.0x ring. Highest blue excesses: n428 (297.213, -28.598; 2.3x, 0.7% of random windows), n409 (297.725, -30.722; 2.15x, 0.5%), n359 (301.881, -29.900; 2.15x, 3%). None claimed: random windows in the same fields match them often enough given the number of windows; only n554 (12', 1.15x) had no random match. Sgr is a known contaminant (see bench/null_pilot_step2.md). Parked, not rejected individually.
+- Batch 13: 481 filtered positions, 135 queued (15 small-scale + top 120 large; tag v2A13); 346 large-scale not queued here.
+- Scan: 6892/7443 done, 551 left (run 51439988153).
