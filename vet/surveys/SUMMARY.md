@@ -341,3 +341,8 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 - Batch 14: 83/124 read; retry10 52/64. 53 unread -> cands_retry11.csv (queued).
 - Other passes, not candidates: retry10_A13_n911 (209.051, -19.021; galaxies 1.8x) and A14_n565 (307.587, -34.129; galaxies 2x) = likely background galaxy clusters; retry10 n381 (293.853, -30.250) = Sgr body, parked.
 - Batch 15: 160 filtered positions, 122 queued (tag v2A15). Scan: 7266/7443, 177 left (run 51553136414).
+
+### DR11 v2 south: batch 15/16 (2026-12-24 ~18:20 UTC)
+- Batch 15: 98/122 read; retry11 50/53. No passes. 27 unread -> cands_retry12.csv (queued).
+- Run 51553136414 ended (cancelled/time limit): 7292/7443, 151 left; relaunched.
+- Batch 16: 56 filtered positions, 56 queued (tag v2A16).
