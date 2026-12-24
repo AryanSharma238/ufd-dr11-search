@@ -1,0 +1,1 @@
+tile 10521: 1879354 stars, 4770 windows, max z 12.77 (393s)
