@@ -1,0 +1,1 @@
+tile 9908: 284569 stars, 4785 windows, max z 4.07 (230s)
