@@ -1,0 +1,3 @@
+tile 9904: 361462 stars, 4785 windows, max z 5.34 (400s)
+tile 9905: 346134 stars, 4785 windows, max z 8.54 (371s)
+tile 9777: 307446 stars, 4793 windows, max z 9.08 (371s)
