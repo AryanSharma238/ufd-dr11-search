@@ -1,0 +1,3 @@
+tile 5629: 196685 stars, 4790 windows, max z 4.41 (388s)
+tile 5628: 183710 stars, 4790 windows, max z 21.64 (343s)
+tile 5501: 179863 stars, 4781 windows, max z 5.21 (289s)
