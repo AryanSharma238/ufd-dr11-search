@@ -1,0 +1,6 @@
+tile 54: 96289 stars, 4788 windows, max z 5.96 (87s)
+tile 245: 151585 stars, 4776 windows, max z 3.78 (195s)
+tile 203: 165953 stars, 4787 windows, max z 4.56 (186s)
+tile 202: 159169 stars, 4789 windows, max z 3.51 (195s)
+tile 164: 170338 stars, 4786 windows, max z 3.49 (183s)
+tile 165: 179322 stars, 4772 windows, max z 4.08 (179s)
