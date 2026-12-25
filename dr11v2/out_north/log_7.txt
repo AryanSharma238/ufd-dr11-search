@@ -1,3 +1,8 @@
 tile 509: 139291 stars, 4787 windows, max z 4.23 (312s)
 tile 508: 138415 stars, 4783 windows, max z 3.59 (299s)
 tile 447: 141800 stars, 4784 windows, max z 3.66 (301s)
+tile 448: 134805 stars, 4783 windows, max z 4.27 (293s)
+tile 391: 133471 stars, 4787 windows, max z 3.66 (292s)
+tile 390: 142723 stars, 4787 windows, max z 3.50 (288s)
+tile 337: 141646 stars, 4781 windows, max z 4.19 (285s)
+tile 714: 122002 stars, 4781 windows, max z 3.50 (309s)
