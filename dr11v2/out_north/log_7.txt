@@ -1,0 +1,6 @@
+tile 2286: 138651 stars, 4777 windows, max z 3.25 (208s)
+tile 2285: 146511 stars, 4777 windows, max z 3.57 (181s)
+tile 2158: 145400 stars, 4780 windows, max z 3.73 (187s)
+tile 2159: 140412 stars, 4780 windows, max z 3.90 (198s)
+tile 2031: 135527 stars, 4762 windows, max z 3.92 (178s)
+tile 2030: 144691 stars, 4767 windows, max z 4.66 (181s)
