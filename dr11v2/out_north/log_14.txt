@@ -18,3 +18,102 @@ tile 50: 153364 stars, 4786 windows, max z 4.07 (179s)
 tile 101: 188308 stars, 4782 windows, max z 3.63 (200s)
 tile 75: 195184 stars, 4781 windows, max z 4.01 (188s)
 tile 74: 166222 stars, 4790 windows, max z 3.94 (186s)
+tile 52: 146625 stars, 4774 windows, max z 5.75 (152s)
+tile 53: 164865 stars, 4785 windows, max z 4.92 (183s)
+tile 35: 39625 stars, 4789 windows, max z 6.35 (42s)
+tile 34: 86791 stars, 4786 windows, max z 5.83 (128s)
+tile 20: 10439 stars, 4766 windows, max z 0.00 (2s)
+tile 51: 136084 stars, 4787 windows, max z 5.08 (188s)
+tile 33: 83152 stars, 4786 windows, max z 6.24 (106s)
+tile 32: 105936 stars, 4783 windows, max z 4.24 (156s)
+tile 18: 40795 stars, 4785 windows, max z 3.90 (25s)
+tile 19: 26609 stars, 4790 windows, max z 3.57 (11s)
+tile 9 skip: 0 stars
+tile 8 skip: 0 stars
+tile 2 skip: 0 stars
+tile 2866 skip: 0 stars
+tile 2874 skip: 0 stars
+tile 2873 skip: 0 stars
+tile 2746 skip: 0 stars
+tile 2870 skip: 0 stars
+tile 2869 skip: 0 stars
+tile 2742 skip: 0 stars
+tile 2872 skip: 0 stars
+tile 2871 skip: 0 stars
+tile 2744 skip: 0 stars
+tile 2745 skip: 0 stars
+tile 2617 skip: 0 stars
+tile 2616 skip: 0 stars
+tile 2489 skip: 0 stars
+tile 2743 skip: 0 stars
+tile 2615 skip: 0 stars
+tile 2614 skip: 0 stars
+tile 2487 skip: 0 stars
+tile 2488 skip: 0 stars
+tile 2360 skip: 0 stars
+tile 2359 skip: 0 stars
+tile 2232 skip: 0 stars
+tile 2876 skip: 0 stars
+tile 2875 skip: 0 stars
+tile 2748 skip: 0 stars
+tile 2749 skip: 0 stars
+tile 2621 skip: 0 stars
+tile 2620 skip: 0 stars
+tile 2493 skip: 0 stars
+tile 2747 skip: 0 stars
+tile 2619 skip: 0 stars
+tile 2618 skip: 0 stars
+tile 2491 skip: 0 stars
+tile 2492 skip: 0 stars
+tile 2364 skip: 0 stars
+tile 2363 skip: 0 stars
+tile 2236 skip: 0 stars
+tile 2494 skip: 0 stars
+tile 2366 skip: 0 stars
+tile 2365 skip: 0 stars
+tile 2238 skip: 0 stars
+tile 2239 skip: 0 stars
+tile 2111 skip: 0 stars
+tile 2110 skip: 0 stars
+tile 1983 skip: 0 stars
+tile 2237 skip: 0 stars
+tile 2109 skip: 0 stars
+tile 2108 skip: 0 stars
+tile 1981 skip: 0 stars
+tile 1982 skip: 0 stars
+tile 1859 skip: 0 stars
+tile 1858 skip: 0 stars
+tile 1739 skip: 0 stars
+tile 2490 skip: 0 stars
+tile 2362 skip: 0 stars
+tile 2361 skip: 0 stars
+tile 2234 skip: 0 stars
+tile 2235 skip: 0 stars
+tile 2107 skip: 0 stars
+tile 2106 skip: 0 stars
+tile 1979 skip: 0 stars
+tile 2233 skip: 0 stars
+tile 2105 skip: 0 stars
+tile 2104 skip: 0 stars
+tile 1977 skip: 0 stars
+tile 1978 skip: 0 stars
+tile 1855 skip: 0 stars
+tile 1854 skip: 0 stars
+tile 1735 skip: 0 stars
+tile 1980 skip: 0 stars
+tile 1857 skip: 0 stars
+tile 1856 skip: 0 stars
+tile 1737 skip: 0 stars
+tile 1738 skip: 0 stars
+tile 1623 skip: 0 stars
+tile 1622 skip: 0 stars
+tile 1511 skip: 0 stars
+tile 1736 skip: 0 stars
+tile 1621 skip: 0 stars
+tile 2868 skip: 0 stars
+tile 2867 skip: 0 stars
+tile 2740 skip: 0 stars
+tile 2741 skip: 0 stars
+tile 2613 skip: 0 stars
+tile 2612 skip: 0 stars
+tile 2485 skip: 0 stars
