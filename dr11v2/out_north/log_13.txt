@@ -1,3 +1,8 @@
 tile 587: 150042 stars, 4783 windows, max z 3.56 (308s)
 tile 521: 149127 stars, 4785 windows, max z 4.25 (291s)
 tile 520: 162532 stars, 4785 windows, max z 32.22 (302s)
+tile 458: 171382 stars, 4783 windows, max z 3.64 (299s)
+tile 459: 152733 stars, 4786 windows, max z 3.56 (300s)
+tile 401: 171875 stars, 4782 windows, max z 3.69 (296s)
+tile 400: 163818 stars, 4773 windows, max z 3.56 (290s)
+tile 346: 180831 stars, 4788 windows, max z 4.00 (294s)
