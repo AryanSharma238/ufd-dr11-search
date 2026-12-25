@@ -1,0 +1,4 @@
+tile 2455: 186683 stars, 4784 windows, max z 3.42 (263s)
+tile 2456: 200621 stars, 4784 windows, max z 4.21 (252s)
+tile 2328: 205606 stars, 4777 windows, max z 3.48 (253s)
+tile 2327: 194106 stars, 4777 windows, max z 4.17 (245s)
