@@ -1,0 +1,6 @@
+tile 983: 161508 stars, 4797 windows, max z 4.56 (204s)
+tile 982: 151441 stars, 4787 windows, max z 3.59 (182s)
+tile 896: 155593 stars, 4787 windows, max z 3.56 (197s)
+tile 897: 164657 stars, 4779 windows, max z 3.55 (192s)
+tile 815: 173000 stars, 4785 windows, max z 4.11 (184s)
+tile 814: 160239 stars, 4774 windows, max z 4.57 (180s)
