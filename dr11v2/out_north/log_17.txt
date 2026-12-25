@@ -1,3 +1,7 @@
 tile 405: 219902 stars, 4787 windows, max z 4.75 (314s)
 tile 404: 199824 stars, 4787 windows, max z 3.57 (306s)
 tile 350: 219244 stars, 4781 windows, max z 3.34 (293s)
+tile 733: 151594 stars, 4781 windows, max z 3.32 (312s)
+tile 659: 152836 stars, 4780 windows, max z 9.64 (302s)
+tile 658: 149066 stars, 4781 windows, max z 4.20 (290s)
+tile 588: 151835 stars, 4785 windows, max z 3.25 (288s)
