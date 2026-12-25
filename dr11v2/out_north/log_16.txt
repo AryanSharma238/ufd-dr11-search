@@ -58,3 +58,10 @@ tile 534 skip: 0 stars
 tile 471 skip: 0 stars
 tile 600: 240133 stars, 4787 windows, max z 10.47 (238s)
 tile 533: 110927 stars, 4787 windows, max z 7.91 (44s)
+tile 532: 336860 stars, 4784 windows, max z 6.61 (312s)
+tile 469: 208518 stars, 4784 windows, max z 9.23 (269s)
+tile 470: 18132 stars, 4796 windows, max z 0.00 (5s)
+tile 411 skip: 0 stars
+tile 410: 78439 stars, 4779 windows, max z 9.67 (60s)
+tile 355: 5143 stars, 4782 windows, max z 0.00 (4s)
+tile 744: 369873 stars, 4781 windows, max z 4.16 (321s)
