@@ -368,3 +368,8 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 - 7,443/7,443 tiles scanned. The last 2 tiles (10164, 10400) gave no candidates above thresholds.
 - v2retry14: 5 of 7 read, no passes; the other 2 re-queued (tag v2A18).
 - Pending: v2A17 (129 candidates) and v2A18 vetting. 6'/12' candidates outside the top 120 per batch remain unvetted.
+
+## Final batch and G4-only re-review, 2026-12-25
+- v2A17: 107 of 129 read, 1 pass; v2A18: 1 of 2, 0 pass. 23 unread re-queued (v2retry16).
+- A17_n648 (289.781,-42.307; b=-23): ~1.3x in all colours and magnitudes, mild concentration (1.8), galaxy z_ext 0.95, no random window matched in triage. No LVDB object within 6 deg. Weak, unresolved; not claimed.
+- All 29 G4-only rejects now screened (rereview_screen.jsonl + rereview_screen_g4.jsonl). Concentration >=3 besides Aquarius E: g68 (9.838,-67.485; SMC outskirts; 2.6% of random windows as rich) and n674 (293.272,-30.050; Sgr body; all colours and galaxies up; 3.7%). Neither claimed.
