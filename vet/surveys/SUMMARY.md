@@ -378,3 +378,7 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 - v2retry16: 17 of 23 read, no passes. v2retry17: 4 of 6 read, no passes.
 - Left UNREAD, not re-queued (dr11v2/cands_unread_final.csv): A17_n714 (298.8438,-14.7442; 1.5'), A17_n85 (49.7229,-9.0941; 6'). Neither is judged.
 - DR11 v2 south: scan complete (7443/7443). No confirmed new satellite. Scheduled checks stopped.
+
+## DR11 v2 NORTH started, 2026-12-25 ~03:00 UTC
+- 2129 tiles (surveys/dr11v2_north_tiles.json), Dec 32.8..88.5, output dr11v2/out_north. Imaging is BASS/MzLS (DR11 added no new northern data), not DECam.
+- Caveat: thresholds in v2cands.py were calibrated on the south; treat north pass rates with care. Vet with adapter dr11n_cone.
