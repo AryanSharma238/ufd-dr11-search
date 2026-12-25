@@ -1,0 +1,7 @@
+tile 2713: 236552 stars, 4785 windows, max z 3.36 (153s)
+tile 2585: 259889 stars, 4793 windows, max z 13.30 (123s)
+tile 2584: 235980 stars, 4793 windows, max z 10.60 (123s)
+tile 2457: 235838 stars, 4784 windows, max z 37.05 (124s)
+tile 2711: 199909 stars, 4785 windows, max z 4.02 (131s)
+tile 2583: 197640 stars, 4793 windows, max z 4.17 (121s)
+tile 2582: 181825 stars, 4793 windows, max z 4.15 (119s)
