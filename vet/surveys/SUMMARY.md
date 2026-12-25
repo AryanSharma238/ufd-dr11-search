@@ -402,3 +402,9 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 - 1959/2129 tiles (run 51802983186, 6 jobs still running).
 - v2N4: 2 of 4 read, no passes; 2 re-queued with N5.
 - N5: 20 new candidates (1 small-window), sent to vetting.
+
+## DR11 v2 north: first pass, N5_v81 (217.8703,+39.8322; 3'; l=70.8 b=65.7)
+- v2N5: 21 of 22 read, 1 pass (first in the north).
+- triage (north): PSF 114 vs 66, blue 43 vs 20.5, galaxies 159 vs 169, E(B-V) 0.011, no random window as rich. screen.py: conc 2.36, z_ext 0.49, dcol -0.43.
+- No LVDB object within 4.8 deg; not among UNIONS 2611.34775 four. SIMBAD unavailable; unnamed 2612.17300 candidates not checkable. DR9 cutout: no visible clump (spiral galaxy ~1.6' away).
+- Status: unconfirmed; follow up (independent imaging, e.g. UNIONS/PS1) before any claim.
