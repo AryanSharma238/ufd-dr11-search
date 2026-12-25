@@ -1,0 +1,22 @@
+tile 2739 skip: 0 stars
+tile 2611 skip: 0 stars
+tile 2484 skip: 0 stars
+tile 2486 skip: 0 stars
+tile 2358 skip: 0 stars
+tile 2357 skip: 0 stars
+tile 2230 skip: 0 stars
+tile 2231 skip: 0 stars
+tile 2103 skip: 0 stars
+tile 1976 skip: 0 stars
+tile 1853 skip: 0 stars
+tile 2853 skip: 0 stars
+tile 2852: 10874 stars, 4781 windows, max z 0.00 (2s)
+tile 2851: 344015 stars, 4781 windows, max z 10.26 (145s)
+tile 2724: 265235 stars, 4785 windows, max z 11.05 (89s)
+tile 2725 skip: 0 stars
+tile 2597: 1319 stars, 4793 windows, max z 0.00 (2s)
+tile 2596: 223537 stars, 4793 windows, max z 11.17 (51s)
+tile 2469: 215721 stars, 4784 windows, max z 11.44 (52s)
+tile 2723: 631936 stars, 4785 windows, max z 5.58 (214s)
+tile 2595: 557698 stars, 4793 windows, max z 5.96 (215s)
+tile 2594: 594971 stars, 4793 windows, max z 4.15 (231s)
