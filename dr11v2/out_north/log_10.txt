@@ -1,0 +1,5 @@
+tile 1067: 123059 stars, 4782 windows, max z 3.86 (242s)
+tile 977: 126420 stars, 4783 windows, max z 3.87 (212s)
+tile 976: 125932 stars, 4779 windows, max z 5.34 (206s)
+tile 890: 128549 stars, 4784 windows, max z 3.66 (220s)
+tile 1069: 128747 stars, 4779 windows, max z 5.09 (216s)
