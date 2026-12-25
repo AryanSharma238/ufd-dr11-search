@@ -1,0 +1,3 @@
+tile 405: 219902 stars, 4787 windows, max z 4.75 (314s)
+tile 404: 199824 stars, 4787 windows, max z 3.57 (306s)
+tile 350: 219244 stars, 4781 windows, max z 3.34 (293s)
