@@ -373,3 +373,8 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 - v2A17: 107 of 129 read, 1 pass; v2A18: 1 of 2, 0 pass. 23 unread re-queued (v2retry16).
 - A17_n648 (289.781,-42.307; b=-23): ~1.3x in all colours and magnitudes, mild concentration (1.8), galaxy z_ext 0.95, no random window matched in triage. No LVDB object within 6 deg. Weak, unresolved; not claimed.
 - All 29 G4-only rejects now screened (rereview_screen.jsonl + rereview_screen_g4.jsonl). Concentration >=3 besides Aquarius E: g68 (9.838,-67.485; SMC outskirts; 2.6% of random windows as rich) and n674 (293.272,-30.050; Sgr body; all colours and galaxies up; 3.7%). Neither claimed.
+
+## Last retries, 2026-12-25 ~02:55 UTC
+- v2retry16: 17 of 23 read, no passes. v2retry17: 4 of 6 read, no passes.
+- Left UNREAD, not re-queued (dr11v2/cands_unread_final.csv): A17_n714 (298.8438,-14.7442; 1.5'), A17_n85 (49.7229,-9.0941; 6'). Neither is judged.
+- DR11 v2 south: scan complete (7443/7443). No confirmed new satellite. Scheduled checks stopped.
