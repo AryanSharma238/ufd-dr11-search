@@ -1,0 +1,3 @@
+tile 1343: 122514 stars, 4770 windows, max z 3.49 (310s)
+tile 1342: 124485 stars, 4772 windows, max z 3.56 (302s)
+tile 1241: 127433 stars, 4785 windows, max z 3.54 (302s)
