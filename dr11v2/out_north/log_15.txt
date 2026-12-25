@@ -1,0 +1,7 @@
+tile 590: 155464 stars, 4787 windows, max z 3.92 (145s)
+tile 737: 181230 stars, 4777 windows, max z 4.28 (142s)
+tile 663: 194358 stars, 4787 windows, max z 4.64 (136s)
+tile 662: 173046 stars, 4792 windows, max z 4.56 (123s)
+tile 592: 190018 stars, 4782 windows, max z 4.12 (122s)
+tile 593: 212116 stars, 4786 windows, max z 4.51 (133s)
+tile 527: 219964 stars, 4786 windows, max z 3.33 (134s)
