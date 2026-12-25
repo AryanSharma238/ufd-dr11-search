@@ -1,0 +1,4 @@
+tile 1369: 167765 stars, 4770 windows, max z 4.06 (248s)
+tile 1368: 159207 stars, 4772 windows, max z 3.50 (238s)
+tile 1266: 160354 stars, 4785 windows, max z 4.13 (240s)
+tile 1945: 188920 stars, 4771 windows, max z 3.87 (267s)
