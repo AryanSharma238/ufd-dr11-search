@@ -1,0 +1,69 @@
+tile 143 skip: 0 stars
+tile 142 skip: 0 stars
+tile 111 skip: 0 stars
+tile 176 skip: 0 stars
+tile 141 skip: 0 stars
+tile 140 skip: 0 stars
+tile 109 skip: 0 stars
+tile 110 skip: 0 stars
+tile 83 skip: 0 stars
+tile 82 skip: 0 stars
+tile 59 skip: 0 stars
+tile 256 skip: 0 stars
+tile 213 skip: 0 stars
+tile 212: 35742 stars, 4789 windows, max z 6.70 (16s)
+tile 173: 2814 stars, 4786 windows, max z 0.00 (1s)
+tile 174 skip: 0 stars
+tile 139 skip: 0 stars
+tile 138 skip: 0 stars
+tile 107 skip: 0 stars
+tile 172: 135950 stars, 4781 windows, max z 5.97 (83s)
+tile 137: 97271 stars, 4787 windows, max z 5.33 (54s)
+tile 136: 218791 stars, 4789 windows, max z 3.73 (128s)
+tile 105: 188485 stars, 4779 windows, max z 4.45 (119s)
+tile 106: 62329 stars, 4782 windows, max z 5.82 (35s)
+tile 79: 24681 stars, 4793 windows, max z 0.00 (1s)
+tile 78: 112816 stars, 4776 windows, max z 6.05 (94s)
+tile 55: 33462 stars, 4786 windows, max z 6.74 (4s)
+tile 108 skip: 0 stars
+tile 81 skip: 0 stars
+tile 80 skip: 0 stars
+tile 57 skip: 0 stars
+tile 58 skip: 0 stars
+tile 39 skip: 0 stars
+tile 38 skip: 0 stars
+tile 23 skip: 0 stars
+tile 56 skip: 9 stars
+tile 37 skip: 0 stars
+tile 36 skip: 0 stars
+tile 21 skip: 0 stars
+tile 22 skip: 0 stars
+tile 11 skip: 0 stars
+tile 10 skip: 0 stars
+tile 3 skip: 0 stars
+tile 2754 skip: 0 stars
+tile 2753 skip: 0 stars
+tile 2626 skip: 0 stars
+tile 2878 skip: 0 stars
+tile 2877 skip: 0 stars
+tile 2750 skip: 0 stars
+tile 2752 skip: 0 stars
+tile 2879 skip: 0 stars
+tile 2624 skip: 0 stars
+tile 2625 skip: 0 stars
+tile 2497 skip: 0 stars
+tile 2496 skip: 0 stars
+tile 2369 skip: 0 stars
+tile 2751 skip: 0 stars
+tile 2623 skip: 0 stars
+tile 2622 skip: 0 stars
+tile 2495 skip: 0 stars
+tile 2368 skip: 0 stars
+tile 2240 skip: 0 stars
+tile 2367 skip: 0 stars
+tile 2112 skip: 0 stars
+tile 2818: 106751 stars, 4781 windows, max z 37.05 (123s)
+tile 2817: 103904 stars, 4781 windows, max z 9.83 (113s)
+tile 2690: 108097 stars, 4785 windows, max z 31.15 (124s)
+tile 2814: 96553 stars, 4781 windows, max z 3.91 (123s)
+tile 2813: 96320 stars, 4781 windows, max z 3.53 (112s)
