@@ -82,3 +82,8 @@ tile 1603 skip: 0 stars
 tile 1602: 105552 stars, 4778 windows, max z 9.68 (43s)
 tile 1491: 152664 stars, 4780 windows, max z 10.76 (30s)
 tile 1716: 352154 stars, 4773 windows, max z 10.25 (222s)
+tile 1601: 400909 stars, 4779 windows, max z 9.68 (182s)
+tile 1600: 511289 stars, 4782 windows, max z 4.71 (218s)
+tile 1489: 507903 stars, 4780 windows, max z 4.97 (216s)
+tile 1490: 439432 stars, 4778 windows, max z 6.82 (217s)
+tile 1383: 474743 stars, 4781 windows, max z 7.83 (219s)
