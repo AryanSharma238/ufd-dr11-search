@@ -1,0 +1,7 @@
+tile 15: 5841 stars, 4785 windows, max z 0.00 (10s)
+tile 16: 48954 stars, 4790 windows, max z 4.12 (32s)
+tile 7 skip: 0 stars
+tile 6 skip: 0 stars
+tile 1 skip: 0 stars
+tile 2834: 138515 stars, 4781 windows, max z 3.85 (189s)
+tile 2833: 128386 stars, 4781 windows, max z 3.69 (175s)
