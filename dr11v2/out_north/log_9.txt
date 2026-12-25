@@ -1,0 +1,3 @@
+tile 1828: 272447 stars, 4768 windows, max z 3.53 (352s)
+tile 1710: 280901 stars, 4774 windows, max z 3.98 (335s)
+tile 2458: 239110 stars, 4784 windows, max z 3.61 (331s)
