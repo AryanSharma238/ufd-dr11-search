@@ -1,0 +1,4 @@
+tile 2706: 147711 stars, 4785 windows, max z 3.33 (311s)
+tile 2830: 132972 stars, 4781 windows, max z 3.81 (292s)
+tile 2829: 137008 stars, 4781 windows, max z 4.53 (280s)
+tile 2702: 137478 stars, 4785 windows, max z 3.09 (292s)
