@@ -1,0 +1,3 @@
+tile 587: 150042 stars, 4783 windows, max z 3.56 (308s)
+tile 521: 149127 stars, 4785 windows, max z 4.25 (291s)
+tile 520: 162532 stars, 4785 windows, max z 32.22 (302s)
