@@ -1,3 +1,7 @@
 tile 2714: 253393 stars, 4785 windows, max z 3.60 (335s)
 tile 2838: 175907 stars, 4781 windows, max z 3.51 (307s)
 tile 2837: 165148 stars, 4781 windows, max z 4.03 (301s)
+tile 2710: 184228 stars, 4785 windows, max z 4.74 (309s)
+tile 2840: 198865 stars, 4781 windows, max z 4.02 (298s)
+tile 2839: 192731 stars, 4781 windows, max z 3.60 (295s)
+tile 2712: 216518 stars, 4785 windows, max z 3.88 (309s)
