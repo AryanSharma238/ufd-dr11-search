@@ -1,0 +1,2 @@
+name,ra,dec,z_scan,scale,z_star,n_win,exp_win,cov_win,cov_ring,local_frac_higher,ddepth,z_bright,G1,G2,G3,G4,G5,gaia_n_win,gaia_pm_z,gaia_pm_excess,G6_gaia_support,known,known_sep,ned_clusters,PASS
+N3_v32,281.3946368645925,81.68537621076388,6.736017882072373,3.0,1.1056811388826655,85,74.89959394610557,1.0,0.38972809667673713,0.09027777777777778,0.017892837524414062,1.501668143528434,False,False,True,False,False,40,0.3900258759217699,2.7142857142857144,False,draco_3,360.6700634860027,[TKK2018] 6387,False
