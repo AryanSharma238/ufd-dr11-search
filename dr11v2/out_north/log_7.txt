@@ -1,0 +1,3 @@
+tile 2714: 253393 stars, 4785 windows, max z 3.60 (335s)
+tile 2838: 175907 stars, 4781 windows, max z 3.51 (307s)
+tile 2837: 165148 stars, 4781 windows, max z 4.03 (301s)
