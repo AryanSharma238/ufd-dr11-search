@@ -41,3 +41,7 @@ tile 827 skip: 0 stars
 tile 826: 178014 stars, 4782 windows, max z 9.44 (100s)
 tile 747: 125511 stars, 4781 windows, max z 9.71 (62s)
 tile 908: 476111 stars, 4787 windows, max z 5.40 (333s)
+tile 825: 459145 stars, 4780 windows, max z 6.80 (316s)
+tile 824: 432554 stars, 4783 windows, max z 4.54 (313s)
+tile 745: 426337 stars, 4784 windows, max z 4.25 (307s)
+tile 746: 409522 stars, 4784 windows, max z 5.75 (306s)
