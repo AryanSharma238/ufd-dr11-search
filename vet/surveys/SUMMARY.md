@@ -382,3 +382,8 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 ## DR11 v2 NORTH started, 2026-12-25 ~03:00 UTC
 - 2129 tiles (surveys/dr11v2_north_tiles.json), Dec 32.8..88.5, output dr11v2/out_north. Imaging is BASS/MzLS (DR11 added no new northern data), not DECam.
 - Caveat: thresholds in v2cands.py were calibrated on the south; treat north pass rates with care. Vet with adapter dr11n_cone.
+
+## DR11 v2 north, 2026-12-25 ~08:50 UTC
+- 444/2129 tiles collected (run 51715566256 still running).
+- v2N1: 5 of 8 read, no passes; 3 re-queued with batch N2.
+- N2: 8 new candidates (all 6'/12'), sent to vetting (v2N2).
