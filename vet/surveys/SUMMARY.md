@@ -409,3 +409,4 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 - No LVDB object within 4.8 deg; not among UNIONS 2611.34775 four. SIMBAD unavailable; unnamed 2612.17300 candidates not checkable. DR9 cutout: no visible clump (spiral galaxy ~1.6' away).
 - Status: unconfirmed; follow up (independent imaging, e.g. UNIONS/PS1) before any claim.
 - N5_v81 PS1 DR2 check (VizieR II/349, r-rKron<0.05; 3' vs 5-20' ring): all g<22.5 37 vs 26.1 (2.6% random circles as rich); blue (g-r -0.2..0.6) 26 vs 12.0, g<21.5 18 vs 7.8 (0 of 2000). Excess is not a BASS-only artifact; same stars, so not an independent test against chance.
+- North 2026-12-25 21:00 UTC: 2003/2129 tiles (run 51802983186 hit time limit); no new candidates from the 44 new tiles. v2N6 = 1 retry only. Relaunched scan on 126 tiles.
