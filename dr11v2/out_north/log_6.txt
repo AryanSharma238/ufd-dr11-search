@@ -1,0 +1,5 @@
+tile 1328: 332299 stars, 4778 windows, max z 4.71 (236s)
+tile 1227: 316523 stars, 4781 windows, max z 3.50 (211s)
+tile 1228: 280877 stars, 4780 windows, max z 3.47 (207s)
+tile 1131: 273975 stars, 4784 windows, max z 4.31 (193s)
+tile 1130: 304060 stars, 4777 windows, max z 4.00 (199s)
