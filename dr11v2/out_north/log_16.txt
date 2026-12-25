@@ -1,3 +1,7 @@
 tile 1082: 301974 stars, 4768 windows, max z 4.15 (334s)
 tile 991: 296149 stars, 4772 windows, max z 3.32 (312s)
 tile 990: 264115 stars, 4848 windows, max z 4.47 (324s)
+tile 903: 262717 stars, 4823 windows, max z 3.64 (331s)
+tile 1084: 386197 stars, 4779 windows, max z 3.87 (342s)
+tile 993: 375691 stars, 4776 windows, max z 12.29 (308s)
+tile 992: 327362 stars, 4784 windows, max z 3.22 (312s)
