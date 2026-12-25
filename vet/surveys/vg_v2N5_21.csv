@@ -1,0 +1,2 @@
+name,ra,dec,z_scan,scale,z_star,n_win,exp_win,cov_win,cov_ring,local_frac_higher,ddepth,z_bright,G1,G2,G3,G4,G5,gaia_n_win,gaia_pm_z,gaia_pm_excess,G6_gaia_support,known,known_sep,ned_clusters,PASS
+N4_N4_v38,282.425203246888,54.040912303861255,5.66272821255193,6.0,0.0,843,860.8691097294871,0.9918404351767904,0.9649982800137599,1.0,-0.022869110107421875,0.0,False,False,True,False,True,235,-0.323563326472241,4.523809523809524,False,ngc_6789,630.4391888703727,,False
