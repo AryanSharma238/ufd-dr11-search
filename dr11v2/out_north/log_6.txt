@@ -1,3 +1,8 @@
 tile 2290: 129833 stars, 4777 windows, max z 4.09 (313s)
 tile 2289: 129568 stars, 4777 windows, max z 3.44 (289s)
 tile 2162: 128031 stars, 4780 windows, max z 4.56 (294s)
+tile 2163: 125319 stars, 4780 windows, max z 4.23 (308s)
+tile 2035: 116991 stars, 4764 windows, max z 3.16 (286s)
+tile 2034: 125866 stars, 4765 windows, max z 3.86 (286s)
+tile 1909: 120608 stars, 4768 windows, max z 3.36 (306s)
+tile 2161: 128039 stars, 4780 windows, max z 4.25 (309s)
