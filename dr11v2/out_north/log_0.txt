@@ -1,0 +1,63 @@
+tile 2770 skip: 0 stars
+tile 2769 skip: 0 stars
+tile 2642 skip: 0 stars
+tile 2766 skip: 0 stars
+tile 2765 skip: 0 stars
+tile 2638 skip: 0 stars
+tile 2768 skip: 0 stars
+tile 2767 skip: 0 stars
+tile 2640 skip: 0 stars
+tile 2641 skip: 0 stars
+tile 2513 skip: 0 stars
+tile 2512 skip: 0 stars
+tile 2385 skip: 0 stars
+tile 2639 skip: 0 stars
+tile 2511 skip: 0 stars
+tile 2510 skip: 0 stars
+tile 2383 skip: 0 stars
+tile 2384 skip: 0 stars
+tile 2256 skip: 0 stars
+tile 2255 skip: 0 stars
+tile 2128 skip: 0 stars
+tile 2774 skip: 0 stars
+tile 2773 skip: 0 stars
+tile 2646 skip: 0 stars
+tile 1325 skip: 0 stars
+tile 1224 skip: 0 stars
+tile 2772 skip: 0 stars
+tile 2771 skip: 0 stars
+tile 2644 skip: 0 stars
+tile 2645 skip: 0 stars
+tile 2517 skip: 0 stars
+tile 2516 skip: 0 stars
+tile 2389 skip: 0 stars
+tile 2643 skip: 0 stars
+tile 2515 skip: 0 stars
+tile 2514 skip: 0 stars
+tile 2387 skip: 0 stars
+tile 2388 skip: 0 stars
+tile 2260 skip: 0 stars
+tile 2259 skip: 0 stars
+tile 2386 skip: 0 stars
+tile 2258 skip: 0 stars
+tile 2257 skip: 0 stars
+tile 2130 skip: 0 stars
+tile 2131 skip: 0 stars
+tile 2002 skip: 0 stars
+tile 2129 skip: 0 stars
+tile 2001 skip: 0 stars
+tile 2000 skip: 0 stars
+tile 1876 skip: 0 stars
+tile 1127: 9922 stars, 4778 windows, max z 0.32 (6s)
+tile 1034: 61650 stars, 4773 windows, max z 9.26 (35s)
+tile 1033 skip: 0 stars
+tile 945: 113788 stars, 4773 windows, max z 6.58 (65s)
+tile 944 skip: 0 stars
+tile 860: 120390 stars, 4774 windows, max z 9.17 (94s)
+tile 859 skip: 0 stars
+tile 779: 94439 stars, 4782 windows, max z 8.12 (30s)
+tile 778 skip: 0 stars
+tile 702: 32749 stars, 4783 windows, max z 0.00 (4s)
+tile 777 skip: 0 stars
+tile 700 skip: 0 stars
+tile 701 skip: 0 stars
