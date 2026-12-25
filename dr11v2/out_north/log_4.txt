@@ -1,3 +1,7 @@
 tile 1343: 122514 stars, 4770 windows, max z 3.49 (310s)
 tile 1342: 124485 stars, 4772 windows, max z 3.56 (302s)
 tile 1241: 127433 stars, 4785 windows, max z 3.54 (302s)
+tile 1914: 123634 stars, 4771 windows, max z 4.68 (320s)
+tile 1793: 122636 stars, 4776 windows, max z 3.58 (304s)
+tile 1792: 125796 stars, 4765 windows, max z 3.73 (298s)
+tile 1675: 116993 stars, 4779 windows, max z 3.74 (300s)
