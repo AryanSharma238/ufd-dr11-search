@@ -1,0 +1,2 @@
+name,ra,dec,z_scan,scale,z_star,n_win,exp_win,cov_win,cov_ring,local_frac_higher,ddepth,z_bright,G1,G2,G3,G4,G5,gaia_n_win,gaia_pm_z,gaia_pm_excess,G6_gaia_support,known,known_sep,ned_clusters,PASS
+N5_v81,217.8703096982831,39.83218745348928,5.703974458974985,3.0,5.057361384166437,114,67.92575757575759,1.0,0.9898762654668165,0.0,0.032470703125,2.3334528418464684,True,True,True,True,True,20,1.17797651214445,2.0,False,ddo_190-gc1,291.4198995891531,,True

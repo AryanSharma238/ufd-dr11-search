@@ -1,0 +1,2 @@
+name,ra,dec,z_scan,scale,z_star,n_win,exp_win,cov_win,cov_ring,local_frac_higher,ddepth,z_bright,G1,G2,G3,G4,G5,gaia_n_win,gaia_pm_z,gaia_pm_excess,G6_gaia_support,known,known_sep,ned_clusters,PASS
+N5_v44,201.70762768564228,33.49716829582363,10.754517139571028,12.0,8.120937937286921,1221,958.4870125663667,0.9976798143851509,0.9871109483705603,0.05,0.07077980041503906,6.302200212949442,True,False,True,True,True,192,2.577553463733344,29.095238095238095,True,canes_venatici_1,15.435301330891471,[EKL2017] ECO 0617,False
