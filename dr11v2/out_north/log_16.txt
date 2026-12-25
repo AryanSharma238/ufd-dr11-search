@@ -95,3 +95,25 @@ tile 253: 233517 stars, 4793 windows, max z 4.35 (309s)
 tile 254: 235887 stars, 4784 windows, max z 4.81 (301s)
 tile 211: 185447 stars, 4778 windows, max z 4.27 (295s)
 tile 210: 234457 stars, 4789 windows, max z 5.02 (297s)
+tile 171: 230443 stars, 4790 windows, max z 4.01 (295s)
+tile 472 skip: 0 stars
+tile 413 skip: 0 stars
+tile 412 skip: 0 stars
+tile 357 skip: 0 stars
+tile 358 skip: 0 stars
+tile 307 skip: 0 stars
+tile 306 skip: 0 stars
+tile 259 skip: 0 stars
+tile 356 skip: 0 stars
+tile 305 skip: 0 stars
+tile 304 skip: 0 stars
+tile 257 skip: 0 stars
+tile 258 skip: 0 stars
+tile 215 skip: 0 stars
+tile 214 skip: 0 stars
+tile 175 skip: 0 stars
+tile 260 skip: 0 stars
+tile 217 skip: 0 stars
+tile 216 skip: 0 stars
+tile 177 skip: 0 stars
+tile 178 skip: 0 stars
