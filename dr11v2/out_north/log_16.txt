@@ -65,3 +65,7 @@ tile 411 skip: 0 stars
 tile 410: 78439 stars, 4779 windows, max z 9.67 (60s)
 tile 355: 5143 stars, 4782 windows, max z 0.00 (4s)
 tile 744: 369873 stars, 4781 windows, max z 4.16 (321s)
+tile 669: 367982 stars, 4788 windows, max z 4.84 (315s)
+tile 668: 322660 stars, 4790 windows, max z 3.84 (319s)
+tile 597: 317024 stars, 4782 windows, max z 3.82 (307s)
+tile 598: 363795 stars, 4772 windows, max z 4.06 (302s)
