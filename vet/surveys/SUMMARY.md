@@ -397,3 +397,8 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 - 1005/2129 tiles; run 51715566256 ended (time limit). Relaunched on 1124 remaining (dr11v2_north_todo.json).
 - v2N3: 12 of 12 read, no passes (north so far: 0 passes).
 - N4: 4 new candidates (2 small-window), sent to vetting.
+
+## DR11 v2 north, 2026-12-25 ~19:00 UTC
+- 1959/2129 tiles (run 51802983186, 6 jobs still running).
+- v2N4: 2 of 4 read, no passes; 2 re-queued with N5.
+- N5: 20 new candidates (1 small-window), sent to vetting.
