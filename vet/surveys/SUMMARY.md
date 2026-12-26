@@ -415,3 +415,9 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 ## Candidate tally 2026-12-26 ~00:20 UTC
 - South: 6259 candidates; 2737 read (92 passed automatic check, 2645 failed); 29 unread (correction: not 2) -> cands_leftover.csv, tag v2left; 3493 never vetted (6'/12') -> cands_rest1-3.csv, tags v2rest1-3.
 - North so far: 68; 57 read, 1 pass (N5_v81), 1 unread, 10 in v2N7.
+
+## N5_v81 deep/kinematic check (2026-12-26): DOWNGRADED, very unlikely a satellite
+- CFHT MegaPipe.334.260 r cutout (CADC): blue stars g<23 in 3' are point sources (21/22); not galaxy contamination.
+- But the bright blue stars (same colour g-r~0.3-0.5) span g=18-23, not a single-distance old population.
+- DESI DR1 (VizieR V/161): 4 of them have RV -45, -34, -70, -176 km/s. Gaia DR3 proper motions of the brighter ones scatter by several mas/yr. Unrelated field stars.
+- Verdict: chance superposition most likely. A very faint system below g~22 cannot be excluded, but there is no positive evidence for one.
