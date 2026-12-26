@@ -1,0 +1,2 @@
+tile 69: 177355 stars, 4781 windows, max z 3.75 (316s)
+tile 68: 184262 stars, 4790 windows, max z 4.17 (309s)
