@@ -421,3 +421,5 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 - But the bright blue stars (same colour g-r~0.3-0.5) span g=18-23, not a single-distance old population.
 - DESI DR1 (VizieR V/161): 4 of them have RV -45, -34, -70, -176 km/s. Gaia DR3 proper motions of the brighter ones scatter by several mas/yr. Unrelated field stars.
 - Verdict: chance superposition most likely. A very faint system below g~22 cannot be excluded, but there is no positive evidence for one.
+- North 2026-12-26 02:00 UTC: 2121/2129 tiles (8 relaunched). v2N7: 14 of 18 read, 0 pass (4 unread are M13 field, not retried). v2N8: 1 new candidate sent.
+- South leftovers v2left: 23 of 29 read, 0 pass; 6 unread after repeated timeouts (y18,y70,y102,y121,y131,y134), not retried again.

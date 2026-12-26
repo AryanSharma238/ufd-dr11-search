@@ -1,0 +1,2 @@
+name,ra,dec,z_scan,scale,error
+N7_v12,250.42487079820705,36.668899655999454,30.77494171580465,12.0,URLError(TimeoutError('timed out'))
