@@ -1,0 +1,1 @@
+tile 94: 169703 stars, 4782 windows, max z 3.83 (308s)
