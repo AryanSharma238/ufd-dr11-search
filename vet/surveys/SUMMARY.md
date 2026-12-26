@@ -437,5 +437,5 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 - Cuts that removed known dwarfs: plane |b|<=20 (Carina II, III), Abell 15' (Horologium I), large-galaxy (classical dwarfs, harmless). 
 - 2026-12-26 ~05:00 UTC interim: 4383 positions read, 254 pass G1235 (74 faint-only). screen.py on 28 newest shortlisted (25 done): none with conc>=3; no lead. North 2125/2129.
 
-2026-12-26 07:00 UTC check. Unfinished runs: unread about 1,131/3,493 (rest), 969/4,769 (band), 385/561 (cut; 176 read). new.py: 5,060 unique positions read, 310 pass (91 faint-only; includes known objects). North scan 2,125/2,129 (4 tiles failed twice, stopping); no new north candidates; v2N8 no pass.
+2026-12-26 07:00 UTC check. Runs unfinished. READ so far: 1,131/3,493 (rest), 969/4,769 (band), 176/561 (cut). new.py: 5,060 unique positions read, 310 pass (91 faint-only; includes known objects). North scan 2,125/2,129 (4 tiles failed twice, stopping); no new north candidates; v2N8 no pass.
 Screened 14 newest shortlisted south + 5 north band passes: none has conc>=3. Closest: bn9 (180.13,+80.55; 3'; conc 2.94, z_all 6.78, z_bright 5.45) - keep, not yet catalog-checked; b762 (319.80,-32.15; conc 2.60). DR9/DR10 cutouts of both show no obvious clump.
