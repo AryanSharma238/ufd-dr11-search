@@ -1,0 +1,2 @@
+name,ra,dec,z_scan,scale,error
+cn5,252.05728573761783,50.955806948804906,7.750090152628605,6.0,URLError(TimeoutError('timed out'))
