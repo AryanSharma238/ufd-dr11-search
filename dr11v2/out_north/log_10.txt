@@ -1,0 +1,2 @@
+tile 809: 133718 stars, 4783 windows, max z 4.05 (316s)
+tile 808: 132277 stars, 4785 windows, max z 3.79 (295s)
