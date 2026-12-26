@@ -1,0 +1,7 @@
+{'name': 'bn1', 'ra': 288.27, 'dec': 73.72, 'z_scan': 5.38, 'scale': 3.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'bn31', 'ra': 215.21, 'dec': 82.9, 'z_scan': 4.61, 'scale': 3.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'bn61', 'ra': 281.4, 'dec': 79.69, 'z_scan': 4.45, 'scale': 1.5, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'bn91', 'ra': 210.03, 'dec': 55.57, 'z_scan': 4.94, 'scale': 6.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'bn121', 'ra': 259.84, 'dec': 58.62, 'z_scan': 6.43, 'scale': 12.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'bn151', 'ra': 261.06, 'dec': 41.13, 'z_scan': 4.4, 'scale': 6.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'bn181', 'ra': 111.08, 'dec': 48.84, 'z_scan': 4.23, 'scale': 6.0, 'error': "URLError(TimeoutError('timed out'))"}
