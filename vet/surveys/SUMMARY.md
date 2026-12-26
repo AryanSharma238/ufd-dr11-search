@@ -429,3 +429,9 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 - Galaxy-cluster cuts (Abell 15', WHL/redMaPPer 4') and 9 never-listed south candidates now queued for vetting (tags v2cut, v2cutN).
 - vet_generic: G4 (bright-star excess) is now a warning (faint_only), not a veto. Older runs: recompute PASS from G1,G2,G3,G5.
 - Not vetted: |b|<=20, Magellanic zones, incomplete coverage, near known objects. Below-threshold windows stay in raw files. CWoLa was not run at 1.5'/3' (blue-density channel only).
+
+## Rule audit on real satellites, 2026-12-26 (surveys/audit_known.py)
+- Scan cutoff keeps 33/41 known (tuning) vs 4/11 newly published (held out; also fainter) -> evidence of over-tuning.
+- Old G4 bright cut fails 6/10 held-out vs 3/27 tuning (partial run). Now a warning only.
+- Cutoff lowered to 0.8x for vetting: 4769 extra candidates (dr11v2/cands_band_*.csv, tags v2band1-4, v2bandN1). Recovers Indus C and SCOUT 1 as candidates. NB: the held-out set has now informed the rules; it is no longer a blind test.
+- Cuts that removed known dwarfs: plane |b|<=20 (Carina II, III), Abell 15' (Horologium I), large-galaxy (classical dwarfs, harmless). 
