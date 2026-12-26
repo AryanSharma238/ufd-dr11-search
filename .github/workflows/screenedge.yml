@@ -1,0 +1,23 @@
+name: screen-edge
+on:
+  workflow_dispatch:
+    inputs:
+      dataset: {required: true}
+      cands: {required: true}
+permissions: {contents: write}
+jobs:
+  screen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    strategy: {fail-fast: false, max-parallel: 8, matrix: {job: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q numpy pandas scipy healpy fitsio
+      - run: |
+          mkdir -p scredge
+          python -c "import pandas as pd; d=pd.read_csv('${{ inputs.cands }}').sort_values(['ra','dec']); n=len(d); j=${{ matrix.job }}; d.iloc[j*n//20:(j+1)*n//20].to_csv('part.csv',index=False)"
+          DATASET=${{ inputs.dataset }} SWEEP_DIR=/tmp/sw SWEEP_KEEP=4 timeout 320m python surveys/screen_edge.py 0 1 part.csv scredge/${{ inputs.dataset }}_${{ matrix.job }}.jsonl > scredge/${{ inputs.dataset }}_${{ matrix.job }}.log 2>&1 || true
+          git config user.name vet-bot; git config user.email actions@users.noreply.github.com
+          B=se/${{ github.run_id }}-${{ matrix.job }}; git checkout -q -b $B; git add -f scredge; git commit -qm screen; git push -qf origin $B
