@@ -1,0 +1,2 @@
+tile 657: 145109 stars, 4783 windows, max z 3.68 (202s)
+tile 656: 142494 stars, 4780 windows, max z 4.41 (185s)
