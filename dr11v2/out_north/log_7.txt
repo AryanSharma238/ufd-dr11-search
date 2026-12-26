@@ -1,0 +1,2 @@
+tile 892: 132605 stars, 4785 windows, max z 3.89 (307s)
+tile 893: 134363 stars, 4790 windows, max z 3.78 (291s)
