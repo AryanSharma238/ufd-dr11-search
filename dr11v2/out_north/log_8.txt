@@ -1,0 +1,2 @@
+tile 811: 141284 stars, 4785 windows, max z 3.60 (149s)
+tile 810: 139266 stars, 4783 windows, max z 3.58 (129s)
