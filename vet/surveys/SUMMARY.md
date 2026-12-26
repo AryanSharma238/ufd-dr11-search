@@ -423,3 +423,9 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 - Verdict: chance superposition most likely. A very faint system below g~22 cannot be excluded, but there is no positive evidence for one.
 - North 2026-12-26 02:00 UTC: 2121/2129 tiles (8 relaunched). v2N7: 14 of 18 read, 0 pass (4 unread are M13 field, not retried). v2N8: 1 new candidate sent.
 - South leftovers v2left: 23 of 29 read, 0 pass; 6 unread after repeated timeouts (y18,y70,y102,y121,y131,y134), not retried again.
+
+## Full candidate ledger, 2026-12-26 (surveys/ledger.py -> dr11v2/ledger.csv.gz)
+- All scan windows are saved (south 34.4M, north 7.7M); ledger lists each above-threshold window with the filter that removed it.
+- Galaxy-cluster cuts (Abell 15', WHL/redMaPPer 4') and 9 never-listed south candidates now queued for vetting (tags v2cut, v2cutN).
+- vet_generic: G4 (bright-star excess) is now a warning (faint_only), not a veto. Older runs: recompute PASS from G1,G2,G3,G5.
+- Not vetted: |b|<=20, Magellanic zones, incomplete coverage, near known objects. Below-threshold windows stay in raw files. CWoLa was not run at 1.5'/3' (blue-density channel only).
