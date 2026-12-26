@@ -435,3 +435,4 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 - Old G4 bright cut fails 6/10 held-out vs 3/27 tuning (partial run). Now a warning only.
 - Cutoff lowered to 0.8x for vetting: 4769 extra candidates (dr11v2/cands_band_*.csv, tags v2band1-4, v2bandN1). Recovers Indus C and SCOUT 1 as candidates. NB: the held-out set has now informed the rules; it is no longer a blind test.
 - Cuts that removed known dwarfs: plane |b|<=20 (Carina II, III), Abell 15' (Horologium I), large-galaxy (classical dwarfs, harmless). 
+- 2026-12-26 ~05:00 UTC interim: 4383 positions read, 254 pass G1235 (74 faint-only). screen.py on 28 newest shortlisted (25 done): none with conc>=3; no lead. North 2125/2129.
