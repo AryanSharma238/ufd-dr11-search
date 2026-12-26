@@ -1,0 +1,2 @@
+tile 730: 136652 stars, 4782 windows, max z 3.68 (135s)
+tile 731: 140902 stars, 4784 windows, max z 3.58 (137s)
