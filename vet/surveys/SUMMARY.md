@@ -439,3 +439,5 @@ Rubin batch 47: 40 checked; dwarf-like: 0
 
 2026-12-26 07:00 UTC check. Runs unfinished. READ so far: 1,131/3,493 (rest), 969/4,769 (band), 176/561 (cut). new.py: 5,060 unique positions read, 310 pass (91 faint-only; includes known objects). North scan 2,125/2,129 (4 tiles failed twice, stopping); no new north candidates; v2N8 no pass.
 Screened 14 newest shortlisted south + 5 north band passes: none has conc>=3. Closest: bn9 (180.13,+80.55; 3'; conc 2.94, z_all 6.78, z_bright 5.45) - keep, not yet catalog-checked; b762 (319.80,-32.15; conc 2.60). DR9/DR10 cutouts of both show no obvious clump.
+
+2026-12-26 09:00 UTC check. Runs still unfinished. Read: rest 1,984/3,493, band 1,343/4,769, cut+never-listed 392/561. No job failures. PASS (G1&G2&G3&G5) 382 unique, 118 faint-only (incl. known objects). Shortlist 131, 29 new, all screened: only b1850 (325.160,-49.802; 12') has conc>=3 (3.77) but z_ext 33 and DR10 cutout shows a large galaxy with many galaxies -> galaxy contamination, rejected. No other new one conc>=3; none taken to published-list check. b404 lies on the Sgr plane. 15:00 check already scheduled.
