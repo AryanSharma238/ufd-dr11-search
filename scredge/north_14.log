@@ -1,0 +1,6 @@
+retry bn26 <urlopen error timed out>
+retry bn26 <urlopen error timed out>
+retry bn26 <urlopen error timed out>
+retry bn26 <urlopen error timed out>
+retry bn26 <urlopen error timed out>
+FAIL bn26
