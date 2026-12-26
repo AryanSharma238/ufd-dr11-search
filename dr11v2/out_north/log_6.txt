@@ -1,0 +1,2 @@
+tile 1160: 132649 stars, 4784 windows, max z 37.05 (324s)
+tile 1066: 131162 stars, 4798 windows, max z 4.77 (288s)
