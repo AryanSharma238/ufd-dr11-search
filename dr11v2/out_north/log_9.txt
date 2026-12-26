@@ -1,0 +1,2 @@
+tile 732: 144515 stars, 4783 windows, max z 3.61 (135s)
+tile 891: 128842 stars, 4785 windows, max z 3.77 (131s)
