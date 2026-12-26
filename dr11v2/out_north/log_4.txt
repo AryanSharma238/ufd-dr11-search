@@ -1,0 +1,1 @@
+tile 1259: 123557 stars, 4789 windows, max z 3.70 (327s)
