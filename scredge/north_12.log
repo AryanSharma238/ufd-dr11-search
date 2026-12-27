@@ -1,0 +1,6 @@
+retry cn0 <urlopen error timed out>
+retry cn0 <urlopen error timed out>
+retry cn0 <urlopen error timed out>
+retry cn0 <urlopen error timed out>
+retry cn0 <urlopen error timed out>
+FAIL cn0
