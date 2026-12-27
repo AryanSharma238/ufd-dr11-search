@@ -1,0 +1,12 @@
+retry b779 <urlopen error timed out>
+retry b779 <urlopen error timed out>
+retry b779 <urlopen error timed out>
+retry b779 <urlopen error timed out>
+retry b779 <urlopen error timed out>
+FAIL b779
+retry b916 <urlopen error timed out>
+retry b916 <urlopen error timed out>
+retry b916 <urlopen error timed out>
+retry b916 <urlopen error timed out>
+retry b916 <urlopen error timed out>
+FAIL b916
