@@ -1,0 +1,17 @@
+{'name': 'b235', 'ra': 18.92, 'dec': -41.04, 'z_scan': 4.89, 'scale': 1.5, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'b483', 'ra': 280.33, 'dec': -54.92, 'z_scan': 4.64, 'scale': 3.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'b735', 'ra': 208.08, 'dec': 6.73, 'z_scan': 4.48, 'scale': 3.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'b983', 'ra': 207.46, 'dec': -34.08, 'z_scan': 4.37, 'scale': 3.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'b1239', 'ra': 197.76, 'dec': 17.66, 'z_scan': 7.14, 'scale': 12.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'b1515', 'ra': 85.09, 'dec': -10.71, 'z_scan': 6.98, 'scale': 12.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'b1771', 'ra': 263.65, 'dec': 12.95, 'z_scan': 6.83, 'scale': 12.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'b2035', 'ra': 182.21, 'dec': 0.0, 'z_scan': 4.78, 'scale': 6.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'b2283', 'ra': 302.36, 'dec': -64.15, 'z_scan': 6.58, 'scale': 12.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'b2535', 'ra': 264.12, 'dec': 29.8, 'z_scan': 4.61, 'scale': 6.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'b2783', 'ra': 324.94, 'dec': -4.08, 'z_scan': 4.54, 'scale': 6.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'b3039', 'ra': 296.1, 'dec': -35.19, 'z_scan': 4.47, 'scale': 6.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'b3315', 'ra': 239.16, 'dec': 25.34, 'z_scan': 4.4, 'scale': 6.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'b3571', 'ra': 348.18, 'dec': 28.73, 'z_scan': 6.08, 'scale': 12.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'b3835', 'ra': 323.44, 'dec': 4.38, 'z_scan': 4.28, 'scale': 6.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'b4083', 'ra': 283.58, 'dec': -62.14, 'z_scan': 4.23, 'scale': 6.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'b4335', 'ra': 215.3, 'dec': -39.08, 'z_scan': 4.18, 'scale': 6.0, 'error': "URLError(TimeoutError('timed out'))"}
