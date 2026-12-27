@@ -1,0 +1,12 @@
+retry b3380 <urlopen error timed out>
+retry b3380 <urlopen error timed out>
+retry b3380 <urlopen error timed out>
+retry b3380 <urlopen error timed out>
+retry b3380 <urlopen error timed out>
+FAIL b3380
+retry b293 <urlopen error timed out>
+retry b293 <urlopen error timed out>
+retry b293 <urlopen error timed out>
+retry b293 <urlopen error timed out>
+retry b293 <urlopen error timed out>
+FAIL b293
