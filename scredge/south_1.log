@@ -1,0 +1,18 @@
+retry r_y1693 <urlopen error timed out>
+retry r_y1693 <urlopen error timed out>
+retry r_y1693 <urlopen error timed out>
+retry r_y1693 <urlopen error timed out>
+retry r_y1693 <urlopen error timed out>
+FAIL r_y1693
+retry b645 <urlopen error timed out>
+retry b645 <urlopen error timed out>
+retry b645 <urlopen error timed out>
+retry b645 <urlopen error timed out>
+retry b645 <urlopen error timed out>
+FAIL b645
+retry b638 <urlopen error timed out>
+retry b638 <urlopen error timed out>
+retry b638 <urlopen error timed out>
+retry b638 <urlopen error timed out>
+retry b638 <urlopen error timed out>
+FAIL b638
