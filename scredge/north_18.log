@@ -1,0 +1,6 @@
+retry bn7 <urlopen error timed out>
+retry bn7 <urlopen error timed out>
+retry bn7 <urlopen error timed out>
+retry bn7 <urlopen error timed out>
+retry bn7 <urlopen error timed out>
+FAIL bn7
