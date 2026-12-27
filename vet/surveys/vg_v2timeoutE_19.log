@@ -1,0 +1,5 @@
+{'name': 'b507', 'ra': 203.63, 'dec': -21.27, 'z_scan': 4.62, 'scale': 3.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'b1443', 'ra': 5.72, 'dec': 17.51, 'z_scan': 7.01, 'scale': 12.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'b2283', 'ra': 302.36, 'dec': -64.15, 'z_scan': 6.58, 'scale': 12.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'b3099', 'ra': 177.29, 'dec': -39.13, 'z_scan': 6.25, 'scale': 12.0, 'error': "URLError(TimeoutError('timed out'))"}
+{'name': 'b3999', 'ra': 332.77, 'dec': -11.52, 'z_scan': 5.96, 'scale': 12.0, 'error': "URLError(TimeoutError('timed out'))"}
