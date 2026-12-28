@@ -9,3 +9,5 @@ tile 393: 62832 stars, 37014 windows, max z 11.24 (1131s)
 tile 444: 83247 stars, 37021 windows, max z 18.62 (2171s)
 tile 469 skip: 0 stars
 tile 527 skip: 0 stars
+tile 596: 70959 stars, 37010 windows, max z 13.39 (627s)
+tile 711: 5227 stars, 37005 windows, max z 5.09 (47s)
