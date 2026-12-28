@@ -28,3 +28,5 @@ tile 9177: 50652 stars, 37008 windows, max z 9.41 (1300s)
 tile 9293: 41052 stars, 37023 windows, max z 6.34 (690s)
 tile 9405 skip: 0 stars
 tile 9431: 68263 stars, 37021 windows, max z 7.98 (1060s)
+tile 9549: 53295 stars, 37023 windows, max z 4.35 (776s)
+tile 9567 ERROR TypeError('loop of ufunc does not support argument 0 of type float which has no callable log10 method')
