@@ -3,3 +3,4 @@ tile 150 skip: 0 stars
 tile 195: 7355 stars, 37013 windows, max z 0.00 (28s)
 tile 237: 52061 stars, 37020 windows, max z 8.52 (2225s)
 tile 272 skip: 0 stars
+tile 301: 105879 stars, 36999 windows, max z 9.69 (3369s)
