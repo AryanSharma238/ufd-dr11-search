@@ -463,3 +463,9 @@ Screened 14 newest shortlisted south + 5 north band passes: none has conc>=3. Cl
 - 42 of 8,683 listed candidates have no vetting result (dr11v2/unread_final.csv), not rerun. Both lists are unchecked, not rejected.
 - conc>=3 & z_all>=3: A5_z3 (= Aquarius E), y1068 (= SCOUT 3), g55, y309 (Magellanic), b305, b702, bn83, y518 (weak or contaminated). No new lead. No confirmed new satellite.
 - Not started: re-search of Rubin and Euclid with the v2 method. No further checks scheduled.
+
+## Rubin / Euclid re-search, 2026-12-28
+- Rubin: not run. The Rubin Science Platform has been offline since 2026-12-24 (security incident); not back before 2026-12-30.
+- Euclid run 52339416914: CANCELLED, output not to be used. Anonymous ESA TAP silently truncates a result at 50,000 rows (tile 301: 149,527 rows matched, 50,000 returned).
+  Fix in surveys/euclid_dr1.py: all cuts moved into SQL; a capped result is split by declination and re-queried (tile 301: 105,879 stars, agrees with a server COUNT).
+- The 2026-12-19 Euclid search logged counts above 50,000 (tile 301: 91,176), so it was not cut at this limit.
