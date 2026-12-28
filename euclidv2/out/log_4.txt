@@ -1,0 +1,1 @@
+tile 97: 16700 stars, 37022 windows, max z 20.90 (344s)
