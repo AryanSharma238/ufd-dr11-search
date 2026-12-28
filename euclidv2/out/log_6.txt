@@ -1,0 +1,4 @@
+tile 99: 16844 stars, 37012 windows, max z 6.30 (374s)
+tile 136: 34446 stars, 37017 windows, max z 6.64 (482s)
+tile 173 skip: 0 stars
+tile 211: 35101 stars, 37010 windows, max z 6.81 (190s)
