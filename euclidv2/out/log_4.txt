@@ -12,3 +12,11 @@ tile 516: 33374 stars, 37022 windows, max z 8.88 (465s)
 tile 583 skip: 0 stars
 tile 665: 83161 stars, 37023 windows, max z 11.03 (2012s)
 tile 792: 4746 stars, 37025 windows, max z 5.12 (68s)
+tile 988: 145356 stars, 37001 windows, max z 11.88 (2709s)
+tile 1177: 34206 stars, 36988 windows, max z 10.98 (250s)
+tile 1809 skip: 0 stars
+tile 1940 skip: 0 stars
+tile 5444 skip: 0 stars
+tile 6006 skip: 0 stars
+tile 8277: 1115 stars, 37010 windows, max z 0.00 (16s)
+tile 8533: 806 stars, 37026 windows, max z 0.00 (16s)
