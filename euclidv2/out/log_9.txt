@@ -1,0 +1,3 @@
+tile 102: 15509 stars, 37026 windows, max z 4.87 (440s)
+tile 150 skip: 0 stars
+tile 195: 7355 stars, 37013 windows, max z 0.00 (28s)
