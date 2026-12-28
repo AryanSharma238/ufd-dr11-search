@@ -4,3 +4,7 @@ tile 170: 49786 stars, 37027 windows, max z 10.44 (601s)
 tile 207: 19633 stars, 36997 windows, max z 8.16 (35s)
 tile 249: 35355 stars, 37018 windows, max z 7.64 (411s)
 tile 293: 76925 stars, 37025 windows, max z 5.61 (1148s)
+tile 339: 62755 stars, 36980 windows, max z 4.03 (644s)
+tile 388: 52882 stars, 37000 windows, max z 21.47 (645s)
+tile 429 skip: 0 stars
+tile 463 skip: 0 stars
