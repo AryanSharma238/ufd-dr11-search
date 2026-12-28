@@ -2,3 +2,5 @@ tile 104: 13185 stars, 37022 windows, max z 6.22 (30s)
 tile 158: 11593 stars, 37011 windows, max z 0.00 (33s)
 tile 196: 57921 stars, 37014 windows, max z 10.17 (2544s)
 tile 238: 75764 stars, 37018 windows, max z 3.94 (2570s)
+tile 282: 41690 stars, 37030 windows, max z 9.72 (1409s)
+tile 303 skip: 0 stars
