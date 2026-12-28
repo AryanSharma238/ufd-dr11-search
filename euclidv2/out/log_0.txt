@@ -2,3 +2,4 @@ tile 73 skip: 0 stars
 tile 129: 47401 stars, 37014 windows, max z 6.10 (721s)
 tile 166: 85412 stars, 37002 windows, max z 5.52 (1429s)
 tile 204: 76203 stars, 37013 windows, max z 9.64 (1179s)
+tile 246: 75084 stars, 37282 windows, max z 4.75 (1145s)
