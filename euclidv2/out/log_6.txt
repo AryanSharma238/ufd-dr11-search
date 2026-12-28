@@ -10,3 +10,4 @@ tile 442: 62316 stars, 37006 windows, max z 9.54 (1062s)
 tile 466: 96765 stars, 37015 windows, max z 13.61 (1655s)
 tile 518 skip: 0 stars
 tile 594: 33538 stars, 37024 windows, max z 9.36 (349s)
+tile 667: 125295 stars, 37019 windows, max z 14.04 (2029s)
