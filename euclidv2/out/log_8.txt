@@ -3,3 +3,4 @@ tile 149 skip: 0 stars
 tile 186 skip: 0 stars
 tile 227 skip: 0 stars
 tile 271 skip: 0 stars
+tile 300: 150731 stars, 37031 windows, max z 12.63 (3780s)
