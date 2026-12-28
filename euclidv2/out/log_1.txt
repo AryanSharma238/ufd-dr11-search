@@ -23,3 +23,7 @@ tile 8412: 39739 stars, 37180 windows, max z 9.09 (437s)
 tile 8664: 46331 stars, 36981 windows, max z 11.05 (362s)
 tile 8800: 67601 stars, 37046 windows, max z 17.70 (882s)
 tile 9022 skip: 0 stars
+tile 9053: 101138 stars, 37024 windows, max z 10.68 (1393s)
+tile 9174: 64432 stars, 37008 windows, max z 3.95 (583s)
+tile 9284 skip: 0 stars
+tile 9310 skip: 0 stars
