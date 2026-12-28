@@ -1,1 +1,2 @@
 tile 107 skip: 0 stars
+tile 160: 75331 stars, 37016 windows, max z 11.59 (2125s)
