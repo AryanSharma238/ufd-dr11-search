@@ -11,3 +11,4 @@ tile 490 skip: 0 stars
 tile 529: 118909 stars, 37027 windows, max z 15.13 (4357s)
 tile 637: 7310 stars, 37000 windows, max z 5.89 (62s)
 tile 713: 24182 stars, 37003 windows, max z 8.57 (426s)
+tile 821: 198233 stars, 37023 windows, max z 7.01 (6008s)
