@@ -5,3 +5,7 @@ tile 213 skip: 0 stars
 tile 256 skip: 0 stars
 tile 299: 43092 stars, 37013 windows, max z 9.09 (476s)
 tile 343: 72964 stars, 37032 windows, max z 4.01 (978s)
+tile 392: 67614 stars, 37032 windows, max z 37.05 (712s)
+tile 443: 67042 stars, 37023 windows, max z 8.30 (769s)
+tile 467: 22654 stars, 37011 windows, max z 3.36 (30s)
+tile 526 skip: 0 stars
