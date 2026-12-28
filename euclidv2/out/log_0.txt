@@ -23,3 +23,6 @@ tile 8411: 23090 stars, 37180 windows, max z 8.22 (230s)
 tile 8663: 66264 stars, 36981 windows, max z 8.63 (684s)
 tile 8797: 60122 stars, 37046 windows, max z 12.44 (774s)
 tile 8928: 77074 stars, 37015 windows, max z 20.44 (1024s)
+tile 9052: 103888 stars, 37024 windows, max z 5.54 (1506s)
+tile 9173: 61027 stars, 37008 windows, max z 4.72 (571s)
+tile 9283 skip: 0 stars
