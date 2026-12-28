@@ -24,3 +24,6 @@ tile 8671: 6690 stars, 36981 windows, max z 6.14 (25s)
 tile 8915 skip: 484 stars
 tile 9036 skip: 464 stars
 tile 9150 skip: 0 stars
+tile 9179: 98958 stars, 37008 windows, max z 5.28 (1496s)
+tile 9297: 3627 stars, 37023 windows, max z 0.00 (13s)
+tile 9407 skip: 0 stars
