@@ -9,3 +9,5 @@ tile 386: 73484 stars, 37034 windows, max z 11.49 (691s)
 tile 407: 46277 stars, 37014 windows, max z 13.79 (363s)
 tile 456: 17969 stars, 37012 windows, max z 7.63 (169s)
 tile 513: 44375 stars, 37027 windows, max z 6.00 (492s)
+tile 580: 56979 stars, 36955 windows, max z 6.85 (567s)
+tile 652 skip: 0 stars
