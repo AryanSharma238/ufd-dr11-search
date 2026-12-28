@@ -457,3 +457,9 @@ Screened 14 newest shortlisted south + 5 north band passes: none has conc>=3. Cl
 2026-12-27 21:00 UTC check. Read 11,253 rows / 11,117 unique positions. PASS (G1,G2,G3,G5) 722 (235 faint-only), shortlist 269. Corrected screen 711 of 722 (37 new dispatched as cands_screenedge5_south, 26 returned so far, max conc 2.28). conc>=3 & z_all>=3 list unchanged (A5_z3=Aquarius E, y1068=SCOUT 3, g55, y309, b305, b702, bn83, y518) -> no new lead. 323 of 8,683 listed rows without a result (321 south, 2 north) -> requeued once more as v2timeoutF_south, v2timeoutFN. One job of v2timeoutD_south still running.
 
 2026-12-28 03:30 UTC check. All vetting reruns finished. PASS 737 (243 faint-only), shortlist 279. 42 of 8,683 listed rows never got a result (timeouts); not requeued again, listed in dr11v2/unread_final.csv. Corrected screen 728 of 737 (run 52218240372, 13/20 jobs done; 9 passes pending). conc>=3 & z_all>=3 list unchanged -> no new lead.
+
+## DECam DR11 v2 re-search: close-out, 2026-12-28 09:30 UTC
+- PASS 737 (243 faint-only; includes known objects), shortlist 279. Corrected screen 728 of 737; run 52218240372 completed; 9 passes returned no result (dr11v2/unscreened_final.csv), not rerun.
+- 42 of 8,683 listed candidates have no vetting result (dr11v2/unread_final.csv), not rerun. Both lists are unchecked, not rejected.
+- conc>=3 & z_all>=3: A5_z3 (= Aquarius E), y1068 (= SCOUT 3), g55, y309 (Magellanic), b305, b702, bn83, y518 (weak or contaminated). No new lead. No confirmed new satellite.
+- Not started: re-search of Rubin and Euclid with the v2 method. No further checks scheduled.
