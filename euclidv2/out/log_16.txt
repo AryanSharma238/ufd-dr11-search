@@ -1,3 +1,4 @@
 tile 10786: 71908 stars, 36999 windows, max z 4.26 (1472s)
 tile 10907: 129343 stars, 36979 windows, max z 6.42 (2687s)
 tile 11015: 17827 stars, 36990 windows, max z 9.56 (144s)
+tile 11110: 164935 stars, 36992 windows, max z 4.70 (3008s)
