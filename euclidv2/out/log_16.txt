@@ -1,0 +1,1 @@
+tile 10786: 71908 stars, 36999 windows, max z 4.26 (1472s)
