@@ -1,0 +1,1 @@
+tile 10558: 59823 stars, 36944 windows, max z 6.46 (1429s)
