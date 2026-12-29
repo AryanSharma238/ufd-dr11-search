@@ -1,0 +1,1 @@
+tile 10781: 15292 stars, 36945 windows, max z 8.04 (374s)
