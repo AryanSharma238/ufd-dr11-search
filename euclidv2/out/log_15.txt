@@ -1,3 +1,4 @@
 tile 126: 42294 stars, 37017 windows, max z 7.11 (1385s)
 tile 163: 69105 stars, 37006 windows, max z 6.21 (1980s)
 tile 201: 72803 stars, 37010 windows, max z 8.39 (1862s)
+tile 243: 70668 stars, 37005 windows, max z 4.57 (1573s)
