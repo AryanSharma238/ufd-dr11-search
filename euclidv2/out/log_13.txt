@@ -1,1 +1,2 @@
 tile 8285 skip: 418 stars
+tile 9049: 56441 stars, 37024 windows, max z 9.30 (1334s)
