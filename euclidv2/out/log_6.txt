@@ -1,1 +1,2 @@
 tile 10570: 76050 stars, 36893 windows, max z 4.99 (923s)
+tile 10805: 92228 stars, 36980 windows, max z 13.63 (1293s)
