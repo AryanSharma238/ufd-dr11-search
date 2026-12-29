@@ -1,0 +1,1 @@
+tile 10784: 71770 stars, 36947 windows, max z 4.81 (1466s)
