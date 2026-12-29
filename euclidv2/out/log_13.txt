@@ -1,1 +1,2 @@
 tile 10689: 124442 stars, 36962 windows, max z 5.24 (3304s)
+tile 10903: 95874 stars, 37000 windows, max z 4.32 (3215s)
