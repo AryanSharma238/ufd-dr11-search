@@ -7,3 +7,4 @@ tile 11280: 92790 stars, 37008 windows, max z 4.06 (1334s)
 tile 11361 skip: 0 stars
 tile 11379: 122745 stars, 37012 windows, max z 8.95 (1272s)
 tile 11458: 98923 stars, 37015 windows, max z 12.30 (1415s)
+tile 11536: 97136 stars, 37003 windows, max z 6.50 (1361s)
