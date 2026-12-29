@@ -1,0 +1,2 @@
+tile 8539: 14762 stars, 37026 windows, max z 11.38 (97s)
+tile 9155 skip: 0 stars
