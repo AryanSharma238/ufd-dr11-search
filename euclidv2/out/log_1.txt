@@ -1,1 +1,2 @@
 tile 10446: 73475 stars, 36922 windows, max z 4.01 (1052s)
+tile 10790: 75187 stars, 36943 windows, max z 22.36 (1076s)
