@@ -1,0 +1,1 @@
+tile 10446: 73475 stars, 36922 windows, max z 4.01 (1052s)
