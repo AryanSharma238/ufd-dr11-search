@@ -1,2 +1,6 @@
 tile 8285 skip: 418 stars
 tile 9049: 56441 stars, 37024 windows, max z 9.30 (1334s)
+tile 9303: 67429 stars, 37023 windows, max z 3.88 (1313s)
+tile 9441: 8335 stars, 37021 windows, max z 0.00 (23s)
+tile 9675: 22590 stars, 37048 windows, max z 5.65 (249s)
+tile 9804: 28040 stars, 37019 windows, max z 10.61 (564s)
