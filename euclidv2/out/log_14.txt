@@ -1,0 +1,1 @@
+tile 8405: 19963 stars, 37180 windows, max z 8.89 (176s)
