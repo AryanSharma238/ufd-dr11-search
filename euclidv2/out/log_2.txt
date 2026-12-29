@@ -1,0 +1,1 @@
+tile 10447: 71439 stars, 36885 windows, max z 11.22 (1754s)
