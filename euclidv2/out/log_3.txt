@@ -1,2 +1,5 @@
 tile 1274: 22482 stars, 36986 windows, max z 5.36 (46s)
 tile 8793: 34405 stars, 37046 windows, max z 4.57 (113s)
+tile 9175: 68458 stars, 37008 windows, max z 4.97 (1163s)
+tile 9423: 514 stars, 37021 windows, max z 0.00 (17s)
+tile 9557: 60480 stars, 37023 windows, max z 4.24 (857s)
