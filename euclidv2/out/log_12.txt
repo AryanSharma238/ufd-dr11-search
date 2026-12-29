@@ -1,3 +1,8 @@
 tile 8153: 70762 stars, 37017 windows, max z 6.67 (1479s)
 tile 9048: 68661 stars, 37024 windows, max z 4.72 (807s)
 tile 9301: 60894 stars, 37023 windows, max z 6.65 (602s)
+tile 9440: 146729 stars, 37021 windows, max z 32.99 (2647s)
+tile 9663 skip: 0 stars
+tile 9789 skip: 0 stars
+tile 9932: 30588 stars, 36996 windows, max z 11.95 (356s)
+tile 10058 skip: 215 stars
