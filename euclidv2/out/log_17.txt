@@ -1,3 +1,4 @@
 tile 8541: 35349 stars, 37026 windows, max z 10.43 (385s)
 tile 9163: 9467 stars, 37008 windows, max z 5.18 (50s)
 tile 9312: 98112 stars, 37023 windows, max z 11.64 (1334s)
+tile 9550: 341709 stars, 37023 windows, max z 37.05 (2706s)
