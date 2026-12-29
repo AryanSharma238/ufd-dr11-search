@@ -1,3 +1,4 @@
 tile 10577: 150189 stars, 37175 windows, max z 14.45 (3897s)
 tile 10889: 43399 stars, 36973 windows, max z 10.49 (1250s)
 tile 11001: 81240 stars, 36973 windows, max z 4.18 (2899s)
+tile 11100: 93297 stars, 36993 windows, max z 7.93 (3098s)
