@@ -1,2 +1,3 @@
 tile 10458: 150433 stars, 36813 windows, max z 11.14 (1981s)
 tile 10799: 115817 stars, 36972 windows, max z 9.18 (1493s)
+tile 10996: 79961 stars, 36960 windows, max z 5.61 (1189s)
