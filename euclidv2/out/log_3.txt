@@ -1,0 +1,1 @@
+tile 10458: 150433 stars, 36813 windows, max z 11.14 (1981s)
