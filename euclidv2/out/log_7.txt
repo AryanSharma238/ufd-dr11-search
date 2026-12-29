@@ -1,3 +1,4 @@
 tile 2060 skip: 0 stars
 tile 8923: 65759 stars, 37015 windows, max z 10.25 (1154s)
 tile 9278 skip: 0 stars
+tile 9432: 74240 stars, 37021 windows, max z 3.80 (1310s)
