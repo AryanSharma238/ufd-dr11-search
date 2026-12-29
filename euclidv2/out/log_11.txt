@@ -1,1 +1,8 @@
 tile 7897: 14500 stars, 37023 windows, max z 3.32 (194s)
+tile 9046: 59878 stars, 37024 windows, max z 4.96 (1010s)
+tile 9294: 8397 stars, 37023 windows, max z 5.07 (44s)
+tile 9439: 17639 stars, 37021 windows, max z 1.09 (25s)
+tile 9662 skip: 0 stars
+tile 9697: 23691 stars, 37048 windows, max z 7.15 (126s)
+tile 9931: 751 stars, 36996 windows, max z 0.00 (26s)
+tile 9954: 16546 stars, 36996 windows, max z 0.00 (45s)
