@@ -1,0 +1,1 @@
+tile 10685: 80748 stars, 36939 windows, max z 4.57 (1198s)
