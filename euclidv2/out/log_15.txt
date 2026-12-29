@@ -1,1 +1,2 @@
 tile 10784: 71770 stars, 36947 windows, max z 4.81 (1466s)
+tile 10905: 100040 stars, 36970 windows, max z 5.60 (2271s)
