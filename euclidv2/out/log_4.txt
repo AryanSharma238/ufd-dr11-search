@@ -1,0 +1,2 @@
+tile 1701 skip: 0 stars
+tile 8801: 43708 stars, 37046 windows, max z 9.29 (395s)
