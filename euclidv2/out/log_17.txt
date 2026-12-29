@@ -1,0 +1,1 @@
+tile 10787: 46189 stars, 36956 windows, max z 8.36 (1154s)
