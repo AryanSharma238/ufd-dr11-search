@@ -1,1 +1,2 @@
 tile 10684: 87881 stars, 36952 windows, max z 5.33 (2898s)
+tile 10899: 81614 stars, 36947 windows, max z 13.29 (2350s)
