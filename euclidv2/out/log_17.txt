@@ -1,0 +1,2 @@
+tile 8541: 35349 stars, 37026 windows, max z 10.43 (385s)
+tile 9163: 9467 stars, 37008 windows, max z 5.18 (50s)
