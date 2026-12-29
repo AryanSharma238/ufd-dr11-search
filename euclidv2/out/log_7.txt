@@ -1,0 +1,2 @@
+tile 10576: 136364 stars, 36922 windows, max z 9.34 (4086s)
+tile 10887: 29081 stars, 36987 windows, max z 6.52 (550s)
