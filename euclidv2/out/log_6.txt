@@ -1,0 +1,1 @@
+tile 10570: 76050 stars, 36893 windows, max z 4.99 (923s)
