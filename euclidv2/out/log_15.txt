@@ -1,0 +1,5 @@
+tile 8415: 11964 stars, 37180 windows, max z 2.31 (22s)
+tile 9054: 7540 stars, 37024 windows, max z 0.12 (14s)
+tile 9306: 49599 stars, 37023 windows, max z 9.61 (346s)
+tile 9535 skip: 0 stars
+tile 9677: 116909 stars, 37048 windows, max z 14.71 (653s)
