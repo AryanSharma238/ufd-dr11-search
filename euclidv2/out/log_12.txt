@@ -1,3 +1,4 @@
 tile 10685: 80748 stars, 36939 windows, max z 4.57 (1198s)
 tile 10901: 85137 stars, 36988 windows, max z 14.82 (1099s)
 tile 11010: 133646 stars, 36994 windows, max z 5.53 (1512s)
+tile 11106: 110270 stars, 36990 windows, max z 12.03 (1425s)
