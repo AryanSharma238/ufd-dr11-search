@@ -1,1 +1,3 @@
 tile 1174: 101307 stars, 36994 windows, max z 11.69 (2569s)
+tile 8791: 64103 stars, 37046 windows, max z 4.11 (1113s)
+tile 9172: 58942 stars, 37008 windows, max z 4.46 (999s)
