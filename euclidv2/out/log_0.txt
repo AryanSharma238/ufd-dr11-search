@@ -1,0 +1,1 @@
+tile 10333: 136499 stars, 36880 windows, max z 9.28 (1868s)
