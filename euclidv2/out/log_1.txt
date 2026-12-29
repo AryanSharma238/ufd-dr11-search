@@ -1,0 +1,1 @@
+tile 1077: 63253 stars, 37004 windows, max z 10.04 (1160s)
