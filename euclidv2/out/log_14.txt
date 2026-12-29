@@ -8,3 +8,4 @@ tile 355 skip: 0 stars
 tile 399: 32344 stars, 37032 windows, max z 9.26 (829s)
 tile 451: 60815 stars, 37015 windows, max z 11.07 (955s)
 tile 505: 69265 stars, 37013 windows, max z 11.14 (1125s)
+tile 569: 65405 stars, 37005 windows, max z 9.26 (1507s)
