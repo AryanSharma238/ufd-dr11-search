@@ -1,0 +1,2 @@
+tile 986: 102100 stars, 37003 windows, max z 12.86 (1452s)
+tile 8665: 54724 stars, 36981 windows, max z 8.21 (929s)
