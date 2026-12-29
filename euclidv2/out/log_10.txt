@@ -1,0 +1,4 @@
+tile 5955 skip: 0 stars
+tile 9044: 28391 stars, 37024 windows, max z 7.52 (359s)
+tile 9291: 17301 stars, 37023 windows, max z 8.31 (217s)
+tile 9437: 33510 stars, 37021 windows, max z 7.18 (124s)
