@@ -1,1 +1,2 @@
 tile 10577: 150189 stars, 37175 windows, max z 14.45 (3897s)
+tile 10889: 43399 stars, 36973 windows, max z 10.49 (1250s)
