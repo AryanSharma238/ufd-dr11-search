@@ -1,2 +1,5 @@
 tile 8539: 14762 stars, 37026 windows, max z 11.38 (97s)
 tile 9155 skip: 0 stars
+tile 9308: 103965 stars, 37023 windows, max z 6.50 (1480s)
+tile 9547: 15187 stars, 37023 windows, max z 14.22 (98s)
+tile 9678: 309961 stars, 37048 windows, max z 23.48 (612s)
