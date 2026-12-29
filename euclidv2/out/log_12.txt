@@ -1,2 +1,3 @@
 tile 8153: 70762 stars, 37017 windows, max z 6.67 (1479s)
 tile 9048: 68661 stars, 37024 windows, max z 4.72 (807s)
+tile 9301: 60894 stars, 37023 windows, max z 6.65 (602s)
