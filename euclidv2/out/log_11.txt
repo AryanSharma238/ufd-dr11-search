@@ -1,0 +1,1 @@
+tile 7897: 14500 stars, 37023 windows, max z 3.32 (194s)
