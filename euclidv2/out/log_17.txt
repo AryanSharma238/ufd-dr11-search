@@ -1,2 +1,3 @@
 tile 10787: 46189 stars, 36956 windows, max z 8.36 (1154s)
 tile 10909: 147284 stars, 36970 windows, max z 11.88 (3379s)
+tile 11090: 44022 stars, 36991 windows, max z 10.27 (1745s)
