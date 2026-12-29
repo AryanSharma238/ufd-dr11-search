@@ -7,3 +7,5 @@ tile 9789 skip: 0 stars
 tile 9932: 30588 stars, 36996 windows, max z 11.95 (356s)
 tile 10058 skip: 215 stars
 tile 10079: 140755 stars, 36960 windows, max z 12.74 (1908s)
+tile 10199: 68052 stars, 36890 windows, max z 7.02 (1033s)
+tile 10317: 40992 stars, 36874 windows, max z 10.14 (490s)
