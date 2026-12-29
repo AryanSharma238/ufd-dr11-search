@@ -1,1 +1,4 @@
 tile 1077: 63253 stars, 37004 windows, max z 10.04 (1160s)
+tile 8789: 9177 stars, 37046 windows, max z 3.65 (70s)
+tile 9170: 1357 stars, 37008 windows, max z 0.00 (15s)
+tile 9419: 47710 stars, 37021 windows, max z 16.41 (718s)
