@@ -33,6 +33,7 @@ def cone(ra, dec, r):
              "AND mumax_minus_mag < -2.85 AND spurious_flag = 0 AND flux_vis_psf > 0.275 AND fluxerr_vis_psf < 0.19 * flux_vis_psf")
     d = _rows(where, max(dec - r - 0.01, -90), min(dec + r + 0.01, 90.001))
     if len(d) == 0: return None
+    d = d.apply(pd.to_numeric, errors="coerce")   # an empty half of a split query turns columns into objects
     mag = lambda f: 23.9 - 2.5 * np.log10(np.where(f > 0, f, np.nan))
     v, y, j = mag(d.fv), mag(d.fy), mag(d.fj)
     out = pd.DataFrame(dict(ra=d.ra, dec=d.dec, m1=v, m2=y, m3=j, e1=1.0857 * d.ev / d.fv))
