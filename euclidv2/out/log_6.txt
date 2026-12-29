@@ -3,3 +3,4 @@ tile 8921: 63634 stars, 37015 windows, max z 5.02 (1210s)
 tile 9276 skip: 0 stars
 tile 9429: 63048 stars, 37021 windows, max z 4.07 (626s)
 tile 9560: 71161 stars, 37023 windows, max z 4.29 (964s)
+tile 9692: 100240 stars, 37048 windows, max z 8.20 (1580s)
