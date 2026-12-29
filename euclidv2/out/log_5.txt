@@ -1,1 +1,2 @@
 tile 10559: 19563 stars, 36928 windows, max z 9.06 (204s)
+tile 10804: 203060 stars, 36935 windows, max z 9.07 (3199s)
