@@ -4,3 +4,4 @@ tile 11000: 79084 stars, 36965 windows, max z 5.30 (2850s)
 tile 11098: 80154 stars, 36997 windows, max z 9.59 (2765s)
 tile 11192: 85210 stars, 37015 windows, max z 7.12 (3065s)
 tile 11276 skip: 93 stars
+tile 11295: 195983 stars, 36993 windows, max z 6.26 (5383s)
