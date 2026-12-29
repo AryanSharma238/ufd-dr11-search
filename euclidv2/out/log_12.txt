@@ -5,3 +5,5 @@ tile 240: 67061 stars, 37014 windows, max z 4.19 (1374s)
 tile 284: 70506 stars, 36852 windows, max z 6.46 (1351s)
 tile 320 skip: 0 stars
 tile 351: 149785 stars, 37055 windows, max z 4.09 (3385s)
+tile 397: 62495 stars, 37071 windows, max z 8.31 (1261s)
+tile 449: 19306 stars, 37029 windows, max z 7.58 (330s)
