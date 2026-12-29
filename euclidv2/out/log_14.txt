@@ -1,1 +1,2 @@
 tile 10781: 15292 stars, 36945 windows, max z 8.04 (374s)
+tile 10904: 90671 stars, 36971 windows, max z 24.64 (2058s)
