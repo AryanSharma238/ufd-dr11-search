@@ -1,2 +1,3 @@
 tile 128: 8434 stars, 37017 windows, max z 8.18 (90s)
 tile 165: 79782 stars, 37009 windows, max z 8.56 (1952s)
+tile 203: 75938 stars, 37014 windows, max z 6.45 (1706s)
