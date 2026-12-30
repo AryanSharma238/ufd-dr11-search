@@ -1,0 +1,1 @@
+tile 11529: 104419 stars, 37001 windows, max z 6.68 (712s)
