@@ -1,0 +1,2 @@
+name,ra,dec,z_scan,scale,n_star,exp_star,z_star,n_blue,exp_blue,z_blue,n_bright,exp_bright,z_bright,n_faint,exp_faint,z_faint,n_gal,exp_gal,z_gal,peak,depth_ratio,bigpgc,flag
+n1,49.34947220896653,-64.94808409550697,6.194460965703684,2.0,51,47.0,0.53,11,14.2,-0.69,34,30.8,0.5,17,16.2,0.12,95,88.6,0.64,0.4,0.99,,0
