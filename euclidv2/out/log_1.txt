@@ -1,0 +1,1 @@
+tile 11377: 107154 stars, 37003 windows, max z 4.53 (3435s)
