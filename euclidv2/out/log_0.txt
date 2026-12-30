@@ -1,1 +1,3 @@
 tile 11376: 99936 stars, 37003 windows, max z 4.63 (2535s)
+tile 11613: 112110 stars, 37010 windows, max z 4.17 (2604s)
+tile 11819: 139185 stars, 37014 windows, max z 17.21 (419s)
