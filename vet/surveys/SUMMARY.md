@@ -476,3 +476,7 @@ Screened 14 newest shortlisted south + 5 north band passes: none has conc>=3. Cl
 - Isolated, flag=1, >=4 sigma: 52, of which 9 also have peak >= 1.3 (e933 e359 e373 e728 e992 e850 e491 e633 e551; same positions as e917 e352 e366 e713 e976 e836 e483 e621 e542 in v2p1).
 - Excess >=3 sigma with galaxies lower: 313, of which 133 fail only depth.
 - The 9: no visible object in 5' LS DR10 / DSS2 images; NED 3' cone shows no object typed as cluster or group (most entries are unclassified). SIMBAD unreachable. None confirmed.
+
+### Euclid v2 complete, 2026-12-30 (all 1061 tiles)
+- Final build: v2_flagged.csv 15735, v2_cands.csv 1048. 5 positions new since the partial build (v2b_cands.csv, run 52732448792): none flagged. 2 earlier positions drop out of the final list but stay in vet_v2_all.csv.
+- vet_v2_all.csv: 1050 vetted, 180 flag=1 (25 by a large galaxy, 52 crowded, 103 isolated); 52 isolated >=4 sigma, 9 of them peaked. No confirmed satellite.
