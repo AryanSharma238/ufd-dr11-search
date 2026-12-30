@@ -1,0 +1,1 @@
+tile 11376: 99936 stars, 37003 windows, max z 4.63 (2535s)
