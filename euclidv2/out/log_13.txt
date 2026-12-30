@@ -1,0 +1,2 @@
+tile 11541: 184855 stars, 36936 windows, max z 16.39 (3521s)
+tile 11752: 9337 stars, 37008 windows, max z 3.24 (29s)
