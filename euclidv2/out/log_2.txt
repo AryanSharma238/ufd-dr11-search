@@ -1,0 +1,1 @@
+tile 11382: 206955 stars, 37001 windows, max z 18.18 (5086s)
