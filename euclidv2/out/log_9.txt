@@ -1,1 +1,2 @@
 tile 11533: 3578 stars, 37017 windows, max z 0.00 (19s)
+tile 11688: 825447 stars, 37015 windows, max z 9.01 (5122s)
