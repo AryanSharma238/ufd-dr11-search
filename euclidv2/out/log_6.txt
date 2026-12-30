@@ -1,1 +1,2 @@
 tile 11461: 124948 stars, 37014 windows, max z 12.04 (3184s)
+tile 11684: 43665 stars, 37005 windows, max z 13.71 (991s)
