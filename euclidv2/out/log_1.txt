@@ -1,1 +1,3 @@
 tile 11377: 107154 stars, 37003 windows, max z 4.53 (3435s)
+tile 11615: 150344 stars, 36998 windows, max z 4.29 (3927s)
+tile 11869 skip: 0 stars
