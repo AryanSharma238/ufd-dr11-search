@@ -1,0 +1,1 @@
+tile 11452: 62371 stars, 37031 windows, max z 10.33 (826s)
