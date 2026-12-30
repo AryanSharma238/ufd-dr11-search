@@ -1,1 +1,3 @@
 tile 11382: 206955 stars, 37001 windows, max z 18.18 (5086s)
+tile 11616: 262597 stars, 36986 windows, max z 10.83 (5867s)
+tile 11925 skip: 0 stars
