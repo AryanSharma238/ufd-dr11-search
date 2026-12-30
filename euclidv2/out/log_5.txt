@@ -1,0 +1,1 @@
+tile 11456: 99158 stars, 37006 windows, max z 4.67 (2269s)
