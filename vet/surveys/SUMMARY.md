@@ -469,3 +469,10 @@ Screened 14 newest shortlisted south + 5 north band passes: none has conc>=3. Cl
 - Euclid run 52339416914: CANCELLED, output not to be used. Anonymous ESA TAP silently truncates a result at 50,000 rows (tile 301: 149,527 rows matched, 50,000 returned).
   Fix in surveys/euclid_dr1.py: all cuts moved into SQL; a capped result is split by declination and re-queried (tile 301: 105,879 stars, agrees with a server COUNT).
 - The 2026-12-19 Euclid search logged counts above 50,000 (tile 301: 91,176), so it was not cut at this limit.
+
+### Euclid v2 build and vet, 2026-12-30 (1055 of 1061 tiles; 6 still scanning in run 52680814393)
+- 1055 tiles read (171 with no searchable window). Files: euclid/v2_flagged.csv (15544), v2_cands.csv (1045), vet_v2_all.csv, vet_v2_annot.csv (run 52697181748).
+- 1045 vetted, no error column filled. flag=1: 180 (25 by a large galaxy, 52 in crowded regions, 103 isolated).
+- Isolated, flag=1, >=4 sigma: 52, of which 9 also have peak >= 1.3 (e933 e359 e373 e728 e992 e850 e491 e633 e551; same positions as e917 e352 e366 e713 e976 e836 e483 e621 e542 in v2p1).
+- Excess >=3 sigma with galaxies lower: 313, of which 133 fail only depth.
+- The 9: no visible object in 5' LS DR10 / DSS2 images; NED 3' cone shows no object typed as cluster or group (most entries are unclassified). SIMBAD unreachable. None confirmed.
