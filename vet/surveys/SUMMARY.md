@@ -480,3 +480,10 @@ Screened 14 newest shortlisted south + 5 north band passes: none has conc>=3. Cl
 ### Euclid v2 complete, 2026-12-30 (all 1061 tiles)
 - Final build: v2_flagged.csv 15735, v2_cands.csv 1048. 5 positions new since the partial build (v2b_cands.csv, run 52732448792): none flagged. 2 earlier positions drop out of the final list but stay in vet_v2_all.csv.
 - vet_v2_all.csv: 1050 vetted, 180 flag=1 (25 by a large galaxy, 52 crowded, 103 isolated); 52 isolated >=4 sigma, 9 of them peaked. No confirmed satellite.
+
+### Top 9 Euclid candidates vs Legacy Survey (independent imaging), 2026-12-30
+Table: euclid/independent_check_top9.csv. LS DR10 (DR9 for e728, e633), PSF sources, snr_g,r>5, r<23.5, optical mask bits only; same window/ring as vet_v2.
+- No significant star excess (z<2): e933 0.68, e359 -0.22, e373 0.82, e728 1.08, e491 1.53, e551 1.52 (blue 2.25).
+- Excess also in LS: e992 4.28, e850 3.32, e633 2.14, each with a red (g-r 1.2-1.8) excess too (2.2, 3.0, 2.3) and colours like the surroundings (KS p 0.999, 0.31, 0.52). No distinct population.
+- e491: 6 of 20 Euclid "stars" are extended in LS. e933: excess is mainly red stars, not blue.
+- Limits: LS sees largely the same stars, so this is not an independent sample of the sky; DR9 is shallower (26 and 14 Euclid stars missing for e728, e633). None confirmed.
